@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.1.0.0")]
+[assembly:AssemblyVersion("0.2.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.1.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.2.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -74,12 +74,17 @@ class Patch {
         }
         return copy;
     }
-    class Change {public string Path,Backup;public byte[] Before,After;}
+    // Known older outputs only. Never treat a third-party modification as ours.
+    static readonly Dictionary<string,string[]> older=new Dictionary<string,string[]>{
+        {"English",new[]{"8a8926ea9aa00cce0fa6d775d640386c6017915ebde6ee9ce965373ff2cfc972"}}
+    };
+    class Change {public string Path,Backup;public byte[] Before,After,Original;}
+
     static string Run(string root,string action) {
         Require(action=="install"||action=="restore"||action=="check","操作无效");
         Require(!String.IsNullOrWhiteSpace(root)&&File.Exists(Path.Combine(root,"Pathologic3.exe")),"请选中含 Pathologic3.exe 的游戏根目录。");
         Require(!Process.GetProcessesByName("Pathologic3").Any(),"请先完全退出游戏。");
-        string loc=Folder(Path.GetFullPath(root));var plan=new List<Change>();int installed=0;
+        string loc=Folder(Path.GetFullPath(root));var plan=new List<Change>();int installed=0, outdated=0;
         foreach(string name in tables.Concat(new[]{"sharedassets0.assets"})){
             bool font=name=="sharedassets0.assets";
             using(var reader=font?null:new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream(name),new UTF8Encoding(false,true))){
@@ -88,18 +93,20 @@ class Patch {
             string backup=path+".astra-"+hashes[0].Substring(0,12)+".bak";
             byte[] old=File.ReadAllBytes(path);string current=Hash(old);
             bool patched=current==hashes[1];if(patched)installed++;
-            Require(patched||current==hashes[0],Path.GetFileName(path)+" 与支持的版本不符。请检查游戏更新或其他补丁，未覆盖文件。旧版汉化请先用原安装器还原。");
-            byte[] orig=patched?File.ReadAllBytes(backup):old;
+            bool prior=!patched && older.ContainsKey(name) && older[name].Contains(current);
+            if(prior)outdated++;
+            Require(patched||prior||current==hashes[0],Path.GetFileName(path)+" 与支持的版本不符。请检查游戏更新或其他补丁，未覆盖文件。旧版汉化请先用原安装器还原。");
+            byte[] orig=(patched||prior)?File.ReadAllBytes(backup):old;
             Require(Hash(orig)==hashes[0]&&(!File.Exists(backup)||Hash(File.ReadAllBytes(backup))==hashes[0]),"备份损坏："+backup);
             byte[] translated=font?FontFallback(orig):Merge(orig,reader);Require(Hash(translated)==hashes[1],"合并校验失败："+name);
-            if(action=="check"||patched==(action=="install"))continue;
-            plan.Add(new Change{Path=path,Backup=backup,Before=old,After=patched?orig:translated});
+            if(action=="check"||(action=="install"?patched:current==hashes[0]))continue;
+            plan.Add(new Change{Path=path,Backup=backup,Before=old,Original=orig,After=action=="install"?translated:orig});
             }
         }
-        if(action=="check")return "校验通过。已安装 "+installed+" / 4 个文件。";
+        if(action=="check")return "校验通过。已安装 "+installed+" / 4 个当前版本文件。"+(outdated>0?"检测到旧版，可直接升级。":"");
         if(action=="install")foreach(var item in plan){
-            if(!File.Exists(item.Backup))WriteNew(item.Backup,item.Before);
-            Require(Hash(File.ReadAllBytes(item.Backup))==Hash(item.Before),"备份校验失败");
+            if(!File.Exists(item.Backup))WriteNew(item.Backup,item.Original);
+            Require(Hash(File.ReadAllBytes(item.Backup))==Hash(item.Original),"备份校验失败");
         }
         var done=new Stack<Change>();
         try {
@@ -112,7 +119,7 @@ class Patch {
             foreach(var item in done)try{Replace(item.Path,item.Before,Hash(item.After));}catch{failed.Add(item.Path);}
             throw new IOException(e.Message+(failed.Count==0?"\n已撤回本次更改。":"\n请检查备份并手动恢复："+string.Join(", ",failed)));
         }
-        return action=="install"?"安装完成。文本语言请选择 English（简体中文补丁），配音任选。\n预览版未翻译的部分仍显示原文。":"已还原英文和字体引用。保留 .bak 备份。";
+        return action=="install"?"安装完成。文本语言请选择 English / 中文，配音任选。\n预览版未翻译的部分仍显示原文。":"已还原英文和字体引用。保留 .bak 备份。";
     }
     [STAThread] static int Main(string[] args){
         if(args.Length>0){
@@ -129,7 +136,7 @@ class Patch {
         browse.Click+=delegate{using(var dlg=new OpenFileDialog{Filter="游戏程序|Pathologic3.exe",Title="选择 Pathologic3.exe"})if(dlg.ShowDialog()==DialogResult.OK)dir.Text=Path.GetDirectoryName(dlg.FileName);};
         int x=24;
         foreach(string act in new[]{"install","check","restore"}){
-            var btn=new Button{Text=act=="install"?"安装汉化":act=="restore"?"还原英文":"检查文件",Bounds=new Rectangle(x,172,160,42)};
+            var btn=new Button{Text=act=="install"?"安装 / 升级":act=="restore"?"还原英文":"检查文件",Bounds=new Rectangle(x,172,160,42)};
             btn.Click+=delegate{try{win.UseWaitCursor=true;MessageBox.Show(win,Run(dir.Text.Trim().Trim('"'),act),title);}catch(Exception ex){MessageBox.Show(win,ex.Message,title,MessageBoxButtons.OK,MessageBoxIcon.Error);}finally{win.UseWaitCursor=false;}};
             win.Controls.Add(btn);x+=176;
         }
