@@ -57,6 +57,9 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 subtitle_keys.add(key)
         if key in delta:
             zh = delta.pop(key)
+            # These are editorial notes, not formatting tags. Require their exact translations.
+            if key == 'Note.Day10_Q15_BullFellIntoTheStillwater.Day10_Q15_EngineerDiary.Description':
+                value = value.replace('<crossed out>', '<已划去>').replace('<the diary entries cut off here>', '<日记到此中断>')
             require(controls.findall(value) == controls.findall(zh), 'Control mismatch: ' + key)
             if '<split=' in value:
                 require(segments(value) == segments(zh), 'Subtitle segment mismatch: ' + key)

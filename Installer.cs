@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.22.0.0")]
+[assembly:AssemblyVersion("0.23.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.22.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.23.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -47,7 +47,11 @@ class Patch {
             string s=lines[i];int a=s.IndexOf('{'),b=s.IndexOf("} ",StringComparison.Ordinal);if(a<0||b<a) continue;
             string k=s.Substring(a+1,b-a-1),zh;
             if(!map.TryGetValue(k,out zh)) continue;
-            Require(controls.Matches(s.Substring(b+2)).Cast<Match>().Select(m=>m.Value).SequenceEqual(controls.Matches(zh).Cast<Match>().Select(m=>m.Value)),"控制符不匹配："+k);
+            string source=s.Substring(b+2);
+            // This diary uses angle brackets for literal editorial notes in each language.
+            if(k=="Note.Day10_Q15_BullFellIntoTheStillwater.Day10_Q15_EngineerDiary.Description")
+                source=source.Replace("<crossed out>","<已划去>").Replace("<the diary entries cut off here>","<日记到此中断>");
+            Require(controls.Matches(source).Cast<Match>().Select(m=>m.Value).SequenceEqual(controls.Matches(zh).Cast<Match>().Select(m=>m.Value)),"控制符不匹配："+k);
             lines[i]=s.Substring(0,b+2)+zh;map.Remove(k);
         }
         Require(map.Count==0,"译文键缺失"); return utf.GetBytes(string.Join("\r\n",lines));
@@ -88,7 +92,8 @@ class Patch {
             "c6f3117afc89ee65dd1596ba25536051368afb5232a24dbdb6fd4a55d8cd0027",
             "631c23d596f7ec86a371a5ddd25171cf0c50593c45a42ee5ae1ecafd08e011ae",
             "6f9f5c55997a7d39494891627877210b10a577c4cbb2e8325716aac891688039",
-            "101439faf0cc778d30e8a06cba3c0d81e49f01fbe6175452999e7de3f4c6e3b5"}},
+            "101439faf0cc778d30e8a06cba3c0d81e49f01fbe6175452999e7de3f4c6e3b5",
+            "00e8c1bee3907c1e4e6c16ba770d2264ee82bbcd501d704314af42bbd335f210"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -106,7 +111,8 @@ class Patch {
             "48fb3554777dd913a08527261d292d4ceb64ad8714baef3fbbe4425003bf617e",
             "32c625d855745eaafb5f773b7a4d9bf4febb4eec05f1ca09735cb1deb2487fbb",
             "fd4e1dad1306055bb1a78b731dbb188893001c7849c877834dc7983713a2a6e1",
-            "7892c72d7aa6d5a11b5786ebca26a3badb22e348b8c78e04de14daecb4355338"}},
+            "7892c72d7aa6d5a11b5786ebca26a3badb22e348b8c78e04de14daecb4355338",
+            "6c0cd40e10ac33b74e84676982076789dda250c747c256804e1695ef26b07f36"}},
         {"English_Subtitles",new[]{"9ccf47d84ea7c95258618bbfcf531d69c23e7b914f9276ae824cf560aa7d93f4",
             "18eb40dd2e8b2d17525cbec2ee0d2c9204d41e6661eeb3f9307a152564fe31d6",
             "d29e526140f8c0adb6b75bdc9b331856d00aee660efd9db14ba4e45db2171f86",
