@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.14.0.0")]
+[assembly:AssemblyVersion("0.15.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.14.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.15.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -85,7 +85,8 @@ class Patch {
             "bc60f750e827346392b0b48acbc36c933da6a16802ff09fac5f344f8d518a79e",
             "e820be093efe8869f83eed88e93d694eaa590e114a704df5dd85980b3cc88b4b",
             "da38a0c1fd6e212f427b55f0148e042649fe87c5a611fd2a8e2aaad5cfaf4930",
-            "c6f3117afc89ee65dd1596ba25536051368afb5232a24dbdb6fd4a55d8cd0027"}},
+            "c6f3117afc89ee65dd1596ba25536051368afb5232a24dbdb6fd4a55d8cd0027",
+            "631c23d596f7ec86a371a5ddd25171cf0c50593c45a42ee5ae1ecafd08e011ae"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -104,7 +105,8 @@ class Patch {
             "4be3544cc78d599576466b1c98662b2583584a756f26455cd68b36f599de3ef6",
             "fdc5f078e2f20592cb0a398622e0e7a76b5fcc42a8f9efc914bc4765254893c2",
             "b573be840e66a05e3d8c2a5029e045a2c933badc16b99edb5b836ab6f59d8c30",
-            "95e1ff9dce77b1f43548f3a5658b4b9ea5ccb64802fe454c8179fb6b3de5f0a6"}}
+            "95e1ff9dce77b1f43548f3a5658b4b9ea5ccb64802fe454c8179fb6b3de5f0a6",
+            "bd2ba249a09e75469561ce380a2c4b7afd7d6dfd1724270d329aa51dc90f679f"}}
     };
     class Change {public string Path,Backup;public byte[] Before,After,Original;}
 

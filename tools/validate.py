@@ -43,11 +43,18 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         key, value = row.split('\t')
         require(key not in delta and value.strip(), 'Duplicate or empty: ' + key)
         delta[key] = value
+    subtitle_keys = set()
     lines = raw.decode('utf-8-sig').split('\r\n')
     for i, line in enumerate(lines):
         if not line:
             continue
         key, value = line[1:].split('} ', 1)
+        if table == 'English_Subtitles':
+            if value.strip() in ('', '<empty>'):
+                require(key not in delta, 'Modified subtitle placeholder: ' + key)
+            else:
+                require(key in delta, 'Missing subtitle: ' + key)
+                subtitle_keys.add(key)
         if key in delta:
             zh = delta.pop(key)
             require(controls.findall(value) == controls.findall(zh), 'Control mismatch: ' + key)
@@ -56,6 +63,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
             if ' --> ' in value or key.startswith('Videos.'):
                 require(cues(value) == cues(zh), 'Cue mismatch: ' + key)
             lines[i] = '{' + key + '} ' + zh
+    if table == 'English_Subtitles':
+        print('Subtitle keys covered (excluding blanks and <empty>):', len(subtitle_keys))
     require(not delta, 'Missing keys: ' + ', '.join(delta))
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))
     if args.update:
