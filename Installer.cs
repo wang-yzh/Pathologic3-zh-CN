@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.12.0.0")]
+[assembly:AssemblyVersion("0.13.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.12.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.13.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -84,7 +84,8 @@ class Patch {
             "c2a433abf54877dde3257eb02a6bf7109f6baf07d750304f4f3b555149550d1e",
             "bc60f750e827346392b0b48acbc36c933da6a16802ff09fac5f344f8d518a79e",
             "e820be093efe8869f83eed88e93d694eaa590e114a704df5dd85980b3cc88b4b",
-            "da38a0c1fd6e212f427b55f0148e042649fe87c5a611fd2a8e2aaad5cfaf4930"}},
+            "da38a0c1fd6e212f427b55f0148e042649fe87c5a611fd2a8e2aaad5cfaf4930",
+            "c6f3117afc89ee65dd1596ba25536051368afb5232a24dbdb6fd4a55d8cd0027"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -93,14 +94,16 @@ class Patch {
             "0605023ff0afc2244f981b98d66fb93148b8b4de85732486f8c9141a7769218c",
             "1c053c97daa6dd2d9f64706fa9827f5195a2c2742a407dd3224c0c1ad64076cc",
             "8bfbada40d35268253a00feae35da8553359d13f7deac8c50ce3b64628906aef",
-            "89b4bad2443529ec08ef93bc34f265d46f88bb0ca1f51e61bbc48b885391f06a"}},
+            "89b4bad2443529ec08ef93bc34f265d46f88bb0ca1f51e61bbc48b885391f06a",
+            "aebcf2e0111e1b459584b90e5e95b71c511f2dcae436b486784474b693f08427"}},
         {"English_Subtitles",new[]{"9ccf47d84ea7c95258618bbfcf531d69c23e7b914f9276ae824cf560aa7d93f4",
             "18eb40dd2e8b2d17525cbec2ee0d2c9204d41e6661eeb3f9307a152564fe31d6",
             "d29e526140f8c0adb6b75bdc9b331856d00aee660efd9db14ba4e45db2171f86",
             "8d9fa7b20475c98ce2758598962e7fe7589e4ad0c0f7b85881935004a4b818d4",
             "4be3544cc78d599576466b1c98662b2583584a756f26455cd68b36f599de3ef6",
             "fdc5f078e2f20592cb0a398622e0e7a76b5fcc42a8f9efc914bc4765254893c2",
-            "b573be840e66a05e3d8c2a5029e045a2c933badc16b99edb5b836ab6f59d8c30"}}
+            "b573be840e66a05e3d8c2a5029e045a2c933badc16b99edb5b836ab6f59d8c30",
+            "95e1ff9dce77b1f43548f3a5658b4b9ea5ccb64802fe454c8179fb6b3de5f0a6"}}
     };
     class Change {public string Path,Backup;public byte[] Before,After,Original;}
 
