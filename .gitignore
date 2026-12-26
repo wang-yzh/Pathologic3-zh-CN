@@ -1,0 +1,10 @@
+*.exe
+*.bak
+*.assets
+*.dll
+*.log
+*.zip
+*.jsonl
+*.txt
+__pycache__/
+work/
