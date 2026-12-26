@@ -19,7 +19,12 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 def cues(text):
-    return [block.split(r'\n')[:2] for block in text.split(r'\n\n')]
+    result = []
+    for block in text.split(r'\n\n'):
+        number, timecode, *body = block.split(r'\n')
+        require(body and all(line.strip() for line in body), 'Empty subtitle cue: ' + number)
+        result.append((number, timecode, [controls.findall(line) for line in body]))
+    return result
 
 for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     file = Path(__file__).resolve().parents[1] / 'translations' / (table + '.tsv')
@@ -40,7 +45,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         if key in delta:
             zh = delta.pop(key)
             require(controls.findall(value) == controls.findall(zh), 'Control mismatch: ' + key)
-            if key.startswith('Videos.'):
+            if ' --> ' in value or key.startswith('Videos.'):
                 require(cues(value) == cues(zh), 'Cue mismatch: ' + key)
             lines[i] = '{' + key + '} ' + zh
     require(not delta, 'Missing keys: ' + ', '.join(delta))
