@@ -18,6 +18,12 @@ def require(ok, message):
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
+def segments(text):
+    # Adjacent split markers represent an intentional silent interval.
+    parts = re.split(r'<split=[^>]+>', text)
+    return [(bool(re.sub(r'<[^>]+>', '', part).strip()), controls.findall(part))
+            for part in parts]
+
 def cues(text):
     result = []
     for block in text.split(r'\n\n'):
@@ -45,6 +51,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         if key in delta:
             zh = delta.pop(key)
             require(controls.findall(value) == controls.findall(zh), 'Control mismatch: ' + key)
+            if '<split=' in value:
+                require(segments(value) == segments(zh), 'Subtitle segment mismatch: ' + key)
             if ' --> ' in value or key.startswith('Videos.'):
                 require(cues(value) == cues(zh), 'Cue mismatch: ' + key)
             lines[i] = '{' + key + '} ' + zh
