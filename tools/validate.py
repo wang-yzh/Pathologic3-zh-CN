@@ -45,6 +45,55 @@ def check_speakers(key, source, text, speakers):
         require(speakers.setdefault(canonical, name) == name, 'Inconsistent speaker: ' + key)
     return len(translated)
 
+# Build 26404273 uses two different concepts, sometimes in a single line.
+# Match whole words, not names like Notkin or generic lowercase kin.
+def check_story_terms(key, source, text, counts):
+    if 'Kin' in source:
+        if re.search(r'\bKin\b', source):
+            counts['Kin'] += 1
+            require('部族' in text or '族人' in text, 'Missing Kin reference: ' + key)
+            require('血亲' not in text or 'Kindred' in source, 'Kin confused with Kindred: ' + key)
+        if re.search(r'\bKindred\b', source):
+            counts['Kindred'] += 1
+            # Vlad is speaking about his son, not the Foreman's bond.
+            term = '亲骨肉' if 'Kindred blood' in source else '血亲'
+            require(term in text, 'Kindred context mismatch: ' + key)
+    if 'Living' in source and re.search(r'\b(?:House of|Home for) the Living\b', source, re.I):
+        counts['shelter'] += 1
+        require('活人之家' in text, 'Shelter name mismatch: ' + key)
+
+
+def check_monologues(entries):
+    # Compare only story titles, never the timing, labels or full dialogue:
+    # the same character may tell a substantially different story in Russian.
+    pairs = {}
+    for key, text in entries:
+        _, language, _, character, *_ = key.split('.')
+        titles = re.findall('《([^《》]+)》', text)
+        count = 0 if character in ('Mark', 'Oyun', 'Taya') else 2 if character == 'Grif' else 1
+        require(len(titles) == text.count('《') == text.count('》') == count,
+                'Monologue title count: ' + key)
+        if character == 'Mark':
+            role = '侏儒' if language == 'Russian' else '半人半兽'
+            require(role in text, 'Monologue role mismatch: ' + key)
+        takes = pairs.setdefault(character, {})
+        require(language not in takes, 'Duplicate monologue: ' + key)
+        takes[language] = (key, titles)
+    require(len(pairs) == 25, 'Unexpected monologue count')
+    distinct = {'Notkin': ('再添半个魂', '半魂帮'), 'Rubin': ('看守人', '侍奉者')}
+    for character, takes in pairs.items():
+        require(set(takes) == {'English', 'Russian'}, 'Missing monologue: ' + character)
+        en_key, en = takes['English']
+        ru_key, ru = takes['Russian']
+        if character in distinct:
+            left, right = distinct[character]
+            require(en == [left], 'Monologue title mismatch: ' + en_key)
+            require(ru == [right], 'Monologue title mismatch: ' + ru_key)
+        else:
+            require(en == ru, 'Monologue title mismatch: ' + ru_key + ' / ' + en_key)
+    print('Character monologues:', len(pairs), 'English/Russian pairs')
+
+
 def text_units(text):
     # An editorial budget, not measured pixels. Count punctuation and names,
     # not formatting tags. Treat ambiguous-width symbols as full width.
@@ -460,6 +509,7 @@ def check_coverage(table, key, value, delta):
     # dialogue-table rows (including weather projections) require a delta.
     require(key in delta, 'Missing dialogue or observation: ' + key)
 
+story_counts = {'Kin': 0, 'Kindred': 0, 'shelter': 0}
 pending = []
 for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     file = Path(__file__).resolve().parents[1] / 'translations' / (table + '.tsv')
@@ -494,6 +544,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     n_cues = n_parts = 0
     subtitle_keys = set()
     speakers = {}
+    monologues = []
     speaker_count = 0
     lines = raw.decode('utf-8-sig').split('\r\n')
     if table == 'English':
@@ -541,8 +592,12 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 timed, bounded = check_readability(key, zh)
                 n_cues += timed
                 n_parts += bounded
+            check_story_terms(key, value, zh, story_counts)
+            if table == 'English_Subtitles' and '.Characters.' in key and '.Theater.' in key:
+                monologues.append((key, zh))
             lines[i] = '{' + key + '} ' + zh
     if table == 'English_Subtitles':
+        check_monologues(monologues)
         require((speaker_count, len(speakers)) == (195, 38), 'Unexpected theatre labels')
         print('Theatre speaker labels:', speaker_count, 'distinct:', len(speakers))
         require((n_cues, n_parts) == (494, 129), 'Unexpected timed subtitle count')
@@ -565,6 +620,9 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     else:
         require(actual == target_hash, 'Output mismatch: ' + table)
     print(table, len(rows), actual)
+
+require(story_counts == {'Kin': 180, 'Kindred': 15, 'shelter': 33}, 'Unexpected story term coverage')
+print('Story terms (keys):', story_counts)
 
 # Do not change any headers if a later table fails validation.
 for file, content in pending:

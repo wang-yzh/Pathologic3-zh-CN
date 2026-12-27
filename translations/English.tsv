@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	b6f1856b58501746abacb97a456f1d6795850e6c867bcf30d0584761c7e64b06
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	9725e3f9ddab071b3ccc871d214727c8d438063ca577a518d3e33fa00ba0961d
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -2057,7 +2057,7 @@ Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_RuleTheTown.Description	小奥尔
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_RuleTheTown.Name	弗拉德去职
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_ShadyCure.Description	镇上有人在分发一种来历可疑的沙疫“解药”。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_ShadyCure.Name	可疑的药物
-Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_StopVlad.Description	小弗拉德打算拿草原人一种可疑的偏方来救全镇。得趁事情还没闹到不可收拾，立刻跟他谈谈。
+Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_StopVlad.Description	小弗拉德打算用草原部族的一种可疑偏方救全镇。趁事情还没闹到不可收拾，我得马上找他谈谈。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_StopVlad.Name	好心铺就的路
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Bargain.Description	我不能收走弗拉德的“疫苗”，却什么都不给镇民。先在实验室里看看它的成分。
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Bargain.Name	有来有往
@@ -2081,7 +2081,7 @@ Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_GuineaPig.Description	原来当�
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_GuineaPig.Name	小白鼠
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_IntercurrentDisease.Description	舞女体内的另一种病或许抑制了沙疫。我得找到更多这样的病例。
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_IntercurrentDisease.Name	并发感染
-Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_Pub.Description	小弗拉德在安德烈的酒馆里试用过一种草原人治沙疫的药。
+Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_Pub.Description	小弗拉德在安德烈的酒馆里试过一种药，是草原部族用来治沙疫的。
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_Pub.Name	弗拉德的试验
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_SandPlague.Description	弗拉德的“血清”里有沙疫培养物。
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_SandPlague.Name	分析死人粥
@@ -2973,7 +2973,7 @@ Minds2.Days.Day8.Day8_Q4_NightmareOnLurichevaStreet.Day8_Q4_MM_WalkedAlone.Descr
 Minds2.Days.Day8.Day8_Q4_NightmareOnLurichevaStreet.Day8_Q4_MM_WalkedAlone.Name	幕外
 Minds2.Days.Day8.Day8_Q4_NightmareOnLurichevaStreet.Day8_Q4_MM_WalkedTogether.Description	尤利娅走完了自己画下的那条线。她没疯，却失去了对自己的信心。也许再也找不回来了。
 Minds2.Days.Day8.Day8_Q4_NightmareOnLurichevaStreet.Day8_Q4_MM_WalkedTogether.Name	破碎的人生
-Minds2.Days.Day8.Day8_Q5.1_VladTheTable.Day8_Q5.1_MM_CheckVlad.Description	小弗拉德·奥尔吉姆斯基本该被部族撕成碎片……可他逃过一劫。得去玛丽亚那里，确认他平安无事。
+Minds2.Days.Day8.Day8_Q5.1_VladTheTable.Day8_Q5.1_MM_CheckVlad.Description	小弗拉德·奥尔吉姆斯基原本会被部族撕成碎片……可这事从未发生过。得去玛丽亚那儿确认他平安无事。
 Minds2.Days.Day8.Day8_Q5.1_VladTheTable.Day8_Q5.1_MM_CheckVlad.Name	奇迹生还
 Minds2.Days.Day8.Day8_Q5.1_VladTheTable.Day8_Q5.1_MM_VladIsOk.Description	小弗拉德安然无恙。可如今他成了玛丽亚忠实的仆人，成了她众多仰慕者中的一个。他不再是家族的继承人了。
 Minds2.Days.Day8.Day8_Q5.1_VladTheTable.Day8_Q5.1_MM_VladIsOk.Name	新身份
@@ -3561,7 +3561,7 @@ Minds2.Days.KeyNodes.KeyNode_NoTwelveDay.Description	我没解开瘟疫之谜，
 Minds2.Days.KeyNodes.KeyNode_NoTwelveDay.Name	缺乏好奇心
 Minds2.Days.KeyNodes.KeyNode_NotkinIsDead.Description	沙疫夺走了帮主诺特金的性命
 Minds2.Days.KeyNodes.KeyNode_NotkinIsDead.Name	诺特金之殇
-Minds2.Days.KeyNodes.KeyNode_OyunIsDead.Description	无能的工头奥云死在了自己族人手里
+Minds2.Days.KeyNodes.KeyNode_OyunIsDead.Description	无能的工头奥云死在了自己的血亲手里
 Minds2.Days.KeyNodes.KeyNode_OyunIsDead.Name	杀害伊西多尔的凶手
 Minds2.Days.KeyNodes.KeyNode_PartOfSimon.Description	伊西多尔·布拉赫的书房里藏着西蒙的一道回声
 Minds2.Days.KeyNodes.KeyNode_PartOfSimon.Name	记忆
