@@ -4,7 +4,11 @@
 
 [下载安装器](https://github.com/wang-yzh/Pathologic3-zh-CN/releases/download/v0.70.0/Pathologic3-ZH.exe) · [键鼠和手柄速查](CONTROLS.md) · [版本与校验值](https://github.com/wang-yzh/Pathologic3-zh-CN/releases) · [反馈错译或缺字](https://github.com/wang-yzh/Pathologic3-zh-CN/issues)
 
-**v0.70.0 是部分汉化预览，不是完整汉化。** 本版校订 126 条译文。键盘按住 Shift 冲刺，手柄按一下左摇杆切换冲刺。使用左轮手枪时，停下冲刺，按住瞄准键。详见[武器轮盘与瞄准](CONTROLS.md#武器轮盘与瞄准)。操作、界面、教程、任务、剧情和字幕均已有中文；尚未实机通关。译稿由 GPT-6.3 Astra 完成，未经全流程人工校对。仅适配 Steam Windows Build **26404273** 的指定文件版本。
+**v0.70.0 · Steam Windows Build 26404273 · 简体中文译稿完成**
+
+本版已完成三份本地化表中可识别的玩家文本翻译，涵盖操作、界面、教程、任务、剧情对白和字幕。保留原署名、技术参数、部分原作外语及开发占位等。尚未实机通关，图片或程序内写死的文字可能仍是外文。 译稿未经全流程人工校对，字体、排版和字幕同步仍需在游戏中验证。
+
+本版校订 126 条译文。键盘按住 Shift 冲刺，手柄按一下左摇杆切换冲刺。使用左轮手枪时，停下冲刺，按住瞄准键。详见[武器轮盘与瞄准](CONTROLS.md#武器轮盘与瞄准)。
 
 ## 安装与还原
 
