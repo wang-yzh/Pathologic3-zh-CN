@@ -619,6 +619,67 @@ def check_place_names(lines, delta):
             require(other.setdefault(title, delta[key]) == delta[key], 'Marker title mismatch: ' + key)
     print('Marker titles:', len(markers), 'including', matched, 'matched to map locations')
 
+def check_barter(labels):
+    # Entering barter and completing a trade use different actions. Discard
+    # removes the item; neither quick move nor split is a discard operation.
+    expected = {
+        'UI.Interact.Trade': '以物易物',
+        'UI.Menu.BottomButtons.Trade': '确认交易',
+        'UI.ContextMenu.Items.FastMove': '快速移动',
+        'UI.ContextMenu.Items.FastMoveBack': '快速移动',
+        'UI.ContextMenu.Items.Drop': '永久丢弃',
+        'UI.ContextMenu.Items.Split': '拆分堆叠',
+        'UI.Inventories.DividePanel.Title': '拆分堆叠',
+        'UI.ContextMenu.Items.Use': '使用物品',
+        'UI.ControlsInfo.UseItem': '使用物品',
+        'UI.ControlsInfo.ContextMenu': '物品菜单',
+        'UI.Menu.BottomButtons.ContextMenu': '物品菜单',
+        'UI.ControlsInfo.Loot': '拿取物品',
+        'UI.ControlsInfo.AddToSlot': '放入快捷栏',
+        'UI.DifficultyWindow.DifficultyMenuItems.GameProfile': '玩家档案',
+        'UI.Menu.Profiles.DeleteProfile': '删除玩家档案',
+        'UI.Menu.BottomButtons.ProfileDelete': '删除玩家档案',
+    }
+    for key, text in expected.items():
+        require(labels[key] == text, 'Inventory action mismatch: ' + key)
+    for suffix, terms in [('HowToBuy', ('对方的背包', '对方的交易栏')),
+                          ('HowToSell', ('自己的背包', '我这边的交易栏')),
+                          ('Price', ('总价至少', '背包', '放得下'))]:
+        key = 'Notifications.Tutorial.Notification_Barter' + suffix + 'Tutorial.Description'
+        require(all(term in labels[key] for term in terms), 'Barter help mismatch: ' + key)
+    # The quest checks ordinary Tabacco in Backpack, not the Fast1..4 slots.
+    key = 'Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_NoMask.Description'
+    item = labels['Items.Metabolism.Tabacco.Name']
+    require(item == '烟草' and '五份' + item + '换一副面具' in labels[key] and '背包' in labels[key]
+            and '衣袋里的不算' in labels[key] and '颠茄' not in labels[key], 'Mask objective mismatch: ' + key)
+
+
+def check_trade_dialogue(labels):
+    grif = 'Dialogs2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_Grif_Trade.'
+    masks = 'Dialogs2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_SoulAndHalves_'
+    for key, other in [(grif + '9819', grif + '11301'),
+                       (masks + 'Trophies.51354', masks + 'Barter.55942')]:
+        require(labels[key] == labels[other], 'Trade echo mismatch: ' + key)
+    for number in ('3176', '5161', '6984'):
+        key = grif + number
+        require('拔光了毛，丢进锅里熬汤' in labels[key], 'Trade threat mismatch: ' + key)
+    for part, term in [('Trophies.46083', '一巴掌'), ('Trophies.62748', '一巴掌'),
+                       ('Trophies.49371', '五根，五份'), ('Trophies.51354', '五份烟草'),
+                       ('Barter.8204', '五份烟草'), ('Barter.49177', '天黑以前')]:
+        key = masks + part
+        require(term in labels[key], 'Mask barter mismatch: ' + key)
+
+
+def check_grief_voice(key, text):
+    # The English and Russian performances tell different jokes at these IDs.
+    for language, prefix, terms in [('English', 'Eng_BadGrief_', {'01': '大智若愚', '02': '天堂', '19': '瘤子', '24': '傻子'}),
+                                    ('Russian', 'BadGrief', {'01': '公鸡', '02': '十字', '19': '周二', '24': '脑子'})]:
+        stem = 'Voiceover.' + language + '.Characters.Grif.All.' + prefix
+        if key.startswith(stem):
+            term = terms.get(key[len(stem):].split('.')[0])
+            require(not term or term in text, 'Grief voice mismatch: ' + key)
+
+
 def check_inventory(labels):
     tip = 'UI.Inventories.ItemTooltips.Item'
     fields = {
@@ -962,6 +1023,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                     inspector[key] = zh
                 if '.Theater.' in key:
                     speaker_count += check_speakers(key, value, zh, speakers)
+                check_grief_voice(key, zh)
                 timed, bounded = check_readability(key, zh)
                 n_cues += timed
                 n_parts += bounded
@@ -996,6 +1058,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_command_labels(base_labels)
         check_decrees(base_labels)
         check_inventory(base_labels)
+        check_barter(base_labels)
         check_samples(base_labels)
         check_recipe_effects(base_labels)
         check_lookup_labels(base_labels)
@@ -1004,6 +1067,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         print('Base: 7479 nonempty translations, 18 Russian-backed UI fields and 24 Russian-backed lookup sources')
     if table == 'English_Dialogs':
         check_observer_echoes(dialogue_labels)
+        check_trade_dialogue(dialogue_labels)
         require(len(rows) == 49704, 'Unexpected translated dialogue count')
         print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))

@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	e747efca8569e8121cdb91c04504258ebeea2ee0c5c9d1b41ef8d0831468ab7e
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	db791847f1c990dfbd22d92be471363a62a3ec1ca4459d28cb76ee2d06d0d9cf
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -412,7 +412,7 @@ Items.AnalyserItems.Day5_Q7_HeartDead_Analyser.Name	死去的心脏（已检验�
 Items.AnalyserItems.Day5_Q7_Heart_Analyser.Description2	我在活组织里找到了活菌！有了它，就能制出疫苗，保护其他城市和国家免遭这场瘟疫。
 Items.AnalyserItems.Day5_Q7_Heart_Analyser.Description	也许，这是战胜瘟疫的第一步。
 Items.AnalyserItems.Day5_Q7_Heart_Analyser.Name	娜拉的心脏（已检验）
-Items.Barter.Artistic_Clocks.Description	镇上的钟表，要走错就一起走错，要停就一起停。莫非它们本就是同一架机器？
+Items.Barter.Artistic_Clocks.Description	镇上的钟表，走偏了就一起偏，停了就一起停。莫非共用一套机芯？
 Items.Barter.Artistic_Clocks.Name	怀表
 Items.Barter.Bachelor_Clocks.Description	上大学头一天，妮卡送了我这块表。表盖上刻着“Ad Multos Annos”——愿你长命百岁。
 Items.Barter.Bachelor_Clocks.Name	新生的怀表
@@ -420,31 +420,31 @@ Items.Barter.Beetle.Description	有的节肢动物长生不死，有的活不过
 Items.Barter.Beetle.Name	甲虫
 Items.Barter.Butterfly.Description	一条丑毛虫愚蠢而美丽的结局。
 Items.Barter.Butterfly.Name	盒中蝶
-Items.Barter.Button.Description	对人来说是个小玩意儿。对布娃娃来说，却是整整一只眼睛。
+Items.Barter.Button.Description	在人手里不过是颗纽扣。到了布娃娃脸上，就是一整只眼睛。
 Items.Barter.Button.Name	纽扣
 Items.Barter.Cigarette_Case.Description	贴胸口放着正好。能挡一颗子弹。
 Items.Barter.Cigarette_Case.Name	烟盒
-Items.Barter.Collectible_Pen.Description	签情书也好，签死刑令也好，它一概无动于衷。
+Items.Barter.Collectible_Pen.Description	签情书，签死刑令，笔尖都一样冷漠。
 Items.Barter.Collectible_Pen.Name	钢笔
 Items.Barter.Lense.Description	想换个眼光看世界，犯不着求助于神秘学。用谢拉菲玛的话说，“奇迹就住在你的指甲盖上”。
 Items.Barter.Lense.Name	透镜
-Items.Barter.LootBox.Description	包着几件有用的小玩意儿。拆开才能拿到手。
+Items.Barter.LootBox.Description	里面包着几件有用的小玩意儿。得拆开才拿得到。
 Items.Barter.LootBox.Name	包裹
-Items.Barter.Marbles.Description	孩子们透过珠子看世界，天地就颠倒了，像在拍电影。
+Items.Barter.Marbles.Description	孩子们透过玻璃珠看出去，整个世界就上下颠倒了，像在拍电影。
 Items.Barter.Marbles.Name	玻璃弹珠
-Items.Barter.Needle.Description	锐利，透彻，像医生的目光。
+Items.Barter.Needle.Description	又尖又利，像医生的目光，能把人看穿。
 Items.Barter.Needle.Name	针
 Items.Barter.Nutshell.Description	本地孩子相信，坚果能收住死人的魂。他们说这“跟多面体一样”。天知道是什么意思。
 Items.Barter.Nutshell.Name	坚果壳
-Items.Barter.Paper_Bull.Description	尾巴翘得好不神气。
+Items.Barter.Paper_Bull.Description	尾巴高高翘着，好不神气。
 Items.Barter.Paper_Bull.Name	纸牛
-Items.Barter.Ring.Description	首尾相接，周而复始。像钟面，像四季，也像人的疑心。
+Items.Barter.Ring.Description	首尾相接，兜一圈又回到原处。钟面如此，四季如此，疑心也是。
 Items.Barter.Ring.Name	戒指
-Items.Barter.Safety_Pin.Description	尖刺只是藏了起来，并没有拔掉。
+Items.Barter.Safety_Pin.Description	针尖只是藏了起来，并没有消失。
 Items.Barter.Safety_Pin.Name	别针
 Items.Barter.Silver_Chain.Description	或许也可以叫镣铐。
 Items.Barter.Silver_Chain.Name	链子
-Items.Barter.Tweezers.Description	像个问到点子上的问题，连最顽固的污垢也能剔出来。
+Items.Barter.Tweezers.Description	跟问到点子上的问题一样，藏得再深的脏东西也能给它夹出来。
 Items.Barter.Tweezers.Name	镊子
 Items.BulletGenerator.Probe.Description2	从疫区取得的神秘样本。是孢子，还是鳞片？能否用它来对付瘟疫？
 Items.BulletGenerator.Probe.Description	它在……呼吸？可气息越来越弱，活不到明天了。
@@ -620,7 +620,7 @@ Items.Days.Day5.Day5_Q9_KaterinaIsAddict.Day5_Q9_Bell.Description2	有人靠吹�
 Items.Days.Day5.Day5_Q9_KaterinaIsAddict.Day5_Q9_Bell.Description	叮，咚，叮。
 Items.Days.Day5.Day5_Q9_KaterinaIsAddict.Day5_Q9_Bell.Name	萨布罗娃的铃铛
 Items.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_HoundMask.Description2	用兽面约束兽性。
-Items.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_HoundMask.Description	粗麻布缝的，塞满了干草，一股狗味。
+Items.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_HoundMask.Description	粗麻布缝的，里面塞满了干草，闻着一股狗味。
 Items.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_HoundMask.Name	狗头帮面具
 Items.Days.Day6.Day6_Q11_InfectingTheBull.Day6_Q11_InfectedBlood.Description2	喝吧，公牛，喝下人血。
 Items.Days.Day6.Day6_Q11_InfectingTheBull.Day6_Q11_InfectedBlood.Description	试管里的死亡。
@@ -2289,11 +2289,11 @@ Minds2.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_MM_Parasites.Description	我怎么
 Minds2.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_MM_Parasites.Name	老鼠
 Minds2.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_MM_RatProphet.Description	卡捷琳娜·萨布罗娃说，夜里走上通天梯，摇响铃铛就能召来老鼠先知。
 Minds2.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_MM_RatProphet.Name	奇闻
-Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_GrifIsDead.Description	……可如今格里夫死了，我再也没法问他了。
+Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_GrifIsDead.Description	……可格里夫已经死了。想问也没得问了。
 Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_GrifIsDead.Name	线索断了
-Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_GrifJoint.Description	格里夫答应跟我做买卖，不过要价不低。
+Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_GrifJoint.Description	格里夫肯跟我以物易物了。不过，想从他手里换到东西，代价可不小。
 Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_GrifJoint.Name	格里夫的地盘
-Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_Supplier.Description	过去给卡捷琳娜·萨布罗娃供应吗啡的是格里夫。
+Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_Supplier.Description	原来，一直给卡捷琳娜·萨布罗娃供应吗啡的人是格里夫。
 Minds2.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_MM_Supplier.Name	供货人
 Minds2.Days.Day5.Day5_Q14_ExtraditionOfRubin.Day5_Q14_MM_ExtraditionOfRubin1.Description	凯恩家托我寻找西蒙的遗体。如今找到了，他们有权知道。
 Minds2.Days.Day5.Day5_Q14_ExtraditionOfRubin.Day5_Q14_MM_ExtraditionOfRubin1.Name	告发他？
@@ -2471,7 +2471,7 @@ Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_Monsters.De
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_Monsters.Name	草原上的可怖奇观
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_Roar.Description	我有把左轮手枪。本地的邪物也好，野兽也好，人也好，都不是它的对手。没什么可怕的。
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_Roar.Name	要跑吗？
-Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_SteppeWolf.Description	原来怪物是狗头帮的一个女孩。面具遭窃，她就变野了。偷牛的事她可干不来。
+Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_SteppeWolf.Description	原来那头怪物是狗头帮的一个女孩。面具一丢，她就野了。偷牛？她可没这本事。
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_SteppeWolf.Name	Cave canem（当心恶犬）
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_Vigilantes.Description	镇民举着草叉和火把聚到一起，要去打怪物。照他们那副迷信的性子……恐怕会干出无可挽回的事。
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_1.Day6_Q10_1_MM_Vigilantes.Name	私刑
@@ -2479,13 +2479,13 @@ Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_2.Day6_Q10_2_MM_Notkin.Desc
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_2.Day6_Q10_2_MM_Notkin.Name	开门见山
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_2.Day6_Q10_2_MM_Silence.Description	半魂帮的人是擅自行动的。诺特金不肯出卖他们。我还指望什么呢……
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_2.Day6_Q10_2_MM_Silence.Name	闭口不言
-Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_Cache.Description	半魂帮把偷来的狗脸藏在仓库区的某个地方。或许一副面具就能让那狗姑娘重返文明……
+Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_Cache.Description	半魂帮把偷来的“狗脸”藏在仓库区。也许给那姑娘找副面具，她就肯回到人群里了……
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_Cache.Name	藏匿处
-Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_Mask.Description	半魂帮慷慨地分给我一副狗面具。剩下的就看孩子帮派之间的外交手腕了。
+Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_Mask.Description	半魂帮倒大方，分了我一副狗头帮面具。剩下那些，就让孩子们自己去交涉吧。
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_Mask.Name	特辖军的贡品
-Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_NoMask.Description	我那番慷慨激昂的外交辞令没起作用。不过孩子们愿意做笔明码实价的买卖：五把烟草换一副面具。
-Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_NoMask.Name	假面舞会的规矩破了
-Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_4.Day6_Q10_4_MM_HaveMask.Description	一副面具能把草原上的怪物变回人。
+Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_NoMask.Description	我费尽口舌也没说动他们。孩子们倒肯以物易物：用五份烟草换一副面具。得把烟草放在背包里，衣袋里的不算。
+Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_3.Day6_Q10_3_MM_NoMask.Name	坏了假面舞会的规矩
+Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_4.Day6_Q10_4_MM_HaveMask.Description	一副面具，就能让草原上那头怪物变回人。
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_4.Day6_Q10_4_MM_HaveMask.Name	孩子们的信念
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_4.Day6_Q10_4_MM_Human.Description	面具刚戴上，女孩就像变了个人。现在她肯回到人群里去了。好强的自我暗示……还是说，这只是孩子的游戏？
 Minds2.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_4.Day6_Q10_4_MM_Human.Name	重获人性
@@ -4120,9 +4120,9 @@ Notifications.Tutorial.ConcentrationMode.Notification_FindMind.Description	在�
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_Apathy.Description	淡漠几乎把我吞没了。我得提提神。药物也好，别的什么也好……
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_LowHp.Description	再这样下去，我就要投入死亡的怀抱了。得找药，不然我活不下去。
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_Psychosis.Description	躁狂快到顶了！稳住，丹科夫斯基……找点镇静剂。
-Notifications.Tutorial.Matches.Notification_ChooseMatchSlot.Description	用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换快捷栏位，选中火柴。
+Notifications.Tutorial.Matches.Notification_ChooseMatchSlot.Description	用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换快捷栏，选中装有火柴的那一格。
 Notifications.Tutorial.Matches.Notification_LightAFire.Description	按 <InputActions/Inventory/UseSelectedSlot> 划燃火柴，扔向柴堆。
-Notifications.Tutorial.Matches.Notification_PlaceTheMatch.Description	要生火，先按 <InputActions/UI/Inventory> 打开背包，把火柴放进衣袋。
+Notifications.Tutorial.Matches.Notification_PlaceTheMatch.Description	要生火，得把火柴放在手边。按 <InputActions/UI/Inventory> 打开背包，把火柴移到衣袋（快捷栏）里。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Description	按 <InputActions/UI/Mind> 查看思维导图。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Name	按 <InputActions/UI/Mind> 查看思维导图。
 Notifications.Tutorial.Notification_AmalgamMeter.Description	要回忆过去，就得消耗汞齐。
@@ -4135,11 +4135,11 @@ Notifications.Tutorial.Notification_BachelorSenseTutorial.Description	有些物�
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Name	凝神细看
 Notifications.Tutorial.Notification_BachelorToolTutorial.Description	按住 <InputActions/Weapon/Shoot> 蓄力。摆锤停下时松开。
 Notifications.Tutorial.Notification_BachelorToolTutorial.Name	原型机
-Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Description	要换到对方的东西，先把想要的物品放进对方那边的交易栏。
+Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Description	想换什么，就把它从对方的背包移到对方的交易栏里。
 Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Name	以物易物
-Notifications.Tutorial.Notification_BarterHowToSellTutorial.Description	有来有往才叫交易。把我愿意拿来交换的物品放进自己这边的交易栏。
+Notifications.Tutorial.Notification_BarterHowToSellTutorial.Description	有来有往。我得从自己的背包里挑些东西，放进我这边的交易栏。
 Notifications.Tutorial.Notification_BarterHowToSellTutorial.Name	以物易物
-Notifications.Tutorial.Notification_BarterPriceTutorial.Description	我拿出的东西至少得和想换的一样值钱，否则对方不会答应。
+Notifications.Tutorial.Notification_BarterPriceTutorial.Description	我拿出的东西，总价至少得跟对方的一样高。背包里还得放得下换来的东西。
 Notifications.Tutorial.Notification_BarterPriceTutorial.Name	公平交易
 Notifications.Tutorial.Notification_BiopsyGlassesTutorial.Description	组织样本放在载玻片上。助手会备足载玻片。
 Notifications.Tutorial.Notification_BiopsyGlassesTutorial.Name	显微镜
@@ -4203,11 +4203,11 @@ Notifications.Tutorial.Notification_HowKillShabnak.Description	找到沙布纳�
 Notifications.Tutorial.Notification_HowKillShabnak.Name	疫源
 Notifications.Tutorial.Notification_HowKillShabnakGamepad.Description	找到沙布纳克后，按住 <InputActions/UI/WeaponSelector> 选择原型机的射弹模式，再按 <InputActions/Weapon/Shoot> 开火。击中她就能减轻疫情。我只有一次机会。
 Notifications.Tutorial.Notification_HowKillShabnakGamepad.Name	疫源
-Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Description	火柴、药瓶这类小东西，放在衣袋（快捷栏）里，比每次都翻背包方便。
+Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Description	总不能每用一根火柴、一支药，就翻一遍背包。随手要用的东西，放在衣袋（快捷栏）里最方便。
 Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_LightBonfiresTutorial.Description	这个街区已被感染，封锁了。只有点起几堆篝火，我才能离开。
 Notifications.Tutorial.Notification_LightBonfiresTutorial.Name	信号篝火
-Notifications.Tutorial.Notification_LootingTutorial.Description	孩子们会给有用的东西做记号。按住 <InputActions/Weapon/Tags> 进入专注模式，就能找到它们。
+Notifications.Tutorial.Notification_LootingTutorial.Description	孩子们会给有用的东西做记号。按住 <InputActions/Weapon/Tags> 进入专注模式，就能发现它们。
 Notifications.Tutorial.Notification_LootingTutorial.Name	搜寻与采集
 Notifications.Tutorial.Notification_MapAddPointTutorial.Description	小镇由一个个街区连成。按 <InputActions/Map/AddOrRemovePointHint> 添加途经点；再选一次路线终点，就能撤掉最后一段路。先去哪儿、再去哪儿，由我决定。
 Notifications.Tutorial.Notification_MapAddPointTutorial.Name	规划路线
@@ -4221,7 +4221,7 @@ Notifications.Tutorial.Notification_MapStepByStepTutorial.Description	我也可�
 Notifications.Tutorial.Notification_MapStepByStepTutorial.Name	规划路线
 Notifications.Tutorial.Notification_MedicalAddictionTutorial.Description	存药撑不了多久。每用一次，药效就会减弱。在这里，我能配出比本地的药更强效的制剂。
 Notifications.Tutorial.Notification_MedicalAddictionTutorial.Name	成瘾
-Notifications.Tutorial.Notification_MedicalLootTutorial.Description	药物能改变我的精神状态。有的使我淡漠，有的令我躁狂。我得同时留意自己的心境和剩下的药量。
+Notifications.Tutorial.Notification_MedicalLootTutorial.Description	药物会影响我的心境。有的让人更淡漠，有的让人愈发躁狂。得留心自己的精神状态，也得随时看看还剩多少药。
 Notifications.Tutorial.Notification_MedicalLootTutorial.Name	心绪起伏
 Notifications.Tutorial.Notification_MicroscopeFocusTutorial.Description	用 <InputActions/Microscope/Distinctness> 调焦，就能把细菌看得更清楚。
 Notifications.Tutorial.Notification_MicroscopeFocusTutorial.Name	微观世界
@@ -4261,7 +4261,7 @@ Notifications.Tutorial.Notification_QuestResetTutorial.Description	照先前的�
 Notifications.Tutorial.Notification_QuestResetTutorial.Name	改写往事
 Notifications.Tutorial.Notification_QuestResetTutorial_Special.Description	我能改写过去。<i>对准齿轮形节点按 <InputActions/Hints/MindQuestResetHint>，标记重置。节点变红后，等这一天开始，通往该节点的整串事件才会被撤销。旁人会忘记说过的话，我也会失去这段故事里得到的遗物。</i>我必须重置第四天那次失败的出逃，否则明天醒来还在牢里。
 Notifications.Tutorial.Notification_QuestResetTutorial_Special.Name	改写出逃的结局
-Notifications.Tutorial.Notification_QuickSlotTutorial.Description	把消耗品放进衣袋，就能随手取用。按 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换快捷栏位，再按 <InputActions/Inventory/UseSelectedSlot> 使用选中的物品。
+Notifications.Tutorial.Notification_QuickSlotTutorial.Description	把消耗品放进衣袋。用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 选中一格，再按 <InputActions/Inventory/UseSelectedSlot> 使用。
 Notifications.Tutorial.Notification_QuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_RushTutorial.Description	躁狂高涨，世界便会加速，我的健康也会受损。再过了头，眼前竟会浮现指路的线索。
 Notifications.Tutorial.Notification_RushTutorial.Name	躁狂
@@ -5524,7 +5524,7 @@ QuestMarkers.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_Exit.Description	萨布罗夫
 QuestMarkers.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_Exit.Name	街区入口
 QuestMarkers.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_StairwayToHeaven.Description	老鼠先知？这又是什么妖术？今晚就能见分晓。
 QuestMarkers.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_StairwayToHeaven.Name	通天梯
-QuestMarkers.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_GrifBase.Description	格里夫给萨布罗娃供过吗啡。他手里的货对我也许也有用。我要逮他个现行。
+QuestMarkers.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_GrifBase.Description	格里夫给萨布罗娃供过吗啡。说不定我也用得上他的货。得趁线索还新鲜，去逮他个现行。
 QuestMarkers.Days.Day5.Day5_Q11_TradeWithGrif.Day5_Q11_GrifBase.Name	格里夫的老巢
 QuestMarkers.Days.Day5.Day5_Q14_ExtraditionOfRubin.Day5_Q14_Crucible.Description	凯恩家在找西蒙的遗体。如今遗体找到了，他们有权知道。
 QuestMarkers.Days.Day5.Day5_Q14_ExtraditionOfRubin.Day5_Q14_Crucible.Name	熔炉
@@ -5574,11 +5574,11 @@ QuestMarkers.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Square.Description	我的�
 QuestMarkers.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Square.Name	剧院前广场
 QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_Castle.Description	半魂帮的首领在这里坐镇。
 QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_Castle.Name	半魂帮堡垒
-QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_TrainsCemetery_Mask.Description	这里栖息着一头怪物。我有办法让它变回人形。
+QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_TrainsCemetery_Mask.Description	那头怪物就在火车坟场。我有办法让她变回人了。
 QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_TrainsCemetery_Mask.Name	火车坟场
 QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_TrainsCemetery_Monster.Description	有人在这里听见怪物的吼声。草原上有狼吗？
 QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_TrainsCemetery_Monster.Name	火车坟场
-QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_Warehouses.Description	半魂帮偷了狗头帮的“脸”，藏在仓库外面的某个地方。
+QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_Warehouses.Description	半魂帮偷走了狗头帮的“脸”。得去仓库区找找，就藏在仓库外头。
 QuestMarkers.Days.Day6.Day6_Q10_ChildFaceStealing.Day6_Q10_Warehouses.Name	仓库区
 QuestMarkers.Days.Day6.Day6_Q11_InfectingTheBull.Day6_Q11_Hospital_Bull.Description	医院门口有个代表团等着我接见。
 QuestMarkers.Days.Day6.Day6_Q11_InfectingTheBull.Day6_Q11_Hospital_Bull.Name	医院
@@ -6529,11 +6529,11 @@ UI.ConfirmDialogs.TabletDiagnosis.Cancel	<InputActions/UI/Cancel> 再想想
 UI.ConfirmDialogs.TabletDiagnosis.Confirm	<InputActions/UI/ConfirmDialog> 确认
 UI.ConfirmDialogs.TabletDiagnosis.Description	今天的调查将到此为止。傍晚回到静水居，你就会得知诊断是否正确。
 UI.ConfirmDialogs.TabletDiagnosis.Title	确定要提交诊断吗？
-UI.ContextMenu.Items.Drop	丢弃
-UI.ContextMenu.Items.FastMoveBack	移动
-UI.ContextMenu.Items.FastMove	移动
-UI.ContextMenu.Items.Split	拆分物品
-UI.ContextMenu.Items.Use	使用
+UI.ContextMenu.Items.Drop	永久丢弃
+UI.ContextMenu.Items.FastMoveBack	快速移动
+UI.ContextMenu.Items.FastMove	快速移动
+UI.ContextMenu.Items.Split	拆分堆叠
+UI.ContextMenu.Items.Use	使用物品
 UI.ControlsInfo.AddToCraft	添加原料
 UI.ControlsInfo.AddToSlot	放入快捷栏
 UI.ControlsInfo.Add	添加
@@ -6541,7 +6541,7 @@ UI.ControlsInfo.Aim	瞄准
 UI.ControlsInfo.Barter	长按以物易物
 UI.ControlsInfo.Camera	镜头
 UI.ControlsInfo.CharacterScreenOpenDossier	打开人物档案
-UI.ControlsInfo.ContextMenu	打开菜单
+UI.ControlsInfo.ContextMenu	物品菜单
 UI.ControlsInfo.DialogNavigation	选择回答
 UI.ControlsInfo.FastSlot	使用快捷栏物品
 UI.ControlsInfo.Gun	拔枪／收枪
@@ -6553,7 +6553,7 @@ UI.ControlsInfo.InspectionTagsModeOn	进入检查模式
 UI.ControlsInfo.Interact	轻按交互
 UI.ControlsInfo.Inventory	背包
 UI.ControlsInfo.LoadSave	读取存档
-UI.ControlsInfo.Loot	拿取
+UI.ControlsInfo.Loot	拿取物品
 UI.ControlsInfo.MapAddOrRemovePoint	添加／移除途经点
 UI.ControlsInfo.MapRemoveAllPoints	清空路线
 UI.ControlsInfo.MapRemoveLastPoint	移除末尾途经点
@@ -6808,8 +6808,8 @@ UI.DifficultyWindow.DifficultyHardDescription.One	<b>挑战严酷。</b>极端�
 UI.DifficultyWindow.DifficultyHardDescription.Three	<b>外面的世界危机四伏。</b>歹徒肆无忌惮，沙布纳克更是致命。
 UI.DifficultyWindow.DifficultyHardDescription.TwoTwo	<b>心神濒临崩溃。</b>淡漠增长极快。躁狂让你难以奔跑，消耗品的效果减弱，心脏也随时可能停跳。
 UI.DifficultyWindow.DifficultyHardDescription.Two	<b>管理小镇困难重重。</b>你必须研制疫苗、清除疫源、慎选法令，做出艰难的抉择。
-UI.DifficultyWindow.DifficultyMenuItems.CreateProfile	<InputActions/UI/ConfirmDialog> 创建档案
-UI.DifficultyWindow.DifficultyMenuItems.GameProfile	游戏档案
+UI.DifficultyWindow.DifficultyMenuItems.CreateProfile	<InputActions/UI/ConfirmDialog> 创建玩家档案
+UI.DifficultyWindow.DifficultyMenuItems.GameProfile	玩家档案
 UI.DifficultyWindow.DifficultyNormalDescription.Five	<b>在不同日子间穿行要付出代价。</b>只有在最绝望的境地，汞齐容器才会受损。
 UI.DifficultyWindow.DifficultyNormalDescription.Four	<b>外面的世界险象环生。</b>左轮手枪可以震慑歹徒。疫区的危险会造成严重伤害。沙布纳克不容小觑。
 UI.DifficultyWindow.DifficultyNormalDescription.One	<b>标准挑战。</b>小镇的处境和学士的精神状态都需要时刻留意，但还不必采取非常手段。
@@ -6893,8 +6893,8 @@ UI.Interact.Break	打碎
 UI.Interact.BrewTheVaccine	研制疫苗
 UI.Interact.Cloud	思绪
 UI.Interact.Complete	完成
-UI.Interact.DialogUnavailableApat	说了又有什么用……什么都无所谓了……
-UI.Interact.DialogUnavailablePsycho	我没法跟人说话！整个世界都在我耳边嗡嗡作响！
+UI.Interact.DialogUnavailableApat	什么都无所谓了……这么淡漠，还有必要开口吗……
+UI.Interact.DialogUnavailablePsycho	我没法跟人说话！躁狂发作了，整个世界都在我耳边嗡嗡响！
 UI.Interact.Dialog	交谈
 UI.Interact.Digging	挖掘
 UI.Interact.Disable	关闭
@@ -6911,7 +6911,7 @@ UI.Interact.Kick	踢
 UI.Interact.LeaveDoor	关上
 UI.Interact.Leave	打开
 UI.Interact.Locked	已上锁
-UI.Interact.Loot	搜刮
+UI.Interact.Loot	搜寻物品
 UI.Interact.MakeLiminal	见到活着的伊娃
 UI.Interact.MakeRevertLiminal	一头扎进去
 UI.Interact.MindPalace	集中精神
@@ -6932,7 +6932,7 @@ UI.Interact.TakeProbe	采样
 UI.Interact.Take	拿取
 UI.Interact.TimeSkip	跳过时间
 UI.Interact.Touch	触摸
-UI.Interact.Trade	交易
+UI.Interact.Trade	以物易物
 UI.InteractObjects.InteractObjectHeaders.Analyser	检验物品
 UI.InteractObjects.InteractObjectHeaders.Clock	时钟
 UI.InteractObjects.InteractObjectHeaders.Craft	配制药物
@@ -6942,7 +6942,7 @@ UI.InteractObjects.InteractObjectHeaders.SprayWeaponCharger	装填原型机
 UI.InteractObjects.InteractObjectHeaders.StaffTable	查看法令
 UI.InteractObjects.InteractObjectHeaders.TimeTravelClock	回望过去
 UI.Inventories.DividePanel.DivideButton	拆分
-UI.Inventories.DividePanel.Title	拆分物品
+UI.Inventories.DividePanel.Title	拆分堆叠
 UI.Inventories.ItemTooltips.ItemCostTooltip	价值：
 UI.Inventories.ItemTooltips.ItemHealthTooltip	健康：<value>
 UI.Inventories.ItemTooltips.ItemNegativeMetabolistTooltip	淡漠：<value>
@@ -6985,7 +6985,7 @@ UI.Menu.BottomButtons.Cancel	返回
 UI.Menu.BottomButtons.Cells	显示网格
 UI.Menu.BottomButtons.ChargeSprayWeapon	装填
 UI.Menu.BottomButtons.CloseTutorial	继续
-UI.Menu.BottomButtons.ContextMenu	菜单
+UI.Menu.BottomButtons.ContextMenu	物品菜单
 UI.Menu.BottomButtons.CraftClearSlots	清空槽位
 UI.Menu.BottomButtons.CraftRecipes	全部配方
 UI.Menu.BottomButtons.CraftUseRecipes	使用配方
@@ -6996,7 +6996,7 @@ UI.Menu.BottomButtons.LeavePatient	放弃病人
 UI.Menu.BottomButtons.Load	读取存档
 UI.Menu.BottomButtons.OpenStaffCommands	更换法令
 UI.Menu.BottomButtons.PrintScreen	截图
-UI.Menu.BottomButtons.ProfileDelete	删除档案
+UI.Menu.BottomButtons.ProfileDelete	删除玩家档案
 UI.Menu.BottomButtons.ProfileStart	开始游戏
 UI.Menu.BottomButtons.ReadNote	阅读笔记
 UI.Menu.BottomButtons.RemoveStaffCommand	撤销法令
@@ -7014,7 +7014,7 @@ UI.Menu.BottomButtons.TakeAll	全部拿取
 UI.Menu.BottomButtons.ToDiagnoses	选择病名
 UI.Menu.BottomButtons.TooltipOff	隐藏说明
 UI.Menu.BottomButtons.TooltipOn	显示说明
-UI.Menu.BottomButtons.Trade	交易
+UI.Menu.BottomButtons.Trade	确认交易
 UI.Menu.Buttons.Apply	应用
 UI.Menu.Buttons.Back	返回
 UI.Menu.Buttons.Cancel	取消
@@ -7045,8 +7045,8 @@ UI.Menu.Pause.Save	保存游戏
 UI.Menu.Profiles.Aphaty	淡漠
 UI.Menu.Profiles.DeleteButton	<InputActions/UI/ConfirmDialog> 是
 UI.Menu.Profiles.DeleteDescription	确定要删除这份玩家档案吗？
-UI.Menu.Profiles.DeleteProfile	删除档案
-UI.Menu.Profiles.Empty	新建档案
+UI.Menu.Profiles.DeleteProfile	删除玩家档案
+UI.Menu.Profiles.Empty	新建玩家档案
 UI.Menu.Profiles.Mania	躁狂
 UI.Menu.Profiles.NotDeleteButton	<InputActions/UI/Cancel> 否
 UI.Menu.Profiles.Profiles	玩家档案
@@ -7253,7 +7253,7 @@ UI.Notifications.Groups.Markers	标记
 UI.Notifications.Groups.Messengers	信使
 UI.Notifications.Groups.MindHint	查看思维导图 <InputActions/UI/Mind>
 UI.Notifications.Groups.Minds	记忆
-UI.Notifications.Groups.NotEnoughInventorySpace	背包空间不足
+UI.Notifications.Groups.NotEnoughInventorySpace	背包里放不下了
 UI.Notifications.Groups.PersonalFileHint	查看病历簿 <InputActions/UI/Tablet>
 UI.Notifications.Groups.PersonalFiles	病历
 UI.Notifications.Groups.Probes	样本
@@ -7513,7 +7513,7 @@ UI.Time.Day	天
 UI.Time.TimeName	距结束还剩：
 UI.TimeOver.TimeOver	时间已到
 UI.TimeSkip.Buttons.TimeSkip	<InputActions/UI/TimeSkip> 跳过时间
-UI.TradeWindow.Buttons.Change	<InputActions/Inventory/Trade> 交易
+UI.TradeWindow.Buttons.Change	<InputActions/Inventory/Trade> 确认交易
 UI.WeaponSelectorTooltip.BareHand	徒手
 UI.WeaponSelectorTooltip.Debutant	初演者
 UI.WeaponSelectorTooltip.EmptyWeapon	空

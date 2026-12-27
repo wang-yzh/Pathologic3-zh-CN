@@ -5,6 +5,7 @@ or whether a particular notification actually appears. No game data is exported.
 """
 import argparse
 import hashlib
+import mmap
 import re
 import struct
 from collections import Counter
@@ -41,6 +42,7 @@ class InputMap:
     def read(self):
         actions = {}
         self.interactions = {}
+        self.ids = {}
         for _ in range(10):
             group = self.text()
             self.text()  # map ID
@@ -49,7 +51,7 @@ class InputMap:
                 key = group + '/' + self.text()
                 self.integer()  # action type
                 self.text()  # control type
-                self.text()  # ID
+                self.ids[key] = self.text()
                 self.text()  # processors
                 self.text()  # interactions
                 if self.integer() != 0 or key in actions:
@@ -138,6 +140,36 @@ def check_conversation(actions):
     return len(expected)
 
 
+def check_bags(actions, interactions):
+    # The world and the exchange panel use different actions on the same keys.
+    rows = {
+        'Interact/DefaultInteract': ('e', 'buttonWest', 'Press(behavior=1)', 'Press(behavior=1)'),
+        'Interact/SecondInteract': ('e', 'buttonWest', 'Hold', 'Hold'),
+        'Inventory/Trade': ('e', 'buttonWest', 'Hold', ''),
+        'UI/ContextMenu': ('<Mouse>/rightButton', 'buttonNorth', '', ''),
+        'UI/TakeAll': ('f', 'buttonWest', '', ''),
+        'Inventory/UseSelectedSlot': ('f', 'buttonSouth', 'Press(behavior=1)', 'Press(behavior=1)'),
+        'Inventory/UseInventoryItem': ('', 'buttonWest', '', ''),
+        'Inventory/Tooltip': ('', 'rightStickPress', '', ''),
+        'Inventory/ItemDividerLeft': ('', 'dpad/left', '', ''),
+        'Inventory/ItemDividerRight': ('', 'dpad/right', '', ''),
+        'Inventory/LootHint': ('<Mouse>/leftButton', 'buttonSouth', '', ''),
+        'Inventory/NextSlot': ('<Mouse>/scroll/up', 'dpad/right', '', ''),
+        'Inventory/PrevSlot': ('<Mouse>/scroll/down', 'dpad/left', '', ''),
+    }
+    for index, button in enumerate('zxcv', 1):
+        rows['Inventory/FastSlot' + str(index)] = (button, '', '', '')
+    for key, (desktop, pad, desktop_mode, pad_mode) in rows.items():
+        expected = {}
+        if desktop:
+            expected[desktop if desktop.startswith('<') else '<Keyboard>/' + desktop] = desktop_mode
+        if pad:
+            expected['<Gamepad>/' + pad] = pad_mode
+        if actions.get(key) != set(expected) or any(interactions.get((key, k)) != v for k, v in expected.items()):
+            raise ValueError('Unexpected inventory binding or interaction: ' + key)
+    return len(rows)
+
+
 def check_notes(actions):
     # P opens the character list. Opening an available dossier is a separate hint.
     expected = {
@@ -195,18 +227,181 @@ def check_travel(actions):
     return len(expected)
 
 
+# Build-specific Unity object IDs and offsets. Never use on unrecognized files.
+RESOURCES = 'fffa73427dafec3c96bd9e31b380985c88ca3e2390b826740d52016a72e0712f'
+ORIGINAL = '11228b43404d583b20830f81beb0f43e9c5ad40b4803038a9c4e939ca4f55d40'
+PATCHED = '048725f1af655f1c6f952272174f40bbbc81ba5caee7d56273fb6a9ad0dba6c0'
+
+
+def check_installed_ui(raw, header, labels, used):
+    original, target = header.split('\t')
+    digest = hashlib.sha256(raw).hexdigest()
+    if digest == original:
+        print('Original English.txt: checked proposed translations only')
+        return False
+    if digest != target:
+        raise ValueError('English.txt does not match the original or this translation version')
+    installed = {}
+    for row in raw.decode('utf-8-sig').split('\r\n'):
+        if not row:
+            continue
+        key, space, value = row.partition(' ')
+        if not space or not key.startswith('{') or not key.endswith('}') or key[1:-1] in installed:
+            raise ValueError('Unexpected localization record')
+        installed[key[1:-1]] = value
+    for key in sorted(used):
+        if not labels.get(key) or installed.get(key) != labels[key]:
+            raise ValueError('Installed UI translation mismatch: ' + key)
+    print('Installed controls and button labels matched:', len(used))
+    return True
+
+
+def check_ui(data, ids, labels, header):
+    with (data / 'resources.assets').open('rb') as resources, (data / 'sharedassets0.assets').open('rb') as shared:
+        with mmap.mmap(resources.fileno(), 0, access=mmap.ACCESS_READ) as res, \
+                mmap.mmap(shared.fileno(), 0, access=mmap.ACCESS_READ) as fonts:
+            digest = hashlib.sha256(fonts).hexdigest()
+            if hashlib.sha256(res).hexdigest() != RESOURCES or digest not in (ORIGINAL, PATCHED):
+                raise ValueError('Expected Steam 26404273 UI assets and original or matching font patch')
+            used = audit_ui(res, fonts, digest == PATCHED, ids, labels)
+    raw = (data / 'StreamingAssets/Localizations/English.txt').read_bytes()
+    installed = check_installed_ui(raw, header, labels, used)
+    if installed != (digest == PATCHED):
+        raise ValueError('English.txt and font patch are in different states')
+
+
+def audit_ui(res, fonts, patched, ids, labels):
+    def require(ok, message):
+        if not ok:
+            raise ValueError(message)
+
+    def asset(pid, file_id=0):
+        buf, table = {0: (res, 34052), 3: (fonts, 2180)}[file_id]
+        obj, offset, size = struct.unpack_from('<QQI', buf, table + pid * 24)
+        start = struct.unpack_from('>Q', buf, 32)[0] + offset
+        require(obj == pid and start + size <= len(buf), 'Invalid object')
+        return buf[start:start + size]
+
+    def pointer(buf, offset):
+        return struct.unpack_from('<iq', buf, offset)
+
+    def string(buf, pos):
+        size, = struct.unpack_from('<I', buf, pos)
+        stop = pos + 4 + size
+        require(stop <= len(buf), 'Invalid UI string')
+        return buf[pos + 4:stop].decode('utf-8'), (stop + 3) & ~3
+
+    def action(buf, pos):
+        file_id, pid = pointer(buf, pos)
+        record = asset(pid, file_id)
+        name, end = string(record, 28)
+        require(pointer(record, 16) == (1, 9999) and ids.get(name) == string(record, end + 12)[0],
+                'Action ID mismatch: ' + name)
+        return name
+
+    used = set()
+
+    def label(key):
+        used.add(key)
+        require(re.search('[一-龥]', labels.get(key, '')), 'Missing Chinese UI label: ' + key)
+
+    def check_font(buf, pos):
+        file_id, pid = pointer(buf, pos)
+        text = asset(pid)
+        _, end = string(text, 88)
+        require(file_id == 0 and pointer(text, 16) == (1, 9709) and pointer(text, end + 4) == (3, 930),
+                'Unexpected button font')
+
+    for key in labels:
+        if key.startswith('UI.ControlsInfo.'):
+            label(key)
+    require(len(used) == 63, 'Unexpected control label count')
+    settings = asset(230521)
+    require(string(settings, 28)[0] == 'InputActionsSettings', 'Wrong settings object')
+    pos = 100
+    rebind = {}
+    for count in (23, 16):
+        require(struct.unpack_from('<I', settings, pos)[0] == count, 'Wrong rebind list size')
+        pos += 4
+        for _ in range(count):
+            key, pos = string(settings, pos)
+            require(key.startswith('{UI.ControlsInfo.') and key.endswith('}'), 'Wrong action key')
+            key = key[1:-1]
+            label(key)
+            name = action(settings, pos)
+            require(rebind.setdefault(key, name) == name, 'Rebind action disagreement: ' + key)
+            pos += 20
+    require(len(rebind) == 24, 'Wrong number of distinct settings labels')
+    require(pointer(asset(238018), 52) == (0, 244632), 'Unexpected rebind template')
+    template = asset(244632)
+    for pos in (64, 76, 112):  # action, key icon, rebind overlay
+        check_font(template, pos)
+    fallback = 934 if patched else 933
+    require(pointer(asset(930, 3), 460) == (0, fallback), 'Unexpected Chianti fallback')
+    require(string(asset(934, 3), 28)[0] == 'NotoSansSC-Regular SDF', 'SC font not found')
+
+    # Empty descriptions normally use the action suffix. Seven buttons have
+    # a separate state controller, so verify both sides of each toggle instead.
+    toggles = {
+        'Inventory/Tooltip': ('UI.Menu.BottomButtons.Tooltip', 'On', 'Off'),
+        'UI/InspectionTagsMode': ('UI.ControlsInfo.InspectionTagsMode', 'On', 'Off'),
+        'UI/UINavigationScrollMode': ('UI.ControlsInfo.ScrollCursorMode', 'On', 'Off'),
+    }
+    counts = Counter()
+    tooltip_targets = set()
+    tooltip_buttons = set()
+    for pid in range(229307, 260099):
+        buf = asset(pid)
+        if pointer(buf, 16) == (1, 6220):
+            tooltip_targets.add(pointer(buf, 32))
+        if pointer(buf, 16) != (1, 7868):
+            continue
+        description, pos = string(buf, 36)
+        name = action(buf, pos)
+        check_font(buf, pos + 12)
+        if description:
+            require(description.startswith('{') and description.endswith('}'), 'Bad control key')
+            label(description[1:-1])
+            counts['explicit'] += 1
+        elif name in toggles:
+            prefix, on, off = toggles[name]
+            label(prefix + on)
+            label(prefix + off)
+            counts[name] += 1
+            if name == 'Inventory/Tooltip':
+                tooltip_buttons.add((0, pid))
+        else:
+            label('UI.Menu.BottomButtons.' + name.split('/')[-1])
+            counts['derived'] += 1
+    require(tooltip_buttons == tooltip_targets and len(tooltip_targets) == 5,
+            'Tooltip control mismatch')
+    require(pointer(asset(244088), 56) == (0, 240872) and pointer(asset(257988), 104) == (0, 257583),
+            'Mode toggle control mismatch')
+    require(counts == {'explicit': 46, 'derived': 155, 'Inventory/Tooltip': 5,
+                       'UI/InspectionTagsMode': 1, 'UI/UINavigationScrollMode': 1}, 'Unexpected button coverage')
+    print('Rebind rows: 23 keyboard/mouse, 16 gamepad; 24 distinct labels')
+    print('Context buttons: 46 explicit, 155 by action, 7 toggles; Chianti fallback:',
+          'Noto Sans SC' if patched else 'original (not patched)')
+    require(len(used) == 98, 'Unexpected number of distinct controls and button labels')
+    return used
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('game', type=Path)
+    parser.add_argument('--ui', action='store_true', help='also inspect the controls list, context buttons and font links')
     args = parser.parse_args()
     table = Path(__file__).resolve().parents[1] / 'translations' / 'English.tsv'
-    rows = table.read_text(encoding='utf-8').splitlines()[1:]
+    header, *rows = table.read_text(encoding='utf-8').splitlines()
     labels = dict(row.split('\t') for row in rows)
     if len(labels) != len(rows):
         raise ValueError('Duplicate label')
     mapping = InputMap(args.game)
     actions = mapping.read()
+    if args.ui:
+        check_ui(args.game / 'Pathologic3_Data', mapping.ids, labels, header)
     check_casebook(actions, mapping.interactions)
+    print('Inventory and barter bindings checked:', check_bags(actions, mapping.interactions))
     print('Settings and thought bindings checked:', check_settings(actions))
     print('Dialog and tutorial bindings checked:', check_conversation(actions))
     print('Notes and dossier bindings checked:', check_notes(actions))
