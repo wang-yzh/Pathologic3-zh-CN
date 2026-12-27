@@ -63,6 +63,35 @@ def check_story_terms(key, source, text, counts):
         require('活人之家' in text, 'Shelter name mismatch: ' + key)
 
 
+# Some lines are riddles, or are deliberately misquoted and corrected in
+# another branch. Keep the clue and the explanation in their own lines.
+def check_wordplay(key, source, text):
+    if 'oneirotect' in source.lower():
+        require('造梦社' in text and '筑梦师' not in text, 'Oneirotects mismatch: ' + key)
+    if '.Day11_Q15_Ospina_KilledFarkhad.' in key:
+        name = '法尔哈德'
+        # One English branch spells the reversed name without the k.
+        has_alias = 'Dakhraf' in source or 'Dahraf' in source
+        require((name[::-1] in text) == has_alias and
+                (name in text) == ('Farkhad' in source), 'Story name mismatch: ' + key)
+        if key.endswith('.65071'):
+            require('倒过来' in text, 'Missing reversal clue: ' + key)
+        if key.endswith(('.1905', '.9086')):
+            require('誓' in text and '自杀' not in text, 'Broken vow mismatch: ' + key)
+    if '.Day8_Q5_SteppeCitizen_What.' in key:
+        require(('malghai' in text.lower()) == ('malghai' in source.lower()) and
+                '帽' not in text and '顶' not in text, 'Premature reveal: ' + key)
+    if '.Day8_Q5_' in key or '.Day8_Q18_Oyun_Famine.' in key:
+        require(not re.search(r'[一-龥][A-Za-zÀ-ÿ]|[A-Za-zÀ-ÿ][一-龥]', controls.sub(' ', text)),
+                'Steppe word spacing: ' + key)
+    if 'oat talkh' in source or 'oat talh' in source:
+        require('燕麦面包' in text, 'Bread name mismatch: ' + key)
+    if '.Day2_Q11_Khan_SaveTheKid.' in key:
+        ending = {'54881': 'disc', '904': 'discim', '2740': 'discimus'}.get(key.rsplit('.', 1)[1])
+        if ending:
+            require(re.findall(r'\bdisc[a-z]*\b', text) == [ending], 'Latin ending mismatch: ' + key)
+
+
 def check_inspector(delta):
     # For this build the nine quarantine lines have additional recordings in
     # Inspector_New (03–11). Group by language as well as line, not by actor
@@ -741,6 +770,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 n_cues += timed
                 n_parts += bounded
             check_story_terms(key, value, zh, story_counts)
+            check_wordplay(key, value, zh)
             if table == 'English_Subtitles' and '.Characters.' in key and '.Theater.' in key:
                 monologues.append((key, zh))
             lines[i] = '{' + key + '} ' + zh

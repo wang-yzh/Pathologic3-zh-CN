@@ -1,4 +1,4 @@
-2c80fb26d372c29e3b62c5d0b498ec7dcc9aa2cb606a5ff4fb02a0b5acb584b0	b0aab38361879adebae57d263b60501b197dd88074a66bbdd32094b14f7a332f
+2c80fb26d372c29e3b62c5d0b498ec7dcc9aa2cb606a5ff4fb02a0b5acb584b0	7eb4e23cff4973a705050494bcccf2197b586c7fd6214797cfc500ccdef229be
 ArchiveDialogs.Day1.Day1_Q0_Interrogation.Day1_Q0_Interrogation.29158	怎么，我的学位还没被剥夺？真让人意外。
 ArchiveDialogs.Day1.Day1_Q0_Interrogation.Day1_Q0_Interrogation.29786	丹科夫斯基学士？
 ArchiveDialogs.Day1.Day1_Q5_ClosingBrokenStreet.Day1_Q5_Citizens1_Danger.10503	行，只要你离开这条街。
@@ -11926,7 +11926,7 @@ Clouds2.Days.Intro.Old.Intro_Cloud_TrammelClock.743	时间
 Clouds2.Days.Intro.Old.Intro_Cloud_TrammelModel.1545	只是个模型而已
 Clouds2.Days.Intro.Old.Intro_Cloud_TrammelModel.17568	我原指望这座镇子能救我
 Clouds2.Days.Intro.Old.Intro_Cloud_TrammelModel.30730	可本该拯救小镇的，却是我
-Clouds2.Days.Intro.Old.Intro_Cloud_TrammelWorkSpace.12457	筑梦师们没能完成他们的任务
+Clouds2.Days.Intro.Old.Intro_Cloud_TrammelWorkSpace.12457	造梦社没能完成任务
 Clouds2.Days.Intro.Old.Intro_Cloud_TrammelYulia.10681	她若不是个宿命论者，满镇子的人里，我一定跟她最投缘
 Clouds2.Days.Intro.Old.Intro_Cloud_TrammelYulia.29221	条条大路通往尤利娅
 Clouds2.Days.Intro.Old.Intro_Cloud_TrammelYulia.743	早知她造出的东西有这般能耐……
@@ -12021,7 +12021,7 @@ Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_Bonfire.3265	人�
 Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_ColdHouse.22620	屋里暖和，人生病的次数就少些
 Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_ColdHouse.4089	“屋里冷，瘟疫就住进门。”
 Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_ColdHouse.7692	体温过低会削弱免疫力
-Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_IgnisSanant.13130	“Quae ferrum non sanat, ignis sanat.”
+Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_IgnisSanant.13130	Quae ferrum non sanat, ignis sanat. “刀治不好的，火能治。”
 Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_IgnisSanant.16242	这里除了我，还有人懂拉丁语吗？
 Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_IgnisSanant.18314	后面还有一句……“火不能治的，便无药可治”
 Clouds2.Decrees.FuelForMedicines.FuelForMedicines_Cloud_Poster_IgnisSanant.24721	“刀不能治的，火能治。”
@@ -13639,12 +13639,12 @@ Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.31662	咳�
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.3185	这种病……咳……科学界得……咳咳……得知道……告诉他们……我的事……
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.33786	等一下！我得亲眼看看。
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.3625	嗯。
-Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.3804	<i>Adhibe</i>。
+Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.3804	<i>Adhibe</i>。请吧。
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.39678	这些破布……你没去过戈尔洪河畔的那座小镇吧？
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.42251	我会的。不过我得先弄清楚你得了什么病。
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.4271	你觉得自己得了罕见病？
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.44054	科学无所不能。眼下它就在想法子减轻你的痛苦……
-Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.44812	咳、咳咳……<i>Medicum morbo adhibere。</i>
+Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.44812	咳、咳咳……<i>Medicum morbo adhibere.</i> 请医治病。
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.45401	终于说话了。你怎么了？能描述一下吗？
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.4593	谢谢，这很有价值。现在，让我给你检查。
 Dialogs2.Days.Day0.Day0_10_PlagueBachelor.Day0_Q10_Patient_Interview.47816	……你是特意来找我的？你引用的是我的文章。
@@ -18210,37 +18210,37 @@ Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Monument_WhereAreYou.64503	
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Monument_WhereAreYou.7303	<i>Finis ab obscuro. 结局源自幽暗。</i>
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.11460	什么？不。跟法尔哈德没关系。我讲的故事跟他一点关系也没有。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.1260	小母牛真聪明。她说得对！
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.12613	我是来找塔娅·特奇克的。抱歉，我没带燕麦 talkh。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.13905	Zhegtey khun，我一直在等你！带燕麦 talkh 来了吗？
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.12613	我是来找塔娅·特奇克的。对不起，没给你带燕麦面包。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.13905	Zhegtei khun，我一直在等你呢！给我带燕麦面包了吗？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.14656	你认识法尔哈德？他来过这里？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.1620	这就完了？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.16586	别！不要，萨赫巴·厄通，别把他扔进坑里！这个 emshen 是好人，他在底下活不了的！
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.16694	唔……那你来干什么呀？带黄色的维生素C糖丸了吗？什么都没带？
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.17020	德哈尔法大吃一惊，对小母牛说：可是没有房子，小老鼠会死的。我该怎么办呢？小母牛告诉他：要么你死，要么小老鼠死。你选吧。可地下河万万不能惊动。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.16694	唔……那你来干吗呀？带没带那种黄色的维生素 C 糖丸？别的什么也行呀。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.17020	德哈尔法吃了一惊，问小母牛：“可小老鼠没了家，会死的呀！那我怎么办呢？”小母牛说：“要么你死，要么小老鼠死。你选吧。可地下河是万万惊动不得的。”
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.1742	我知道镇子底下有地道，也知道那些血河。瘟疫就是从那里冒上来的。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.18085	我是来跟塔娅说话的，不是跟你。听说塔娅爱听故事，我就带了一个来。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.1905	法尔哈德违背了 üge ügegty。他答应过，地下河只属于我们。我们告诉过他，不能让任何人知道。他违背了 üge ügegty，也为此付出了代价。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.19284	那他做了什么？
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.1905	法尔哈德背了誓。他答应过，地下河只属于我们。我们告诫过他，绝不能让旁人知道。他背了誓，也为此付出了代价。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.19284	那他怎么选的？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.1946	不对，你瞎编！那是谁给我画的小公牛？难道是 tarbaganchuud？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.21419	连法尔哈德也一样？他也知道那些河，不是吗？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.22089	你真觉得德哈尔法该死吗？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.25148	房子该用兽皮和杆子搭。我住过四四方方的石头房子。又挤又吵……
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.2536	好吧。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.26570	“大匠”是什么呀？没听说过这种小动物！
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.26570	“大匠”是什么呀？我怎么没听说过这种小动物？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.30218	故事里谁都会说话，连房子和石头都会。至于老鼠？它们的小嘴就没停过。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.30332	我还是不信你能认识法尔哈德。你才多大呀……
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.31075	法尔哈德说，好故事就是 gashuudal。人人都对，人人又都不对，nege doro。好故事让人明白，活着就是受苦。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.33332	法尔哈德总是要得太多，yekhe。得了还想要。草原爱法尔哈德，部族让他住在我们中间，manay dunda baygty。法尔哈德走进了屠宰场下的地道，把它们画在了纸上……
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.33393	德哈尔法照自己的法子，动手给小老鼠盖房子。他挖地基的时候，竟挖到了一条地下河。德哈尔法大吃一惊，怎么会有这种事？\n\n到了夜里，一头小母牛来找他，说：“把坑填上。地下河万万不能惊动！”
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.31075	法尔哈德说，好故事听了都叫人难过。故事里人人都没错，偏偏人人又都有错。听了好故事，你就知道活着是受苦的。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.33332	法尔哈德总嫌不够，给了还想要。草原爱他，部族准他留下，跟我们一起生活。法尔哈德进过屠宰场下的地道，还把那些地道画在了纸上……
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.33393	德哈尔法就照自己的法子，给小老鼠盖起房子来。挖着挖着，竟挖出一条地下河。他吃了一惊，心想：这怎么可能呢？\n\n到了夜里，一头小母牛来找他，说：“快把坑填上！地下河是万万惊动不得的！”
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.33704	我没想霸占你们的河，也没打算触犯你们的律法。我只要那张地图。仅此而已。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.34453	啊！啊！有故事听！快讲，快讲！
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.34466	我带了个故事来。你喜欢听故事，对不对？
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.34802	法尔哈德也会玩文字游戏！他更喜欢给我画小公牛，可也会玩文字。我就不会。我连什么意思都弄不懂……\n\n那个游戏里，他不是法尔哈德。可他原来的名字给撕碎扔掉了。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.34802	法尔哈德也会玩文字游戏！他最喜欢给我画小公牛了，可他也会玩文字游戏。我就不会。我连那些话是什么意思都不懂……\n\n玩那个游戏的时候，他就不叫法尔哈德了。可他原来的名字叫人撕碎了，扔掉了。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.37811	也有只老鼠想跟我说话来着！可萨赫巴·厄通把她撵走了！
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.383	听起来这问题里有圈套。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.40708	我不想去看血河。我已经没时间弄懂它们了。不过我想知道的已经知道了，法尔哈德<i>确实有过</i>一张你们的地下河地图。现在只要找到它就行了。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.40708	我不想去看血河，没时间弄清它们的来龙去脉了。不过我已经知道了我想知道的事：法尔哈德<i>确实有过</i>一张地下河地图。现在只要找到它就行了。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.41229	可汗的姐姐会跟房子说话！Berinyyd 会跟草药说话。谁跟石头说话呢？我不知道……
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.4248	塔娅开了口，就这么办。我们可以带你去看血河，不过你多半会没命。你可以选。选了就没有回头路了。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.4248	塔娅既然开了口，那就这么办。我们可以带你去看血河，可你多半会没命。你自己选。选了，就没法回头了。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.42586	为什么要盖圣殿呢？Olonngo 不就立在那儿吗……
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.42899	好狠心的小母牛。不过还算公道。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.43428	那就闭上眼睛，tanigdaagyy khun。会有人带你去的。
@@ -18248,33 +18248,33 @@ Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.46653	
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.4813	是的，我想。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.48582	抱歉，我不会画画。不过我会讲故事。想听吗？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.48960	塔娅，你可真聪明。自己就猜出来了！
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.4961	博多会惩罚你。我只需伸手一指。这根手指已经 gemnegdebe 过不少人。哪个外人知道了血河的事，就该淹死在血河里。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.4961	惩罚你的是博多。我只消伸手一指。这根手指，可已经指过不少人了。外人一旦知道血河的秘密，就该淹死在血河里。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.50391	他画了地图？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.50522	什么风把你刮来了？你来干什么，tenegh？
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.51204	他们那个做梦的社团里，有个女同伴。可阿加塔已经不在镇上了。你从她那儿问不出什么。\n\n想知道血河怎么流的吗？说实话。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.51204	他在造梦社有个同伴，叫阿加塔。可她已经不在镇上了。你从她那儿什么也问不出来。\n\n想知道血河是怎么流的吗？说实话。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.51424	那换了你，你会怎么办？
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.51468	法尔哈德是个 tomo khun！他逗得我笑个不停！还给我画小公牛！
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.51649	德哈尔法想啊想，他实在太可怜小老鼠了。到头来，就为了这份怜悯，他赔上了自己的性命。故事讲完了。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.51468	法尔哈德可了不起啦！他老是逗我笑，逗得我笑个没完！还给我画小公牛！
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.51649	德哈尔法想啊想，想啊想，实在舍不得小老鼠死。到头来，就为了这点儿不忍心，他把自己的命搭上了。故事讲完了。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.52525	小姑娘，你编的吧。你还没出生，法尔哈德就已经死了好久了……要是我没记错的话。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.52857	你在暗示什么？是部族杀了他？
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.52867	从前有个大匠。他的名字叫……嗯……德哈尔法。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.52867	从前有个大匠，名叫……嗯……德哈尔法。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.53798	法尔哈德在找屠宰场下面的地道。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.54305	大匠就是盖房子的人。也盖圣殿。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.55461	威胁我？恕我直言，你看着可不像能处决谁的人。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.56451	再见，zhegtey khun！
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.56451	再见，zhegtei khun！
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.56514	回答我，tanigdaagyy khun。你想看，我们就带你看。可你得自己开口说想看。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.56808	好狠心的小母牛。不过还算公道。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.57439	可怜的小老鼠！可是老鼠真会说话吗？
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.57667	他把地图给谁看过？资助他的凯恩家？跟他志同道合的造梦社？还是他的仇家，斯塔马京兄弟？
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.57667	他把地图给谁看过？雇他的凯恩一家？造梦社的同伴？还是他的死对头，斯塔马京兄弟？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.57910	听你的口气，好像不是人人都高兴。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.59642	想知道血河怎么流的吗？说实话。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.59642	想知道血河是怎么流的吗？说实话。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.59999	这就完了？
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.64081	从前有个了不起的大匠。他的名字叫……嗯……德哈尔法。\n\n他盖房子不像别人那样往高处盖，而是往四面八方盖，往地下盖。有一天，一只小老鼠来找他，说：人把我从家里赶出来了，我住在蘑菇底下，一下雨，爪子就湿透啦！
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.65071	我心疼小老鼠，ugytey khulgana。德哈尔法也 tere hayn。可是地下河是神圣的……\n\n这个故事好伤心啊！等等，德哈尔法不就是法尔哈德倒过来念吗！
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.687	你正沿着深坑的边沿走，tenegh。已经掉下去不少人了。你也想掉下去？这坑深得很。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.64081	从前有个了不起的大匠，名叫……嗯……德哈尔法。\n\n别人盖房子都往高处盖，他却往四下里盖，还往地底下盖。有一天，一只小老鼠来找他，说：“人家把我赶出了家门，我只好住在蘑菇底下。一下雨，小爪子就全湿啦！”
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.65071	小老鼠好可怜呀。德哈尔法也是个好人。可地下河是神圣的呀……\n\n这故事听得我好难过！哎，等等，德哈尔法……把法尔哈德倒过来念，不就是德哈尔法吗！
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.687	你可是在深坑边上走呢，tenegh。已经有不少人掉下去了。你也想掉下去？那可得掉上好一阵子。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.7409	我还是想看看。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.81	好吧。我同意。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.9086	Shi yuushye oylgonogyysh。法尔哈德是自己把自己 alagdaa 了。他违背了誓言。想知道血河怎么流的吗？说实话。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Ospina_KilledFarkhad.9086	Shi yuushye oylgonogyysh。法尔哈德是自己害死自己的。他背了誓。想知道血河是怎么流的吗？说实话。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Peter_KilledFarkhad.10228	你知道了？……也许这样最好。这块石头我背累了，兄弟。法尔哈德说的全对。建筑师中最执拗的一位。我却那样对待他……
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Peter_KilledFarkhad.13642	不然还能怎么办？我常去他坟前。有时他会回答。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Peter_KilledFarkhad.13745	我需要那张地图。有了它，我们就能救下这座镇子。
@@ -18311,16 +18311,16 @@ Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Peter_KilledFarkhad.64697	<
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.1335	这就让你看看 Olonngo，emshen。跳吧，hürekhe。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.15301	不，您先请。不必推辞。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.15448	……看来法尔哈德的死又多了一种解释。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.17066	这可够深的。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.17066	从这儿摔下去，可有得摔了。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.17408	不必了。我这就走。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.1999	你想知道博多腹中的神圣道路。你会亲眼见到的，emshen。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.1999	你不是想知道博多腹中有哪些神圣的通道吗？这就让你亲眼看看，emshen。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.22616	退后。我数到三就拔枪。一……
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.24571	这坑在这里多久了？连底都看不见。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.34854	你们当我是傻瓜吗？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.42198	你们好歹有张地图吧？不然我怎么出来？
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.50753	你的心会为你指明出路，emshen。你若是 tabimaar，就会找到正道。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.5110	我爬不下去。我会摔死的。
-Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.58828	不行。谁想看博多的 khonkhornuud，谁就得看博多的 khonkhornuud。khuuli 就是这么定的。你必须下去。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.5110	我没法往下爬，会失足掉下去的。
+Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.58828	不行。谁要看博多的 khonkhornuud，就得让他看个够。律法如此。你必须下去。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_SteppeMan_Abyss.9688	Tiime baykha。跳，不然我们就把你扔下去。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Yulia_Tunnels.10171	这年头，谁还好得了，丹科夫斯基？对，我不好。不，您帮不上忙。还有，不，这事说到底没那么要紧。艾扎只是担心我。您不必费心。
 Dialogs2.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Yulia_Tunnels.11483	听着有点像部族信奉的线之律。
@@ -20896,7 +20896,7 @@ Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.52897	
 Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.53835	哎呀，跳得我的小腿都酸疼啦。跳舞吧，死神就会从你身边走过去。
 Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.58177	不了，谢谢。我跳舞糟透了。
 Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.59524	太好啦！说不定他们把塔一拆，我的肚肚就不疼了。Olon Nyuurtai 终于要消失了。她是外来的，不合天性，一切苦难都是她惹的。沙布纳克·阿德尔就是为她来的，把病也带来了。Bodkho mende！
-Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.60230	没有，我都好久没喝上一滴水了。所以才疼呀。你有燕麦 talkh 吗？有糖吗？
+Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.60230	没有，我都好久没喝上一滴水啦。所以才疼呀。你有燕麦面包吗？糖呢？
 Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.65126	什么叫“你们的”镇子？镇子只有一座。
 Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.65475	你早就知道？你这么个小不点儿，早知道瘟疫是多面体招来的？我真不敢相信。
 Dialogs2.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_TayaTychik_Final.846	只要腿还跳得疼，肚肚里还有歌声，zurkhen duulana，你就不会死，khezyeeshye ükhekhegüi。
@@ -22079,7 +22079,7 @@ Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing
 Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing.59339	您说过，静室极难进入，几乎不可能进去！可是今天有人去过。那人还留下了一支香烟。
 Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing.5990	您肯定那就是西蒙的静室？跟我想的不一样。
 Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing.60385	尊敬的学士，您原本以为会看到什么？
-Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing.64758	门上了锁，可钥匙、撬针、撬棍，哪一样也打不开它。能打开静室的钥匙只有一把：头脑。\n\n只须记住，学士，<i>consultor homini tempus utilissimus</i>。您会如愿的。
+Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing.64758	门锁着，金属钥匙、撬针、撬棍，哪样也打不开。能打开静室的钥匙只有一把：头脑。\n\n学士，记住这句话就好：<i>consultor homini tempus utilissimus</i>。时间是最好的顾问。您会如愿的。
 Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing.875	我只能祝您好运了，我的朋友。
 Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Georgiy_YouKnowNothing.8859	我当真是您的朋友吗？
 Dialogs2.Days.Day2.Day2_Q10_SimonsStudyCigarette.Day2_Q10_Immortell_ScaryWoman.10116	多荒唐的问题。今天的熔炉挤得叫人难受，活像幕间休息时的剧院。来人穿着首都的时兴衣裳，踱着方步，脸上神经质地抽搐着，彬彬有礼地打听西蒙。
@@ -22479,13 +22479,13 @@ Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.18275	一刻
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.2090	那帮“傻瓜”把你们一个戴狗面具的同伴关进了笼子，就在仓库区。
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.25081	拉丁文是哪位伯父教你的，格奥尔吉还是西蒙？
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.27277	什么叫“咱们”？我哪儿也不去。我已经在你们这帮孩子身上花了半天了。
-Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.2740	错了。最后一个词该是<i>discimus</i>。
+Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.2740	错了。最后那个词应该是 <i>discimus</i>。
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.29179	是谁有那么要紧吗？要紧的是他们把他关在<i>笼子里。</i>
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.30291	诺特金那帮人俘虏了你们一个戴狗面具的同伴。
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.32087	诺特金说，你们有个什么条约。条约不许大人干涉你们的事。
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.32508	诺特金肯托您来告诉我俘虏的事，就说明他信任您。敬重您。也就是说，当着您的面，他不会咬人。
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.33609	这跟狼又有什么关系？
-Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.33946	“我们求学，不为学校，而为人生。”
+Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.33946	“我们求学，不是为了学校，而是为了生活。”
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.34486	那就是嘀嗒了。他不爱说话。不过不管关的是谁，一刻也不能耽搁。走吧！越早把他救出来越好。
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.38121	还有一句，<i>Errare humanum est.</i> 不知道为什么，这句忽然就冒出来了。是什么意思？
 Dialogs2.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Khan_SaveTheKid.39312	格朗基和嘀嗒两天没回塔里了。我们找遍了各处。不过您当然说得对。不管关的是谁，一刻也不能耽搁。走吧！越早把他救出来越好。
@@ -24514,7 +24514,7 @@ Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.5972	丹科夫斯�
 Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.62981	要不，咱还是把门给烧了吧？
 Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.7402	是啊，你可<i>真会</i>忘事！行了。丹科夫斯基，你兴许也听说了，西蒙老爷子的遗体不见了。上头叫咱们把偷尸体的人找出来。这不……找着了。
 Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.7431	见鬼，阿尔谢尼！你怎么就<i>这么</i>蠢呢？！我刚才还叫你把这件事<i>烂在肚子里</i>！
-Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.7977	拉丁语。意思是：“在这件事之后，所以是这件事所致。”
+Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.7977	拉丁语。意思是：“这件事发生在那件事之后，所以就是那件事引起的。”
 Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.8007	没带火柴。
 Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.8225	该死，你说得对。怎么就没想到呢。
 Dialogs2.Days.Day3.Day3_Q1_StopKains.Day3_Q1_Cainites_Ambush.9386	他偷了西蒙的遗体，非得让他<i>付出代价！</i>
@@ -34337,7 +34337,7 @@ Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.43545	你
 Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.4661	我写回忆录《如何治理一座瘟疫肆虐的城镇》时，一定会引用你的话。
 Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.49207	我知道再过不久，就没东西能分给百姓吃了。你责备我也改变不了什么。
 Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.51324	仓库里堆着什么东西，百姓正需要它？防护斗篷、工具、维修套件……
-Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.53018	这是博斯的家。我为他效力，是他的baruun gar。该离开的是你，tanigdaagüy khun。你怎么进来的？你没看见我。走。
+Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.53018	这是博斯的家。我替他办事，是他的得力助手。不该来这儿的是你，tanigdaagüy khun。你怎么进来的？你没见过我。走吧。
 Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.53191	这是个误会。我只想要伊西多尔关于上次疫情的旧笔记，仅此而已。结果你却在这里玩起了间谍游戏。
 Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.53362	所以你不提伊西多尔的档案，是为了不对它们撒谎？
 Dialogs2.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Oyun_Famine.54667	你还不算无可救药，khun。你掐紧百姓脖子的时候，也得知道什么时候该松手。
@@ -34869,7 +34869,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.10374	你说的
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.10867	我该去看看这头牛。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.11050	这记号说的是庆典。我看得出来。一头牛来到骨桩荒地了。那是头特殊的牛，它的血代表正义。这些记号是叫大家来参加庆典仪式的，族人都知道。我看得出来。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.11609	所以他们才在我的墙上画血符？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.11723	吱呀、吱呀、吱呀。听见了吗？绞刑架在响，我看得出来。绞索上没有人，我看得出来。应该有个yargachin吊在那里。要不是你插手，他本来就会被吊上去。我看得出来。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.11723	吱呀、吱呀、吱呀。听见了吗？绞刑架在响，我看得见。绳套空着，我看得见。那上头该吊着一个 yargachin。要不是你插手，他就吊在那儿了。我看得见。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.12771	我还以为布拉赫没被处死，你们草原人会高兴呢。不是有人管他叫“部族的继承人”什么的吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.130	人人都知道，唯独没人告诉我。当然了。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.20966	又一个圣愚。你在嘀咕什么？
@@ -34879,7 +34879,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.27964	很好。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.29276	你在兜圈子。绕着苏奥克的圈子打转。我看得出来。想要血吗？来吧，emshen，尽管问。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.33832	你们村里有人诅咒了我，用一个该死的符号。我来就是想告诉你，我不信什么诅咒。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.3495	我费了这么大工夫才弄明白这个符号的意思。闹了半天，不过是张庆典告示！
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.3513	吱呀、吱呀、吱呀。听见了吗？绞刑架在响，上面晃着一个yargachin的尸体。是你把他送上去的，emshen。我看得出来。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.3513	吱呀、吱呀、吱呀。听见了吗？绞刑架在响。一个 yargachin 的尸体在上头晃来晃去。是你把他送上去的，emshen。我看得见。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.41999	你只要回答我关于符号的问题，我就走。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.42697	看吧？什么坏事也没发生。我按正确的方式死了。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Aspity_Festival.44582	滴答，滴答。你把时间揣在口袋里，我看得见。你就是时间，emshen。我看得见。你好几个时候都在。那是 buruu。是 nüghal。是 muu yuumen。不该这样的，我看得见。
@@ -34984,7 +34984,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.31793	看得出你
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.35430	我不知道。我是医生，不是语言学家或历史学家。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.41137	够了。咱们一直在兜圈子。告诉我：你们之中有人会读草原符号吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.42651	语言只是工具，不会杀人。杀人的是人，是具体的人。别把语言扯进来。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.43041	学会我的语言吧，tenegh，然后khööreldeye。那样你就会明白关于自己的事。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.43041	等你学会了我的话，tenegh，咱们再谈。到时候，你对自己也就能多懂一点了。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.4341	我受够这些空话了。告诉我，这里有人能读符号吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.44646	Shi buzar amantaysh。Yamar muukhay üghenüüdiye khelenebshi，khari khün。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.4678	我看见了一个血符。想知道这里有没有人能解释它的意思。
@@ -35000,26 +35000,26 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.63008	意思是：
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.6459	简直像在对着墙说话。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.65065	Yuu khüsenebshi，tanikhaghüy khün？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Odong_Aspity.9602	至少能不能告诉我该往哪儿找她？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.10818	给我缝一个会读符号的人。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.21982	人不是缝出来的，emshen。人是由大地塑成的。线也有生命，只是方式不同。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.24625	Malghai是个人名吗？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.2584	没人教我识字，emshen。他们教的是针线活儿。我给自己缝了顶宝贝 malghai，这下却叫人偷了。我的 malghai 孤零零在外头，可叫我怎么放心得下。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.28170	祝你找到你的malghai。不管那是什么。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.31619	静水居是我暂住的家，也是我的总部。有人在上面写了东西，可我看不懂。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.32857	节哀。还有，你会读符号吗？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.33231	Malghai 可不只是一件东西，emshen。是件漂亮东西。是我的。我亲手缝的！
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.36184	也许你认识会读书的人？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.37802	如果“malghai”是件东西，你为什么要喊它，好像它会回答你一样？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.40818	识字我不会。你要是需要缝点什么，emshen，这我能做。我连钩子都随身带着。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.44071	至少告诉我，我是被诅咒了还是被祝福了？你能读懂那些符号吗？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.53981	这个Malghai是谁？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.10818	那就给我缝个看得懂血符的人吧。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.21982	人可不是缝出来的，emshen。人是拿泥土捏出来的。线也是活的，只是活法不一样。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.24625	Malghai 是个人名吗？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.2584	没人教我识字，emshen。人家教我的是针线活儿。我给自己缝了件宝贝，叫 malghai，偏叫人偷了去。它孤零零的，没我在身边可怎么办呀？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.28170	祝你早日找到你的 malghai。不管那是什么。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.31619	静水居呢，既是我的临时住处，也是我的指挥部。有人在墙上写了些东西，我却看不懂。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.32857	真叫人难过。可我还是得问一句：你看得懂血符吗？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.33231	Malghai 可不是寻常物件，emshen。它漂亮着呢。是我的。我一针一线缝出来的！
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.36184	那你认不认识看得懂的人？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.37802	既然“malghai”是件东西，你怎么还喊它，好像它会答应似的？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.40818	认字我不会。要缝点什么，emshen，那我在行。你瞧，钩针我都随身带着呢。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.44071	你看得懂那些血符吗？好歹告诉我，那是诅咒，还是祝福？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.53981	这位 Malghai 是谁？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.54331	又是一场毫无用处的谈话。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.56402	看来我是在这儿白费时间。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.56595	你知道是谁在静水居墙上画了血符吗？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.58022	Malghai！Malghai！我的 malghai在哪儿？你看见我的 malghai了吗，emshen？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.59147	风太大，把它从我身上吹走了。我追着它跑——然后就üshöö üghi了。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.60277	我不懂什么符号，我在找我的 malghai。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.60541	我明白了，原来线也有生命。只要别叫我去问它们符号的事就行。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.58022	Malghai！Malghai！我的 malghai 在哪儿？你见过我的 malghai 吗，emshen？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.59147	风太大，一下就把它从我身上刮跑了。我赶紧去追，可一转眼，它就没影了。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.60277	我哪顾得上什么血符，我在找我的 malghai 呢。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.60541	好嘛，连线也活了。可别叫我去找它们打听血符的事。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeCitizen_What.63916	随便吧。算了，我去找别人。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.10675	那就多谢你的好意了。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.10939	它有什么好的？
@@ -35028,7 +35028,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.13330	不
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.15097	我能问问你们在庆祝什么吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.1789	是啊，tenegh，是这样的。不过来吧，拿着，客人来了我们不会拒绝。最好直接喝掉。让客人走到石头前，让他从杯中饮下。Gansal shuhan muue usadhadag！
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.19885	谢谢你们的款待，不过我还是不喝了。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.25033	这可不是普通的血，emshen。这是小公牛的血！Nanghin shuhan！这是变化与顺风的征兆！现在博多会怜悯我们。她会变得hayn，让我们的脚步温暖起来。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.25033	这可不是寻常的血，emshen。这是小公牛的血！Nanghin shuhan！这是变革的预兆，顺风就要吹来啦！博多这下会怜悯我们，善待我们，暖着我们脚下的路。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.25474	怎么突然办起庆典了？瘟疫结束了？隔离解除了？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.32892	一头牛来到你们这里，你们把它宰了，现在还载歌载舞地喝它的血？我说得对吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.36745	坐下吧，tenegh。今天是好日子，跟我们一起喝。
@@ -35047,7 +35047,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.6106	这�
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.63428	这头牛自愿来到我们这里，这是个征兆，emshen，hayn halkhinai temdegh。这血最纯净。跟我们一起喝吧！分享我们的喜悦！
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.64198	这血最纯净，emshen。因为那头牛是自愿来的，这是个征兆，emshen，hayn halkhinai temdegh。跟我们一起喝吧！分享我们的喜悦！
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.64994	喝牛血很危险。说真的，可能会要命。血里也许有感染。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.7559	小公牛来到我们这里了，zaluu booha！这是变化与顺风的征兆！现在博多会怜悯我们。她会变得hayn，让我们的脚步温暖起来。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Festival.7559	小公牛到我们这儿来啦，zaluu booha！这是变革的预兆，顺风就要吹来啦！博多这下会怜悯我们，善待我们，暖着我们脚下的路。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Murderers.12123	这是小公牛的血，emshen。净化之血。Hayn shuhan。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Murderers.13934	你们庆典杯里的血不是牛血。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppePeople_Murderers.15482	你回来了，emshen！回来和我们一起庆祝！让大地承载你的脚步！Terenei shuhan gazar delkheye khaluulan bayg le！
@@ -35069,7 +35069,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.12764	我想
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.13724	奥东格说有个叫萨赫巴·厄通的人会读符号。你知道去哪儿能找到她吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.19310	“以前死过”是什么意思？我不明白。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.21944	Yamar yurin geesheb。Maandta yerezhe，boozar khööreghty。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.29090	你们还说我们迷信。说我们是zerligh amitad。你看见一个自己不懂的征兆就害怕了。怕什么？怕野蛮人诅咒你？
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.29090	你们还说我们迷信，叫我们 zerligh amitad。自己一看见读不懂的符号就吓坏了。怕什么？怕我们这些野蛮人下咒害你？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.31147	也许吧。我不骗你，你们确实让我害怕。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.3370	不同的眼睛……异色瞳？无论如何，这确实是个显眼的特征。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.3588	我当时怎么会问那种问题……
@@ -35083,7 +35083,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.47890	不过
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.49624	听说有个叫萨赫巴·厄通的人会读符号。你知道去哪儿能找到她吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.50515	我听得懂你的语言，eriyuu khün。你听得懂自己的语言吗？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.5065	你听得懂我的语言，对吧？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.53073	野蛮人明明是你们。你们什么都不懂。就算死亡在你头顶起舞，你也只会dabtakhat：bee oylgonogüib。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.53073	你们才是野蛮人，什么都不懂。哪怕死神就在你头顶跳舞，你也只会翻来覆去念叨那一句：“bee oylgonogüib。”
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.53194	不是害怕，我只是好奇它是什么意思。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.56102	我从没叫过你们野蛮人。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_SteppeWoman_Aspity.56531	我宁可 khoöloygoho tayrazha abaghty，也不帮你。走开。
@@ -35103,7 +35103,7 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.13739	好吧
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.14330	是你先跟我说话的，emshen。你想要什么？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.15750	熊走完了博多的路。他的身体挂在绞索上，tere sülöötey。现在我是他的身体，也是他的灵魂。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.16430	我已经没有年龄了，emshen。我是另一个人。熊走完了博多的路。他的身体挂在绞索上，tere sülöötey。现在我是他的身体，也是他的灵魂。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.17660	有意思。以前只有布拉赫一个人叫我emshen。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.17660	有意思。以前除了草原人，也就布拉赫会叫我“emshen”。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.18188	孩子，你怎么说话这么古怪？是在学布拉赫吗？还是在拿他寻开心？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.18815	你模仿得还挺像。那股惹人烦的简短劲儿尤其到位。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.19744	所以我才问，草原的哪个地方能找到他。
@@ -35163,19 +35163,19 @@ Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.62907	我怀
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.63804	没在玩，emshen。我已经不是小孩了。我是另一个人。熊走完了博多的路。他的身体挂在绞索上，tere sülöötey。现在我是他的身体，也是他的灵魂。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.64999	现在你又来找他。你一点都不觉得良心不安吗，emshen？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.8714	当然。偏偏我最需要他的时候，他的踪迹却消失了。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.9309	熊去和草原交谈，倾听草药的声音，寻找udkha。他让我代管一切，emshen。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Sticky_NewHaruspex.9309	熊去跟草原说话、听草药的声音、寻找 udkha 了。他不在，这儿就归我管，emshen。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.12038	对！那次你要的是一个被杀罪犯的尸体。叫什么来着……
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.1349	你要我走草原又不踩草吗？这是谜语，还是寓言的开头？
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.14566	我没法跟你说话。我不会khariulakh。去问别人。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.14566	我不能跟你说话。你的问题我答不了。问别人去。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.26469	你把它给了我，把它交给了族人。Bayarlaa。\n\n看，这是从那个曾经有名字的人身上长出来的草。看它怎么缠着我！
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.29807	无论如何，死者已经入土，让土里的虫子吃了……我是说生物学意义上的虫子。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.32597	慢点走，buyantay。你踩到我的草药了。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.35973	照旧，尽是些可笑的迷信。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.39583	去问大地，问风，问苏奥克的黑暗。别去问那个召唤草药的新娘。
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.42115	那个aluurshan什么记忆也没留下，也没留下任何好东西。有人请你来做裁决，可你也不肯把他的身体交给我，tenegh khün。\n\n你们khoto zon真是愚蠢，踩着街上光秃秃的石头走路，也不把草药请进城里——它们本可以软化你们的心。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.42115	那个 aluurshan 没给人留下什么念想，也没给人留下半点好处。大伙儿请你裁决，可你也不肯把他的尸首交给我，tenegh khün。\n\n你们城里人真傻，整天踩着街上光秃秃的石头，也不请草药进城。要知道，草药能让你们的心肠软下来。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.43387	我记得你。我刚进城时，你就在车站，像现在这样说着草药的事，对吧？
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.44790	我只是想问……
-Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.4483	那一天，死亡来到了镇上。如今死亡像gürwhal缠住一块暖石头一样，缠住了整座城。它也会像gürwhal一样，等石头冷下来才会滑回草原。
+Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.4483	那天，死亡进了镇子。如今它缠着整座镇子，就像 gürwhal 盘着一块暖石头。石头不凉透，它就跟 gürwhal 一样，绝不肯爬回草原。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.45785	我现在倒好奇你本来打算怎么处理那具尸体。不过现在已经来不及了。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.46953	恐怕园艺不在我眼下的优先事项里。不过还是谢谢你的建议，也谢谢你的礼物。
 Dialogs2.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_VillageBride_Herbs.49254	嗯，这话倒有几分道理……在镇上种些草药也许有用。
@@ -39083,7 +39083,7 @@ Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.21528	孤儿�
 Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.22797	要真这么简单就好了……
 Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.22876	不错，我是医生。你怎么知道的？
 Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.24484	等等。你说在树枝上跳来跳去，是什么意思？
-Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.26650	Zhegtei khun，你去问问他们，今天有没有燕麦 talkh！我喜欢吃甜一点儿的，面团还不能烤焦……要是硬壳太多，就 amtagüy 了。
+Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.26650	Zhegtei khun，你去问问他们，今天有没有燕麦面包！我喜欢甜一点儿的，可别烤焦了……要是咬一口全是硬壳，就不好吃啦。
 Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.28094	你真有意思。
 Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.28317	也许你说得对。也许我本来能救布拉赫。
 Dialogs2.Days.Day9.Day9_Q9_KapellaInauguration.Day9_Q9_Taya_WeKnow.28790	牛要是自己走来的，就不算谋杀，zhegtei khun。牛要是自己走来的，那就是过节。部族也该过个节呀！老看守人九天前死了，昨天你们的人，zhegtei khun，又把新看守人吊死了。我现在是孤儿了。好歹让我们过个节嘛……
@@ -45659,7 +45659,7 @@ Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.6064	�
 Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.6160	她输的时候，看起来很沮丧。
 Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.61684	审判官受过隐藏情绪的训练。
 Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.61936	对，就是这样。
-Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.6223	我们就这么失去了大有前途的研究生N斯卡娅……
+Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.6223	我们就这样失去了一位前途无量的女研究生，N—斯卡娅……
 Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.62337	她是故意输的？
 Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.62439	两样东西在镇上都找得到。
 Dialogs2.MindPalace.Day0.Day0_Q11_ChessFlashback.Day0_Q11_MP_ChessSecret.64426	一局未负。
