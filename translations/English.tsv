@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	36f6c6deae2309f82100582ad045bef6bd2d6f6848148a6f11a399b10651b249
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	6c8941861028a369d30064c07b05445c079b9479912e62be8bc7ac88f453c6d9
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -375,7 +375,7 @@ Diagnoses.Vaskulopatiya.Description	草原土壤中的微生物进入血流所�
 Diagnoses.Vaskulopatiya.Name	贫血性血管病
 Diagnoses.ZarajenieKrovi.Description	病原微生物及毒素经伤口进入血液，引起全身炎症反应。多在卫生条件恶劣处或翻动泥土时感染。\n\n病人起初发热、心跳加快、气短，却依旧精力充沛。随病情加重，出现肌无力、幻觉、眩晕。随后皮肤苍白，出现溃疡性皮疹和组织坏死。若累及胃肠道，还会腹泻。\n\n死亡风险取决于病人的免疫力。
 Diagnoses.ZarajenieKrovi.Name	血流感染
-Items.Ammos.MatchAmmo.Description	亮得耀眼，转眼就燃尽了，倒是很靠得住。多亏氯酸钾，风吹雨打也不灭。\n\n可用来生火。
+Items.Ammos.MatchAmmo.Description	火光明亮，却转瞬即逝。多亏氯酸钾，风吹雨打也不灭。\n\n放进衣袋后，可从快捷栏取用，点燃篝火。
 Items.Ammos.MatchAmmo.Name	火柴
 Items.Ammos.MicroscopeAmmo.Description	植物染料。供显微镜检验使用。
 Items.Ammos.MicroscopeAmmo.Name	试剂
@@ -4038,21 +4038,21 @@ Notifications.GameHint.Hint_Late_Notification.Description	回到出发时所在�
 Notifications.GameHint.Hint_Osmotr_Notification.Description	按 <InputActions/UI/Tablet> 打开病历簿，记录症状。
 Notifications.GameHint.Hint_Patients_Notification.Description	这些是你的病人。交谈时选择为他们查体，留意身体上任何异常的迹象。
 Notifications.GameHint.Hint_Staff_Notification.Description	在办公桌旁按 <InputActions/Interact/DefaultInteract> 打开应急指挥部菜单，在那里颁布法令。
-Notifications.GameHint.Hint_Vizir_Notification.Description	按 <InputActions/Weapon/Visor> 戴上观疫镜，查看疫区和疫雾。
+Notifications.GameHint.Hint_Vizir_Notification.Description	戴上观疫镜 <InputActions/Weapon/Visor>，就能看见疫区和疫雾。
 Notifications.HintHomeDone.Description	这里已经没有要做的事了。
 Notifications.HintNeedAProbe.Description	需要一份样本。
-Notifications.HintOpenMM.Description	<InputActions/UI/Tags> 思维导图
+Notifications.HintOpenMM.Description	<InputActions/UI/Mind> 打开思维导图
 Notifications.HintOpenMap.Description	<InputActions/UI/Map> 小镇地图
 Notifications.HintOpenMap.Name	打开地图
-Notifications.Map.Map_Drop_Block_Notification.Description	这个街区无法快速通过。
+Notifications.Map.Map_Drop_Block_Notification.Description	这个街区不安全，得步行穿过。
 Notifications.Map.Map_Drop_Block_Notification.Name	此地危险
-Notifications.Map.Map_Drop_Infection_Notification.Description	这个街区无法快速通过。
+Notifications.Map.Map_Drop_Infection_Notification.Description	这个街区已经染疫，只能步行穿过。
 Notifications.Map.Map_Drop_Infection_Notification.Name	空气中有疫病
-Notifications.Map.Map_Drop_Infection_Shabnak_Notification.Description	这个街区无法快速通过。她正在这里吞噬活人。
+Notifications.Map.Map_Drop_Infection_Shabnak_Notification.Description	这个街区只能步行穿过。她正在这里吞噬活人。
 Notifications.Map.Map_Drop_Infection_Shabnak_Notification.Name	她在这里
-Notifications.Map.Map_EndDay_Notification.Description	一天结束时无法使用
+Notifications.Map.Map_EndDay_Notification.Description	这一天即将结束，暂时无法使用。
 Notifications.Map.Map_EndDay_Notification.Name	已关闭
-Notifications.Notification_EnableTimeTravel.Description	今天起，镇上所有的钟都能用来穿梭时间。
+Notifications.Notification_EnableTimeTravel.Description	今天，镇上所有的钟都能用来穿梭时间了。
 Notifications.Notification_EndDay.Description	一幕戏就此上演。
 Notifications.Notification_EndDay.Name	这一天结束了。
 Notifications.Notification_FatefulDecision.Description	我的决定在未来激起了回响。
@@ -4099,7 +4099,7 @@ Notifications.Tutorial.CriticalValue.Notification_CriticalValue_LowHp.Descriptio
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_Psychosis.Description	躁狂快到顶了！稳住，丹科夫斯基……找点镇静剂。
 Notifications.Tutorial.Matches.Notification_ChooseMatchSlot.Description	用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换快捷栏位，选中火柴。
 Notifications.Tutorial.Matches.Notification_LightAFire.Description	按 <InputActions/Inventory/UseSelectedSlot> 划燃火柴，扔向柴堆。
-Notifications.Tutorial.Matches.Notification_PlaceTheMatch.Description	生火得把火柴放在手边。按 <InputActions/UI/Inventory> 打开背包。
+Notifications.Tutorial.Matches.Notification_PlaceTheMatch.Description	要生火，先按 <InputActions/UI/Inventory> 打开背包，把火柴放进衣袋。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Description	按 <InputActions/UI/Mind> 查看思维导图。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Name	按 <InputActions/UI/Mind> 查看思维导图。
 Notifications.Tutorial.Notification_AmalgamMeter.Description	回忆过去需要汞齐。
@@ -4132,9 +4132,9 @@ Notifications.Tutorial.Notification_CasebookPatientsTutorial.Description	这里�
 Notifications.Tutorial.Notification_CasebookPatientsTutorial.Name	病历簿
 Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Description	症状能帮我作出诊断。在病历簿里勾选症状后，我就能进一步询问病人。所以哪怕主诉可疑，也不妨先记下来，过后还能划去。
 Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Name	勾选症状
-Notifications.Tutorial.Notification_ClockItemsInventory.Description	重要的东西，我总记得住。我称它们为遗物。小物件就容易忘了。<i>消耗品不能带到别的日子。在哪一天捡到的，就在哪一天的钟里等着我。</i>
+Notifications.Tutorial.Notification_ClockItemsInventory.Description	重要的东西我总记得住，我叫它们“遗物”。可衣袋里的小东西就难说了。<i>消耗品不能带到别的日子。哪天捡到的，回到哪天就能从钟里取回。</i>
 Notifications.Tutorial.Notification_ClockItemsInventory.Name	纷乱的思绪
-Notifications.Tutorial.Notification_ClockItemsTrigger.Description	物品只存在于找到它们的那一天。换到另一天时，它们会留在钟里。
+Notifications.Tutorial.Notification_ClockItemsTrigger.Description	换到另一天时，消耗品会留在钟里。只有回到找到它们的那一天，才能取回。
 Notifications.Tutorial.Notification_ClockItemsTrigger.Name	记忆
 Notifications.Tutorial.Notification_CraftListTutorial.Description	要紧的是别莽撞。弄错一步，用上的原料就全毁了。最好先按 <InputActions/UI/CraftRecipes> 查看全部配方。
 Notifications.Tutorial.Notification_CraftListTutorial.Name	配制药物
@@ -4158,13 +4158,13 @@ Notifications.Tutorial.Notification_ExamSymptomsTutorial.Description	病人身�
 Notifications.Tutorial.Notification_ExamSymptomsTutorial.Name	症状
 Notifications.Tutorial.Notification_FastTravelBasicsTutorial.Description	按 <InputActions/Weapon/Shoot> 选中街区，将它加入路线。再按一次即可出发。
 Notifications.Tutorial.Notification_FastTravelBasicsTutorial.Name	穿行小镇
-Notifications.Tutorial.Notification_FastTravelDangerTutorial.Description	有些街区太危险，无法快速通过。有时，绕开才是上策。
+Notifications.Tutorial.Notification_FastTravelDangerTutorial.Description	有些街区太危险，没法从地图上直接穿过。有时，绕道才是上策。
 Notifications.Tutorial.Notification_FastTravelDangerTutorial.Name	穿行小镇
 Notifications.Tutorial.Notification_FastTravelTimeTutorial.Description	赶路要花时间。直达最快。
 Notifications.Tutorial.Notification_FastTravelTimeTutorial.Name	穿行小镇
 Notifications.Tutorial.Notification_FindProbe.Description	这里有一处疫源，我得找到它。声音越响，离它就越近。
 Notifications.Tutorial.Notification_FindProbe.Name	疫源
-Notifications.Tutorial.Notification_FollowThePath.Description	按 <InputActions/UI/Map> 查看路线。只要沿途穿过指定的拱门，不偏离路线，余下的路就能平安走完。
+Notifications.Tutorial.Notification_FollowThePath.Description	按 <InputActions/UI/Map> 查看路线。只要穿过指定的拱门，不偏离路线，余下的路就能平安走完。
 Notifications.Tutorial.Notification_FollowThePath.Name	不安的小镇
 Notifications.Tutorial.Notification_GunBasicsTutorial.Description	最好还是按 <InputActions/Weapon/Reload> 把子弹装上。不过当地人可不知道枪里有没有子弹。只要按 <InputActions/Weapon/Aim> 瞄准，他们眼里就只剩下黑洞洞的枪口。
 Notifications.Tutorial.Notification_GunBasicsTutorial.Name	凶而无胆
@@ -4186,15 +4186,15 @@ Notifications.Tutorial.Notification_LightBonfiresTutorial.Description	这个街�
 Notifications.Tutorial.Notification_LightBonfiresTutorial.Name	信号篝火
 Notifications.Tutorial.Notification_LootingTutorial.Description	孩子们会给有用的东西做记号。按住 <InputActions/Weapon/Tags> 进入专注模式，就能找到它们。
 Notifications.Tutorial.Notification_LootingTutorial.Name	搜寻与采集
-Notifications.Tutorial.Notification_MapAddPointTutorial.Description	小镇由一个个街区组成。按 <InputActions/Map/AddOrRemovePointHint> 添加或移除途经点，决定先去哪里、再去哪里。
+Notifications.Tutorial.Notification_MapAddPointTutorial.Description	小镇无非是一个接一个的街区。按 <InputActions/Map/AddOrRemovePointHint> 添加或移除途经点，先去哪儿、再去哪儿，由我决定。
 Notifications.Tutorial.Notification_MapAddPointTutorial.Name	规划路线
-Notifications.Tutorial.Notification_MapDangerousDistricts.Description	平静的街区很容易通过。危险的街区却得我亲自小心走过去。这些地方都标了颜色。
+Notifications.Tutorial.Notification_MapDangerousDistricts.Description	平静的街区很容易通过。地图上用颜色标出的危险街区，我得亲自走过去，步步当心。
 Notifications.Tutorial.Notification_MapDangerousDistricts.Name	充满敌意的小镇
-Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Description	不必着急。改了主意，可以按 <InputActions/Map/RemoveLastPoint> 移除最后的途经点，或按 <InputActions/Map/RemoveAllPoints> 清空路线。
+Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Description	改了主意也不迟。按 <InputActions/Map/RemoveLastPoint> 移除末尾途经点，或按 <InputActions/Map/RemoveAllPoints> 清空路线，重新规划。
 Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Name	规划路线
-Notifications.Tutorial.Notification_MapStartNavigationTutorial.Description	也可以按 <InputActions/Map/StartNavigation> 直奔目的地。
+Notifications.Tutorial.Notification_MapStartNavigationTutorial.Description	也可以按 <InputActions/Map/StartNavigation> 出发，走最短的路线直奔目的地。
 Notifications.Tutorial.Notification_MapStartNavigationTutorial.Name	规划路线
-Notifications.Tutorial.Notification_MapStepByStepTutorial.Description	我可以一步一步谨慎规划，绕开危险的街区。
+Notifications.Tutorial.Notification_MapStepByStepTutorial.Description	我可以逐段规划路线，小心绕开危险街区。
 Notifications.Tutorial.Notification_MapStepByStepTutorial.Name	规划路线
 Notifications.Tutorial.Notification_MedicalAddictionTutorial.Description	存药撑不了多久。每用一次，药效就会减弱。在这里，我能配出比本地的药更强效的制剂。
 Notifications.Tutorial.Notification_MedicalAddictionTutorial.Name	成瘾
@@ -4212,7 +4212,7 @@ Notifications.Tutorial.Notification_MicroscopeZoomTutorial.Description	用 <Inpu
 Notifications.Tutorial.Notification_MicroscopeZoomTutorial.Name	微观世界
 Notifications.Tutorial.Notification_MindMapDaysTutorial.Description	每天都有新的疑问。有时，不同的思绪也会交汇。
 Notifications.Tutorial.Notification_MindMapDaysTutorial.Name	思维导图
-Notifications.Tutorial.Notification_MindMapTutorial.Description	我的思绪、结论和斟酌。<i>点击圆环上的日期数字，查看那一天的事件。</i>
+Notifications.Tutorial.Notification_MindMapTutorial.Description	我对每天发生的事有何看法，得出了什么结论，都记在这里。<i>选择圆环上的日期，就能查看当天的事件。</i>
 Notifications.Tutorial.Notification_MindMapTutorial.Name	思维导图
 Notifications.Tutorial.Notification_MindPalaceTutorial.Description	有时得暂且抽身，把事情从头到尾推想一遍。这样才能拼出全貌。
 Notifications.Tutorial.Notification_MindPalaceTutorial.Name	推理
@@ -4238,7 +4238,7 @@ Notifications.Tutorial.Notification_QuestResetTutorial.Description	照我的决�
 Notifications.Tutorial.Notification_QuestResetTutorial.Name	另一种经过
 Notifications.Tutorial.Notification_QuestResetTutorial_Special.Description	过去的事也能撤销。<i>对准齿轮形节点按 <InputActions/Hints/MindQuestResetHint>。节点变红，表示这一天开始时，通往该节点的整串事件都会被撤销。别人会忘记说过的话，我也会失去在这段故事里得到的遗物。</i>务必撤销第四天那场失败的出逃，否则明天我还会在牢里醒来。
 Notifications.Tutorial.Notification_QuestResetTutorial_Special.Name	另一种说法
-Notifications.Tutorial.Notification_QuickSlotTutorial.Description	把消耗品放进衣袋，就能从快捷栏使用。用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换栏位，按 <InputActions/Inventory/UseSelectedSlot> 使用所选物品。
+Notifications.Tutorial.Notification_QuickSlotTutorial.Description	把消耗品放进衣袋，就能随手取用。按 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换快捷栏位，再按 <InputActions/Inventory/UseSelectedSlot> 使用选中的物品。
 Notifications.Tutorial.Notification_QuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_RushTutorial.Description	躁狂高涨，世界便会加速，我的健康也会受损。再过了头，眼前竟会浮现指路的线索。
 Notifications.Tutorial.Notification_RushTutorial.Name	躁狂
@@ -4262,21 +4262,21 @@ Notifications.Tutorial.Notification_SprayWeaponChargeSocketsTutorial.Description
 Notifications.Tutorial.Notification_SprayWeaponChargeSocketsTutorial.Name	装填原型机
 Notifications.Tutorial.Notification_SprayWeaponChargeTutorial.Description	使用原型机前必须先装填。原料在柜里，装填台在桌上。
 Notifications.Tutorial.Notification_SprayWeaponChargeTutorial.Name	装填原型机
-Notifications.Tutorial.Notification_StaffCostTutorial.Description	不同的法令会给小镇带来不同影响，也会耗用应急指挥部的资源。人可以替换，物资却不能。
+Notifications.Tutorial.Notification_StaffCostTutorial.Description	法令对小镇的影响各不相同，都得动用应急指挥部的资源。人手可以替换，用掉的物资却收不回来。
 Notifications.Tutorial.Notification_StaffCostTutorial.Name	资源
-Notifications.Tutorial.Notification_StaffGraphTutorial.Description	小镇活着，我才能活着。得靠法令把传染和动乱控制在可接受的范围内……最好再找些别的办法。
+Notifications.Tutorial.Notification_StaffGraphTutorial.Description	小镇活着，我才能活着。我得靠法令控制传染程度和动乱程度，别让它们越过红线。最好还能另想些办法。
 Notifications.Tutorial.Notification_StaffGraphTutorial.Name	预测
 Notifications.Tutorial.Notification_StaffMapTutorial.Description	颁行的法令已在镇上生效。威胁越多，危险的街区也越多。
 Notifications.Tutorial.Notification_StaffMapTutorial.Name	后果
 Notifications.Tutorial.Notification_StaffNewDecreesTutorial.Description	替镇民办事，能让我想出新的法令。
 Notifications.Tutorial.Notification_StaffNewDecreesTutorial.Name	寻求对策
-Notifications.Tutorial.Notification_StaffParadoxTutorial.Description	眼下这套法令无法执行：先前的法令耗尽了后来要用的资源。我得重新考虑自己的决定。
+Notifications.Tutorial.Notification_StaffParadoxTutorial.Description	按现在的顺序，早些日子颁布的法令会耗尽资源，后面的法令就没法执行了。我得重新安排。
 Notifications.Tutorial.Notification_StaffParadoxTutorial.Name	悖论
 Notifications.Tutorial.Notification_StaffShabnakDeathTutorial.Description	我摧毁了一处疫源，瘟疫便退了。除了颁布法令，直接对付沙布纳克也是个好办法。
 Notifications.Tutorial.Notification_StaffShabnakDeathTutorial.Name	后果
 Notifications.Tutorial.Notification_StaffSlotsTutorial.Description	我获准每天颁布至多三道法令。对小镇了解得越多，能左右它命运的办法也就越多。
 Notifications.Tutorial.Notification_StaffSlotsTutorial.Name	法令
-Notifications.Tutorial.Notification_StaffTableTutorial.Description	坐在办公桌前，就能处理镇上的事务。
+Notifications.Tutorial.Notification_StaffTableTutorial.Description	坐到应急指挥部的办公桌前，就能处理镇上的事务。
 Notifications.Tutorial.Notification_StaffTableTutorial.Name	应急指挥部办公桌
 Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Description	沙布纳克变幻莫测，我却只有一次机会。开火前，最好先用篝火或原型机把她困在原地。
 Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Name	仅此一次
@@ -4288,7 +4288,7 @@ Notifications.Tutorial.Notification_TagsMetabolismTutorial.Description	有些念
 Notifications.Tutorial.Notification_TagsMetabolismTutorial.Name	扰人的思绪
 Notifications.Tutorial.Notification_TakeThings.Description	从钟表机芯下方的柜子里取回物品。
 Notifications.Tutorial.Notification_TakeThings.Name	从钟表机芯下方的柜子里取回物品。
-Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	一旦图上的疫情或动乱越过红线，未来便不复存在。想继续往前走，我就得每天拯救小镇，颁布有效的法令，或清除疫源。
+Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	应急指挥部的趋势图上，传染程度或动乱程度一旦越过红线，小镇就没有未来了。想继续往前走，我就得每天设法挽救小镇：颁布有效的法令，或清除疫源。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Name	小镇必须活下去
 Notifications.Tutorial.Notification_UseProbe.Description	这是战胜沙布纳克的关键。我得按 <InputActions/Interact/DefaultInteract> 把地上的孢子收进原型机。沙布纳克可不会高兴。但我不能把头转开太久，更不能逃走。
 Notifications.Tutorial.Notification_UseProbe.Name	采集样本
@@ -4298,8 +4298,8 @@ Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_1.Descriptio
 Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_2.Description	篝火能拖慢她。
 Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Description	在办公桌前撤销疫苗接种令。
 Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Name	在办公桌前撤销疫苗接种令。
-Notifications.Tutorial.Traps.Notification_EnableVision.Description	按 <InputActions/Weapon/Visor> 戴上观疫镜，环顾四周。你会看见一团团疫雾。小心，它们能要你的命。
-Notifications.Tutorial.Traps.Notification_EnableVision.Name	按 <InputActions/Weapon/Visor> 戴上观疫镜，环顾四周。你会看见一团团疫雾。小心，它们能要你的命。
+Notifications.Tutorial.Traps.Notification_EnableVision.Description	戴上观疫镜 <InputActions/Weapon/Visor>，环顾四周。小心那些疫雾，它们能要你的命。
+Notifications.Tutorial.Traps.Notification_EnableVision.Name	戴上观疫镜 <InputActions/Weapon/Visor>，环顾四周。小心那些疫雾，它们能要你的命。
 Notifications.Tutorial.Traps.Notification_Run.Description	快逃，甩掉沙布纳克。寻找拱门，那是离开街区的出口。
 Notifications.Tutorial.Traps.Notification_Run.Name	快逃，甩掉沙布纳克。寻找拱门，那是离开街区的出口。
 Notifications.Tutorial.Traps.Notification_TakeTheTool.Description	按 <InputActions/Weapon/Slot1> 取出原型机。
@@ -4984,7 +4984,7 @@ Prologue.Notifications.Hints.Notification_Hint_Apat.Description	越是淡漠，�
 Prologue.Notifications.Hints.Notification_Hint_Apat.Name	淡漠
 Prologue.Notifications.Hints.Notification_Hint_Bluff.Description	按 <InputActions/Weapon/Aim> 举起左轮手枪瞄准，威慑对方。
 Prologue.Notifications.Hints.Notification_Hint_Concentration.Description	按 <InputActions/Weapon/Tags> 查看值得留意的事物。
-Prologue.Notifications.Hints.Notification_Hint_Matches.Description	<InputActions/Weapon/Match> 划燃火柴并扔出去。
+Prologue.Notifications.Hints.Notification_Hint_Matches.Description	选中快捷栏里的火柴，按 <InputActions/Inventory/UseSelectedSlot> 划燃并扔出。
 Prologue.Notifications.Hints.Notification_Hint_PlagueQuarter.Description	这个街区已经染疫。疫雾很危险，但能用原型机驱散。最好尽快离开。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Diagnosis.Description	得先作出诊断，再把病例交给助手。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_DialogsConcentration.Description	按 <InputActions/Weapon/Tags> 查看哪些人值得一谈。
@@ -5043,7 +5043,7 @@ Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.De
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Name	左轮手枪
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Description	反抗隔离的暴民想要我的命。我得自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪，按 <InputActions/Weapon/Reload> 装填。
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Name	左轮手枪
-Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Description	危险街区不可大意。你无法通过地图直接穿越，必须找到一道未被封锁、挂着钟的拱门。
+Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Description	地图上无法直接穿过危险街区。得步行穿过街区，找到一道挂着钟、未被封锁的拱门。
 Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Name	危险街区
 Prologue.Notifications.Tutorial.Notification_EuthanasiaDoseTutorial_Prologue.Description	注射药物会使刻度条上的指针移动。必须赶在垂死之人心率骤升之前，让指针落进高亮区域。用药过量只会加重痛苦，而我要做的是减轻痛苦。
 Prologue.Notifications.Tutorial.Notification_EuthanasiaDoseTutorial_Prologue.Name	剂量必须恰到好处
@@ -5085,7 +5085,7 @@ Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Desc
 Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Name	健康
 Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Description	按住 <InputActions/Weapon/Shoot> 为原型机蓄力。摆锤停下后松开。
 Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Name	长按蓄力
-Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description	疫雾里暗藏危险。按住 <InputActions/UI/WeaponSelector>，拨动摇杆 <InputActions/Movement/Look> 选择原型机。
+Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description	疫雾里暗藏危险。按住 <InputActions/UI/WeaponSelector>，拨动 <InputActions/UI/WeaponSelectorNavigation> 选择原型机。
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Name	学士的原型机
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Description	疫雾里暗藏危险。按 <InputActions/Weapon/Slot1> 取出原型机。
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Name	学士的原型机
@@ -5095,9 +5095,9 @@ Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Prologue.Descrip
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Prologue.Name	四个衣袋
 Prologue.Notifications.Tutorial.Notification_StaffCarouselTutorial_Prologue.Description	不同的法令会给小镇带来不同影响，图表上看得一清二楚。要把资源分配得当，就得仔细斟酌。
 Prologue.Notifications.Tutorial.Notification_StaffCarouselTutorial_Prologue.Name	法令
-Prologue.Notifications.Tutorial.Notification_StaffDaysTutorial_Prologue.Description	已经颁布的法令惹出了麻烦。选中它，按 <InputActions/UI/RemoveStaffCommand> 撤销。
+Prologue.Notifications.Tutorial.Notification_StaffDaysTutorial_Prologue.Description	有一道已颁布的法令惹出了麻烦。选中这道法令，按 <InputActions/UI/RemoveStaffCommand> 撤销。
 Prologue.Notifications.Tutorial.Notification_StaffDaysTutorial_Prologue.Name	不当的法令
-Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Description	法令消耗资源，为小镇续命。效果会反映在传染和动乱的趋势图上。数值一旦过高，小镇就会覆灭。
+Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Description	颁布法令要消耗资源，却能为小镇续命。留意趋势图上的传染程度和动乱程度，数值过高，小镇就会覆灭。
 Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Name	传染与动乱
 Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Description	每天至多颁布三道法令。法令可在任意已解锁的日子施行，不限于当天。
 Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Name	法令
@@ -5477,7 +5477,7 @@ QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Shelter_Check.Description
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Shelter_Check.Name	收容所
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Shelter_Water.Description	拉拉在这里给人分发染疫的水，自己却毫不知情。
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Shelter_Water.Name	收容所
-QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Morning.Description	执掌防疫指挥部的第一个早晨！人人都眼巴巴地等着我过问他们的事。
+QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Morning.Description	这是我执掌应急指挥部的第一个早晨！人人都眼巴巴地等着我过问他们的事。
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Morning.Name	静水居
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Water.Description	化验水样费时间，却非做不可。
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Water.Name	静水居
@@ -5903,8 +5903,8 @@ StaffCommands.Day3.Curfew.Description	限制镇民外出，减少疾病传播。
 StaffCommands.Day3.Curfew.Name	宵禁
 StaffCommands.Day3.DeathDecree.Description	用小奥尔吉姆斯基的新药为镇民接种，抵御沙疫。
 StaffCommands.Day3.DeathDecree.Name	全民接种
-StaffCommands.Day3.EquipmentForFood.Description	与本地店主以物易物，用装备换取食物。
-StaffCommands.Day3.EquipmentForFood.Name	用装备换食物
+StaffCommands.Day3.EquipmentForFood.Description	用指挥部的防疫装备向本地店主换取口粮。
+StaffCommands.Day3.EquipmentForFood.Name	用装备换口粮
 StaffCommands.Day3.Protocol3.Description	为镇民接种应急指挥部的试验疫苗。
 StaffCommands.Day3.Protocol3.Name	初次尝试
 StaffCommands.Day4.Disinfection.Description	用石英灯为公共场所消毒。
@@ -5923,8 +5923,8 @@ StaffCommands.Day5.SocialDistancing.Description	命令镇民彼此保持距离�
 StaffCommands.Day5.SocialDistancing.Name	保持间距
 StaffCommands.Day6.FloatingBodies.Description	将不带疫病的遗体装船，顺流放走。
 StaffCommands.Day6.FloatingBodies.Name	船葬
-StaffCommands.Day6.FoodDistribution.Description	调拨食物，分发给遭受火灾的灾民。
-StaffCommands.Day6.FoodDistribution.Name	分发食物
+StaffCommands.Day6.FoodDistribution.Description	调拨口粮，分发给受火灾波及的镇民。
+StaffCommands.Day6.FoodDistribution.Name	分发口粮
 StaffCommands.Day6.MedicalRequisition.Description	要求镇民无偿上缴多余的药品。
 StaffCommands.Day6.MedicalRequisition.Name	征用药品
 StaffCommands.Day6.Protocol6.Description	为镇民接种应急指挥部的试验疫苗。
@@ -5947,13 +5947,13 @@ StaffCommands.Day8.SteppeBridesDancing.Description	在全镇各处种植草原�
 StaffCommands.Day8.SteppeBridesDancing.Name	民间偏方
 StaffCommands.Day9.Executions.Description	公开处决在镇上街头横行的杀人犯、强盗和趁火打劫之徒。
 StaffCommands.Day9.Executions.Name	公开处决
-StaffCommands.Day9.FuelCollection.Description	派守卫去征收镇民家中多余的木制品。
+StaffCommands.Day9.FuelCollection.Description	派巡逻员征收镇民家中多余的木制品。
 StaffCommands.Day9.FuelCollection.Name	为篝火征集燃料
-StaffCommands.Day9.MobilisingVigilantes.Description	增征人手，充实守卫队伍。
-StaffCommands.Day9.MobilisingVigilantes.Name	征召守卫
+StaffCommands.Day9.MobilisingVigilantes.Description	为巡逻队增募一批巡逻员。
+StaffCommands.Day9.MobilisingVigilantes.Name	增募巡逻员
 StaffCommands.Day9.Protocol9.Description	为镇民接种应急指挥部的试验疫苗。
 StaffCommands.Day9.Protocol9.Name	第九天方案
-StaffCommands.Day9.StreetPatrols.Description	组织守卫分队上街巡逻。
+StaffCommands.Day9.StreetPatrols.Description	派巡逻员分组巡查街道。
 StaffCommands.Day9.StreetPatrols.Name	巡逻
 StaffCommands.VladTheYounger.VladDecreeDay3_1.Description	用草原药方“死人粥”的提取物为所有健康镇民接种。
 StaffCommands.VladTheYounger.VladDecreeDay3_1.Name	全民接种
@@ -6532,7 +6532,7 @@ UI.ControlsInfo.LoadSave	读取存档
 UI.ControlsInfo.Loot	拿取
 UI.ControlsInfo.MapAddOrRemovePoint	添加／移除途经点
 UI.ControlsInfo.MapRemoveAllPoints	清空路线
-UI.ControlsInfo.MapRemoveLastPoint	移除最后的途经点
+UI.ControlsInfo.MapRemoveLastPoint	移除末尾途经点
 UI.ControlsInfo.MapStartNavigation	出发
 UI.ControlsInfo.Map	地图
 UI.ControlsInfo.MicroscopeMoveCamera	移动视野
@@ -6948,11 +6948,11 @@ UI.LootWindow.Buttons.TakeAll	<InputActions/UI/TakeAll> 全部拿取
 UI.LootWindow.Headers.Inventory	背包
 UI.LootWindow.Headers.QuestInventory	遗物
 UI.MapWindow.DemoMapNotifications.RestrictedQuarters	试玩版限制了区域间的移动。完整版可探索整张地图。
-UI.MapWindow.Notifications.Twirin	还有一些地点尚未探索
+UI.MapWindow.Notifications.Twirin	还有值得一探的地点没去过。
 UI.MapWindow.Tooltips.MapNavigationTitle	正在规划路线
 UI.MapWindow.Tooltips.RegionNameTitle	目的地：<location>
 UI.MapWindow.Tooltips.RegionStatusTitle	街区状态：<status>
-UI.MapWindow.Tooltips.TimeTravel	用时：<time_hours> 小时 <time_minutes> 分钟
+UI.MapWindow.Tooltips.TimeTravel	路程用时：<time_hours> 小时 <time_minutes> 分钟
 UI.MapWindow.Tooltips.Traveling	正在赶路
 UI.Menu.BottomButtons.Analyser	检验
 UI.Menu.BottomButtons.Apply	应用
@@ -7362,17 +7362,17 @@ UI.SprayWeaponCharger.Labels.TimeHint	用于装填
 UI.Staffs.Cards.Button.Accept	批准
 UI.Staffs.Cards.Button.Approved	已批准
 UI.Staffs.Cards.Button.Cancel	撤销
-UI.Staffs.Cards.Common.AddResources	收回物资：
+UI.Staffs.Cards.Common.AddResources	获得物资：
 UI.Staffs.Cards.Common.AddWorkers	训练行动队：
-UI.Staffs.Cards.Common.Header	应急委员会法令
-UI.Staffs.Cards.Common.RemoveResources	发放物资：
+UI.Staffs.Cards.Common.Header	应急指挥部法令
+UI.Staffs.Cards.Common.RemoveResources	调拨物资：
 UI.Staffs.Cards.Common.RemoveWorkers	调派行动队：
 UI.Staffs.Cards.Resources.Staff_Equipment	装备：\t
 UI.Staffs.Cards.Resources.Staff_Food	口粮：\t
 UI.Staffs.Cards.Resources.Staff_Fuel	燃料：\t
 UI.Staffs.Cards.Resources.Staff_Medical_Free	医护员：\t
 UI.Staffs.Cards.Resources.Staff_Medicines	药品：\t
-UI.Staffs.Cards.Resources.Staff_Vigilantes_Free	志愿者：\t
+UI.Staffs.Cards.Resources.Staff_Vigilantes_Free	巡逻员：\t
 UI.Staffs.Graphs.Commons.Header1	趋势
 UI.Staffs.Graphs.Commons.Header2	法令
 UI.Staffs.Graphs.Commons.Legend1	传染程度
@@ -7401,12 +7401,12 @@ UI.Staffs.Resources.Resources.Staff_Food	口粮
 UI.Staffs.Resources.Resources.Staff_Fuel	燃料
 UI.Staffs.Resources.Resources.Staff_Medical_Free	医护员
 UI.Staffs.Resources.Resources.Staff_Medicines	药品
-UI.Staffs.Resources.Resources.Staff_Vigilantes_Free	志愿者
+UI.Staffs.Resources.Resources.Staff_Vigilantes_Free	巡逻员
 UI.Staffs.Tooltips.CommandTooltip.Executed	已颁行
 UI.Staffs.Tooltips.CommandTooltip.NotExecuted	资源不足
 UI.Staffs.Tooltips.CommandTooltip.Status	状态：<status>
-UI.Staffs.Tooltips.ConfirmDialog.Button	<InputActions/UI/Cancel> 修正
-UI.Staffs.Tooltips.ConfirmDialog.Description	照这些法令的组合，今天本不可能到来。我得重新安排。
+UI.Staffs.Tooltips.ConfirmDialog.Button	<InputActions/UI/Cancel> 返回调整
+UI.Staffs.Tooltips.ConfirmDialog.Description	如果按这套安排颁布法令，根本就不会有今天。我得重新安排。
 UI.Staffs.Tooltips.ConfirmDialog.Title	不可能的局面
 UI.Staffs.Tooltips.ShabnakEventPoint.Description	严格的隔离和防疫措施已见成效。当地疫情得到了控制。
 UI.Staffs.Tooltips.ShabnakEventPoint.Plague	传染程度 <plague>

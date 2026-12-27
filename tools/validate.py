@@ -67,6 +67,24 @@ def check_readability(key, text):
             start = stop
     return timed, bounded
 
+# Build 26404273: the first two source paths are absent from GameInputActions;
+# the third is mouse-only, although the notification is for a gamepad.
+action_fixes = {
+    'Notifications.HintOpenMM.Description':
+        ('UI/Tags', 'UI/Mind'),
+    'Prologue.Notifications.Hints.Notification_Hint_Matches.Description':
+        ('Weapon/Match', 'Inventory/UseSelectedSlot'),
+    'Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description':
+        ('Movement/Look', 'UI/WeaponSelectorNavigation'),
+}
+
+def expected_actions(key, text):
+    if key not in action_fixes:
+        return text
+    before, after = ('<InputActions/' + name + '>' for name in action_fixes[key])
+    require(text.count(before) == 1, 'Unexpected original input action: ' + key)
+    return text.replace(before, after)
+
 def check_prompt(key, source, text):
     if key.startswith('UI.ControlsInfo.'):
         require(text_units(text) <= 8, 'Control label width: ' + key)
@@ -135,6 +153,27 @@ extra_base.update('UI.ProbeMinigame.Labels.' + part for part in
 for subject in ('HUDApathy', 'HUDBalance', 'HUDMania', 'HUDPolarity', 'PlayerStatsAmalgam', 'PlayerStatsHP'):
     extra_base.update('Prologue.Notifications.Tutorial.Notification_' + subject + 'Tutorial_Prologue.' + part
                       for part in ('Name', 'Description'))
+
+def check_command_labels(delta):
+    # Six resources share identifiers between decree cards and inventory lists.
+    for short, suffix in [('Equipment', 'Equipment'), ('Food', 'Food'), ('Fuel', 'Fuel'),
+                          ('Medicals', 'Medical_Free'), ('Medicines', 'Medicines'),
+                          ('Vigilantes', 'Vigilantes_Free')]:
+        title = delta['UI.Headquarters.Resources.' + short]
+        for prefix in ('UI.Headquarters.Cards.', 'UI.Staffs.Resources.Resources.', 'UI.Staffs.Cards.Resources.'):
+            key = prefix + 'Staff_' + suffix
+            ending = r'：\t' if prefix == 'UI.Staffs.Cards.Resources.' else ''
+            require(delta[key] == title + ending, 'Command resource mismatch: ' + key)
+    for legend, suffix in [('Legend1', 'Plague'), ('Legend2', 'Rebel')]:
+        key = 'UI.Staffs.Graphs.Commons.' + legend
+        require(delta[key] == delta['UI.Headquarters.Tendencies.' + suffix] ==
+                delta['UI.Headquarters.Cards.Staff_' + suffix + '_Day'], 'Command graph mismatch: ' + key)
+    for key, title in [('StaffCommands.Day3.EquipmentForFood.Name', 'Food'),
+                       ('StaffCommands.Day6.FoodDistribution.Name', 'Food'),
+                       ('StaffCommands.Day9.MobilisingVigilantes.Name', 'Vigilantes'),
+                       ('StaffCommands.Day9.FuelCollection.Description', 'Vigilantes'),
+                       ('StaffCommands.Day9.StreetPatrols.Description', 'Vigilantes')]:
+        require(delta['UI.Headquarters.Resources.' + title] in delta[key], 'Decree wording mismatch: ' + key)
 
 def check_action_labels(delta):
     # Button legends and the related in-window prompts must agree. Only
@@ -412,6 +451,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
             # The Russian balance tutorial carries this specific binding.
             if table == 'English' and key == balance_key and value == '':
                 value = '<InputActions/Weapon/Tags>'
+            if table == 'English':
+                value = expected_actions(key, value)
             require(controls.findall(value) == controls.findall(zh), 'Control mismatch: ' + key)
             if '<split=' in value:
                 require(segments(value) == segments(zh), 'Subtitle segment mismatch: ' + key)
@@ -434,6 +475,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     require(not delta, 'Missing keys: ' + ', '.join(delta))
     if table == 'English':
         check_action_labels(base_labels)
+        check_command_labels(base_labels)
         require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
         print('Base: 7479 nonempty translations and 18 Russian-backed UI fields')
     if table == 'English_Dialogs':

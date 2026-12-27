@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.54.0.0")]
+[assembly:AssemblyVersion("0.55.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.54.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.55.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -54,6 +54,14 @@ class Patch {
             // The English balance tutorial is blank. Its Russian counterpart uses this binding.
             if(k=="Prologue.Notifications.Tutorial.Notification_HUDBalanceTutorial_Prologue.Description" && source=="")
                 source="<InputActions/Weapon/Tags>";
+            // Build 26404273: two absent input actions and one mouse-only action
+            // in the gamepad tutorial. Only the exact key/token pairs may change.
+            if(k=="Notifications.HintOpenMM.Description")
+                source=source.Replace("<InputActions/UI/Tags>","<InputActions/UI/Mind>");
+            if(k=="Prologue.Notifications.Hints.Notification_Hint_Matches.Description")
+                source=source.Replace("<InputActions/Weapon/Match>","<InputActions/Inventory/UseSelectedSlot>");
+            if(k=="Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description")
+                source=source.Replace("<InputActions/Movement/Look>","<InputActions/UI/WeaponSelectorNavigation>");
             Require(controls.Matches(source).Cast<Match>().Select(m=>m.Value).SequenceEqual(controls.Matches(zh).Cast<Match>().Select(m=>m.Value)),"控制符不匹配："+k);
             lines[i]=s.Substring(0,b+2)+zh;map.Remove(k);
         }
@@ -106,7 +114,8 @@ class Patch {
             "68c4a93c2f18db6c418bb1b7c343047ceed104518b97ecac67c7223ee9595895",
             "3033da13e1e0d69a3d713f5a1a8c2cc9c6c552dde8207002e3b824cd32f86271",
             "084c0ab78a481632125af1cf23bbe28704062427ab6c7c2e546589468d17eab9",
-            "aec5e4952a304ccfef069b2b4b0e91795223819f16251f957dc8a35a2a636169"}},
+            "aec5e4952a304ccfef069b2b4b0e91795223819f16251f957dc8a35a2a636169",
+            "36f6c6deae2309f82100582ad045bef6bd2d6f6848148a6f11a399b10651b249"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -154,7 +163,8 @@ class Patch {
             "e6d28ed5d1eaf7e5c02f4a328579b990df9f45341f8ae3deaffc50620684b1b4",
             "684e546a38c401297c2c5aec4e690bdc10545d26b2e7dfca4806eda4204d26cf",
             "51784849135d303600763dc135d77786b49f7f8d06025f38c834b01552e45af9",
-            "789474f0f5aef2bd7c17a2f0b9a05d8571149a14cdb8764211f4a0bddedfde59"}},
+            "789474f0f5aef2bd7c17a2f0b9a05d8571149a14cdb8764211f4a0bddedfde59",
+            "a5cc53d3ff842cb095687fe09341a7d54ed27cdac31c4091a02dcf3ba072ef23"}},
         {"English_Subtitles",new[]{"9ccf47d84ea7c95258618bbfcf531d69c23e7b914f9276ae824cf560aa7d93f4",
             "18eb40dd2e8b2d17525cbec2ee0d2c9204d41e6661eeb3f9307a152564fe31d6",
             "d29e526140f8c0adb6b75bdc9b331856d00aee660efd9db14ba4e45db2171f86",
