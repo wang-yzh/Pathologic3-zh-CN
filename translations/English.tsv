@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	3033da13e1e0d69a3d713f5a1a8c2cc9c6c552dde8207002e3b824cd32f86271
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	084c0ab78a481632125af1cf23bbe28704062427ab6c7c2e546589468d17eab9
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -265,8 +265,8 @@ CraftRecipes.PillCraft_Apat_CraftRecipe.Description	随机消除一种淡漠的�
 CraftRecipes.PillCraft_Apat_CraftRecipe.Name	简易提神片
 CraftRecipes.PillCraft_Psyco_CraftRecipe.Description	随机消除一种躁狂的副作用
 CraftRecipes.PillCraft_Psyco_CraftRecipe.Name	简易解压片
-CraftRecipes.Relaxant_CraftRecipe.Description	增加淡漠
-CraftRecipes.Relaxant_CraftRecipe.Name	松弛剂
+CraftRecipes.Relaxant_CraftRecipe.Description	肌肉松弛剂，增加淡漠
+CraftRecipes.Relaxant_CraftRecipe.Name	莫利亚汀
 CraftRecipes.Sedative_CraftRecipe.Description	增加淡漠
 CraftRecipes.Sedative_CraftRecipe.Name	草药合剂
 CraftRecipes.SteppeBubyldak_CraftRecipe.Description	增加躁狂
@@ -537,8 +537,8 @@ Items.Days.Day12.Day12_Q4_AglayaHasAlreadyWon.Day12_Q4_InvitationToFinals.Descri
 Items.Days.Day12.Day12_Q4_AglayaHasAlreadyWon.Day12_Q4_InvitationToFinals.Description	一张单程票。Alea iacta est.
 Items.Days.Day12.Day12_Q4_AglayaHasAlreadyWon.Day12_Q4_InvitationToFinals.Name	大教堂通行证
 Items.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco.Description2	学生们新近的时髦玩意儿，颠茄浸过的烟草。为了不读书，有些人真是无所不用其极。去年他们还往鸡尾酒里加镭呢。
-Items.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco.Description	用颠茄浸过的烟草。会令人打喷嚏，产生幻觉。
-Items.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco.Name	致敏烟草
+Items.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco.Description	用颠茄浸过的烟草，能引发过敏，使人打喷嚏、产生幻觉。
+Items.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco.Name	颠茄烟草
 Items.Days.Day2.Day2_Q4_IsidorAndTheChamberOfSecrets.Day2_Q4_IsidorBox.Description2	伊西多尔书房里的一只精巧机关盒。怎么也打不开。里面有个要紧物件，正骨碌碌地滚来滚去。
 Items.Days.Day2.Day2_Q4_IsidorAndTheChamberOfSecrets.Day2_Q4_IsidorBox.Description	造型奇特的暗盒。
 Items.Days.Day2.Day2_Q4_IsidorAndTheChamberOfSecrets.Day2_Q4_IsidorBox.Name	伊西多尔的盒子
@@ -765,7 +765,7 @@ Items.Metabolism.Coffe.Name	咖啡
 Items.Metabolism.Craft_Pill_Apat.Description	可部分缓解淡漠带来的不良影响。疗效不详。
 Items.Metabolism.Craft_Pill_Apat.Name	简易提神片
 Items.Metabolism.Craft_Pill_Psycho.Description	这是什么？不知道。怎么起效的？不清楚。要么让我平静下来，要么要了我的命。说实话，到了这份上，我也不大在乎了。
-Items.Metabolism.Craft_Pill_Psycho.Name	简易药片
+Items.Metabolism.Craft_Pill_Psycho.Name	简易解压片
 Items.Metabolism.Etorphine.Description2	从莨菪中提取的生物碱。使人心跳加快、记忆错乱、暴怒发作。好不提神。
 Items.Metabolism.Etorphine.Description	从莨菪中提取的生物碱。使人心跳加快、记忆错乱、暴怒发作。好不提神。
 Items.Metabolism.Etorphine.Name	莨菪碱
@@ -4781,6 +4781,7 @@ PersonalFiles.Status.SteppeFemale	草原居民
 PersonalFiles.Status.SteppeMale	草原居民
 PersonalFiles.Vasiliy.Description	酗酒
 PersonalFiles.Vasiliy.Name	菲拉特
+Probes.ProbeDefinition_MoldOnTheHouse.Name	房屋上的霉斑
 Prologue.Minds.Prologue_PartOne_Capital.Prologue_Skeptic.Day1.Prologue_Skeptic_MM_Day1_Begin.Description	拿出勇气来，丹科夫斯基。这个西蒙·凯恩，是你救下塔纳提卡的唯一希望。
 Prologue.Minds.Prologue_PartOne_Capital.Prologue_Skeptic.Day1.Prologue_Skeptic_MM_Day1_Begin.Name	希望
 Prologue.Minds.Prologue_PartOne_Capital.Prologue_Skeptic.Day1.Prologue_Skeptic_MM_Day1_End.Description	人们全疯了。外头乱成一团。互相捅刀子，像野兽一样撕扯死人身上的衣裳。都说有个大人物死了。
@@ -5058,6 +5059,14 @@ Prologue.Notifications.Tutorial.Notification_ExtremePsychoTutorial_Prologue.Desc
 Prologue.Notifications.Tutorial.Notification_ExtremePsychoTutorial_Prologue.Name	狂乱
 Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Description	调查发现了新的症状。按 <InputActions/UI/Tablet> 将它们记入病历簿，再选择诊断。
 Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Name	诊断
+Prologue.Notifications.Tutorial.Notification_HUDApathyTutorial_Prologue.Description	忧郁与淡漠会不断加深。过于淡漠时，行动会变慢，汞齐也会消耗殆尽。没有汞齐，就无法回到故事中的其他日子。
+Prologue.Notifications.Tutorial.Notification_HUDApathyTutorial_Prologue.Name	淡漠
+Prologue.Notifications.Tutorial.Notification_HUDBalanceTutorial_Prologue.Description	与某些物件互动能改变精神状态。按住 <InputActions/Weapon/Tags> 进入专注模式，就能轻易发现这些物件。
+Prologue.Notifications.Tutorial.Notification_HUDBalanceTutorial_Prologue.Name	平衡
+Prologue.Notifications.Tutorial.Notification_HUDManiaTutorial_Prologue.Description	过度躁狂会让心脏不堪重负，很快就会致命。行动越快，生命流逝得也越快。
+Prologue.Notifications.Tutorial.Notification_HUDManiaTutorial_Prologue.Name	躁狂
+Prologue.Notifications.Tutorial.Notification_HUDPolarityTutorial_Prologue.Description	精神状态有两个极端：淡漠和躁狂。
+Prologue.Notifications.Tutorial.Notification_HUDPolarityTutorial_Prologue.Name	心境的两极
 Prologue.Notifications.Tutorial.Notification_InspectionTutorial_Prologue.Description	为病人查体，把症状记入病历簿。按 <InputActions/UI/Tablet> 打开病历簿，查体过程中也能打开。
 Prologue.Notifications.Tutorial.Notification_InspectionTutorial_Prologue.Name	查体
 Prologue.Notifications.Tutorial.Notification_InvestigationNotOverTutorial_Prologue.Description	按 <InputActions/Weapon/Tags> 仔细查看线索，再找熟悉病人的人问问。
@@ -5070,6 +5079,10 @@ Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Prologue.Descriptio
 Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Prologue.Name	思维导图
 Prologue.Notifications.Tutorial.Notification_PatientsTutorial_Prologue.Description	为病人问诊、查体，再把症状记入病历簿。
 Prologue.Notifications.Tutorial.Notification_PatientsTutorial_Prologue.Name	医院
+Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Description	学士穿行于不同的日子需要汞齐。为垂死之人施行安乐死或打碎镜子，都能补充汞齐。
+Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Name	汞齐
+Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Description	受到伤害时，健康会下降。涂抹疗伤药膏可以恢复健康。
+Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Name	健康
 Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Description	按住 <InputActions/Weapon/Shoot> 为原型机蓄力。摆锤停下后松开。
 Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Name	长按蓄力
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description	疫雾里暗藏危险。按住 <InputActions/UI/WeaponSelector>，用 <InputActions/Movement/Look> 选择原型机。
@@ -7084,6 +7097,7 @@ UI.Menu.Settings.GraphicsName.VolumetricLightingQuality	体积光质量
 UI.Menu.Settings.OtherHint.CameraSensitivity	调节镜头转动的灵敏度。
 UI.Menu.Settings.OtherHint.Fov	调节视野范围。
 UI.Menu.Settings.OtherHint.GamepadSensitivity	调节手柄摇杆的灵敏度。
+UI.Menu.Settings.OtherHint.HUDVariant	切换淡漠与躁狂刻度、健康和汞齐指示器的布局。
 UI.Menu.Settings.OtherHint.HeadBobbingIntensity	调节冲刺时镜头的晃动幅度。
 UI.Menu.Settings.OtherHint.InvertCamera	反转镜头纵轴（向上推时向下看）。
 UI.Menu.Settings.OtherHint.InvertGamepad	反转手柄纵轴（向上推右摇杆时向下看）。
@@ -7182,7 +7196,7 @@ UI.Microscope.ResearchButton	<InputActions/Microscope/StartMicroscope> 检验
 UI.Microscope.TimeHint	检验所需时间
 UI.MicroscopeFinals.Bad.Description	发现病原体
 UI.MicroscopeFinals.Bad.Name	器官有病变
-UI.MicroscopeFinals.Failure.Description	分析无结果
+UI.MicroscopeFinals.Failure.Description	未得出检验结果
 UI.MicroscopeFinals.Failure.Name	检验失败
 UI.MicroscopeFinals.Good.Description	未检出病原体
 UI.MicroscopeFinals.Good.Name	器官健康
@@ -7330,6 +7344,10 @@ UI.Photomode.Weather.PlagueZone	瘟疫效果
 UI.Photomode.Weather.PostProfiles	后期处理预设
 UI.Photomode.Weather.SkyPresets	天空预设
 UI.Photomode.Weather.TimeOfDay	时段
+UI.ProbeMinigame.Labels.DescriptionComplete	回到静水居，我就能用这份样本制备对付沙布纳克的弹药。
+UI.ProbeMinigame.Labels.DescriptionLose	得去别的街区找一份新样本。
+UI.ProbeMinigame.Labels.TitleComplete	已取得样本
+UI.ProbeMinigame.Labels.TitleLose	样本已损坏
 UI.SprayWeaponBulletGenerator.Buttons.Generate	<InputActions/UI/ChargeSprayWeapon> 制备弹药
 UI.SprayWeaponBulletGenerator.Labels.HasBeenPrepared	已备妥
 UI.SprayWeaponBulletGenerator.Labels.Probe	样本
@@ -7397,13 +7415,13 @@ UI.SymptomGroupTooltips.Jivot.Description	借助内镜器械取得。检验结�
 UI.SymptomGroupTooltips.Jivot.Name	胃肠道拭子
 UI.SymptomGroupTooltips.Koja.Description	取少量皮肤组织以明确诊断，通常用于检查赘生物。这是最早出现的活检方式。
 UI.SymptomGroupTooltips.Koja.Name	皮肤刮取物
-UI.SymptomGroupTooltips.Legkie.Description	宜在清晨空腹时用凉开水漱口清咽，深咳留痰。
+UI.SymptomGroupTooltips.Legkie.Description	宜在清晨空腹时采集。先用凉开水漱口、漱喉，再深咳留取痰液。
 UI.SymptomGroupTooltips.Legkie.Name	痰液样本
-UI.SymptomGroupTooltips.Nervi.Description	经腰椎穿刺取得的脊髓液样本，可用于发现中枢神经系统感染及恶性肿瘤。
+UI.SymptomGroupTooltips.Nervi.Description	经腰椎穿刺取得的脑脊液样本，可用于发现中枢神经系统感染及恶性肿瘤。
 UI.SymptomGroupTooltips.Nervi.Name	脑脊液
-UI.SymptomGroupTooltips.Serdce.Description	取病人指尖的毛细血管血制成的标本。可用于观察细胞形态，辨认各类病原体。
+UI.SymptomGroupTooltips.Serdce.Description	用针从病人指尖采血，制成厚血膜，可用于观察细胞形态，辨认各类病原体。
 UI.SymptomGroupTooltips.Serdce.Name	厚血膜
-UI.SymptomGroupTooltips.Slizistie.Description	取自口腔，用来分析菌群构成。通常用于判断感染类型及其对抗生素的敏感性。
+UI.SymptomGroupTooltips.Slizistie.Description	取自口腔黏膜，用来分析菌群构成。通常用于判断感染类型以及病原体对抗生素的敏感性。
 UI.SymptomGroupTooltips.Slizistie.Name	黏膜组织样本
 UI.SymptomGroupTooltips.Zrenie.Description	用无菌棉拭子从结膜采集的眼部分泌物，用于分离引起眼部感染的病原体。
 UI.SymptomGroupTooltips.Zrenie.Name	眼分泌物培养
@@ -7452,10 +7470,10 @@ UI.Tablet.Titles.Habits	不良嗜好
 UI.Tablet.Titles.Inspection	现病史
 UI.Tablet.Titles.Location	住址
 UI.Tablet.Titles.Name	姓名
-UI.Tablet.Titles.NextDayTab	后一天
+UI.Tablet.Titles.NextDayTab	下一日
 UI.Tablet.Titles.PersonalFileDay	天
 UI.Tablet.Titles.PersonalFile	病历
-UI.Tablet.Titles.PrevDay	前一天
+UI.Tablet.Titles.PrevDay	上一日
 UI.Tablet.Titles.Status	婚姻状况
 UI.Tablet.Titles.SymptomsHint	可以向病人询问已勾选的症状
 UI.Tablet.Titles.SymptomsView	疑似症状

@@ -1,4 +1,4 @@
-# Read-only troubleshooting for the current checkout. No Steam, Unity or network calls.
+﻿# Read-only troubleshooting for the current checkout. No Steam, Unity or network calls.
 [CmdletBinding()]
 param(
     [Parameter(Mandatory=$true,Position=0)][string]$Game,
@@ -38,7 +38,7 @@ try {
             $controls = @($rows -cmatch '^\{UI\.ControlsInfo\.[^}]+\} .*?[一-龥]').Count
             $hints = @($rows -cmatch '<InputActions/[^>]+>').Count
             $keys = @($rows -cmatch '<Key>').Count
-            "操作说明：$controls/63；动态提示：$hints/101；通用键位提示：$keys/7"
+            "操作说明：$controls/63；动态提示：$hints/102；通用键位提示：$keys/7"
         }
     }
     $count = @($states -eq '当前补丁').Count

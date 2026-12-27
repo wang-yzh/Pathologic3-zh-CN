@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.51.0.0")]
+[assembly:AssemblyVersion("0.52.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.51.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.52.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -51,6 +51,9 @@ class Patch {
             // This diary uses angle brackets for literal editorial notes in each language.
             if(k=="Note.Day10_Q15_BullFellIntoTheStillwater.Day10_Q15_EngineerDiary.Description")
                 source=source.Replace("<crossed out>","<已划去>").Replace("<the diary entries cut off here>","<日记到此中断>");
+            // The English balance tutorial is blank. Its Russian counterpart uses this binding.
+            if(k=="Prologue.Notifications.Tutorial.Notification_HUDBalanceTutorial_Prologue.Description" && source=="")
+                source="<InputActions/Weapon/Tags>";
             Require(controls.Matches(source).Cast<Match>().Select(m=>m.Value).SequenceEqual(controls.Matches(zh).Cast<Match>().Select(m=>m.Value)),"控制符不匹配："+k);
             lines[i]=s.Substring(0,b+2)+zh;map.Remove(k);
         }
@@ -100,7 +103,8 @@ class Patch {
             "240d61151509744309b6fd76796211ef07514761a0d0a7acd8069cca74bedee7",
             "ce534de4f6610ddaac7c36aa9d90ed0790be7e51353dd94ca28d9398b123b73d",
             "3c18e5b2c06dbd7e0db5cc4422a3edca5846bc3bca3c9afbb899af946c332f7e",
-            "68c4a93c2f18db6c418bb1b7c343047ceed104518b97ecac67c7223ee9595895"}},
+            "68c4a93c2f18db6c418bb1b7c343047ceed104518b97ecac67c7223ee9595895",
+            "3033da13e1e0d69a3d713f5a1a8c2cc9c6c552dde8207002e3b824cd32f86271"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",

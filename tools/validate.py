@@ -125,9 +125,50 @@ for group, suffixes in {
 }.items():
     base_originals.update('UI.Menu.Settings.Values.' + group + '.' + name for name in suffixes)
 
+# Build 26404273: these English UI fields are empty but have Russian text.
+# Do not infer that any other blank is safe to fill, especially in subtitles.
+balance_key = 'Prologue.Notifications.Tutorial.Notification_HUDBalanceTutorial_Prologue.Description'
+extra_base = {'UI.Menu.Settings.OtherHint.HUDVariant', 'Probes.ProbeDefinition_MoldOnTheHouse.Name'}
+extra_base.update('UI.ProbeMinigame.Labels.' + part for part in
+                  ('TitleComplete', 'TitleLose', 'DescriptionComplete', 'DescriptionLose'))
+for subject in ('HUDApathy', 'HUDBalance', 'HUDMania', 'HUDPolarity', 'PlayerStatsAmalgam', 'PlayerStatsHP'):
+    extra_base.update('Prologue.Notifications.Tutorial.Notification_' + subject + 'Tutorial_Prologue.' + part
+                      for part in ('Name', 'Description'))
+
+def check_recipe_names(delta):
+    # These names were paired using the output item in the game's recipe data.
+    # Do not guess the product from a similarly named file or an ingredient.
+    products = {
+        'AllergenicTobacco': 'Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco',
+        'MicroscopeReagentItem': 'Ammos.MicroscopeAmmo',
+    }
+    for name in ('Health_Handicraft', 'Health_HealingCream', 'Health_Pharmaceutical'):
+        products[name] = 'Health.' + name
+    for name in ('BachelorBrew', 'Bromide', 'Etorphine', 'Katver', 'KhatangherHeart', 'Meradorm',
+                 'Morphine', 'Morphine_Strong', 'OdongMixture', 'Relaxant', 'Sedative', 'SteppeBubyldak',
+                 'Stimpack', 'Stimulant', 'Strychnin', 'Strychnin_Strong', 'Taurine', 'Tvirin'):
+        products[name] = 'Metabolism.' + name
+    for name, product in products.items():
+        key = 'CraftRecipes.' + name + '_CraftRecipe.Name'
+        item = 'Items.' + product + '.Name'
+        if key in delta and item in delta:
+            title = delta[item]
+            if name == 'BachelorBrew' and title.startswith('“') and title.endswith('”'):
+                title = title[1:-1]
+            require(delta[key] == title, 'Recipe product mismatch: ' + key)
+    for key, text in delta.items():
+        if key.startswith('Items.CraftRecipes.') and key.endswith('_RecipeItem.Name'):
+            recipe = 'CraftRecipes.' + key.split('.')[2][:-len('_RecipeItem')] + '_CraftRecipe.Name'
+            require(recipe in delta and text == '配方：' + delta[recipe], 'Recipe note mismatch: ' + key)
+
 def check_coverage(table, key, value, delta):
     # Reject omissions even under --update: recalculating a hash must not
     # legitimize accidentally dropping a completed group from a TSV.
+    if table == 'English' and key in extra_base:
+        require(value == '' and re.search('[一-龥]', delta.get(key, '')), 'Missing supplemental UI: ' + key)
+        if key == balance_key:
+            require('按住' in delta[key] or '长按' in delta[key], 'Missing hold instruction: ' + key)
+        return
     if not value.strip():
         require(key not in delta, 'Modified blank: ' + key)
         return
@@ -239,6 +280,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         key, value = row.split('\t')
         require(key not in delta and value.strip(), 'Duplicate or empty: ' + key)
         delta[key] = value
+    if table == 'English':
+        check_recipe_names(delta)
     if table == 'English_Dialogs':
         # Parallel archive branches share speaker and line IDs. Check both
         # sets for omissions below; flag one-sided edits here before merging.
@@ -275,6 +318,9 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
             # These are editorial notes, not formatting tags. Require their exact translations.
             if key == 'Note.Day10_Q15_BullFellIntoTheStillwater.Day10_Q15_EngineerDiary.Description':
                 value = value.replace('<crossed out>', '<已划去>').replace('<the diary entries cut off here>', '<日记到此中断>')
+            # The Russian balance tutorial carries this specific binding.
+            if table == 'English' and key == balance_key and value == '':
+                value = '<InputActions/Weapon/Tags>'
             require(controls.findall(value) == controls.findall(zh), 'Control mismatch: ' + key)
             if '<split=' in value:
                 require(segments(value) == segments(zh), 'Subtitle segment mismatch: ' + key)
@@ -295,6 +341,9 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         print('Readability checked:', n_cues, 'cues and', n_parts, 'bounded split segments')
         print('Subtitle keys covered (excluding blanks and <empty>):', len(subtitle_keys))
     require(not delta, 'Missing keys: ' + ', '.join(delta))
+    if table == 'English':
+        require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
+        print('Base: 7479 nonempty translations and 18 Russian-backed UI fields')
     if table == 'English_Dialogs':
         require(len(rows) == 49704, 'Unexpected translated dialogue count')
         print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
