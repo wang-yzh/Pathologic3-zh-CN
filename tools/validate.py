@@ -33,6 +33,18 @@ def cues(text):
         result.append((number, timecode, [controls.findall(line) for line in body]))
     return result
 
+def check_speakers(key, source, text, speakers):
+    # A single take may contain several captions. Preserve who speaks in
+    # each segment, including the two original spellings of Mark's label.
+    original = re.findall(r'<b>(.*?)</b>', source)
+    translated = re.findall(r'<b>(.*?)</b>', text)
+    require(len(original) == len(translated), 'Speaker count mismatch: ' + key)
+    for label, name in zip(original, translated):
+        require(re.fullmatch(r'[一-龥·]+：', name), 'Invalid speaker label: ' + key)
+        canonical = label.rstrip(':')
+        require(speakers.setdefault(canonical, name) == name, 'Inconsistent speaker: ' + key)
+    return len(translated)
+
 def text_units(text):
     # An editorial budget, not measured pixels. Count punctuation and names,
     # not formatting tags. Treat ambiguous-width symbols as full width.
@@ -288,7 +300,16 @@ def check_recipe_names(delta):
             recipe = 'CraftRecipes.' + key.split('.')[2][:-len('_RecipeItem')] + '_CraftRecipe.Name'
             require(recipe in delta and text == '配方：' + delta[recipe], 'Recipe note mismatch: ' + key)
 
+# Build 26404273: a distinct Russian take with same-key Russian text,
+# a matching animation entry and a separate voice-bank clip. No timing tags.
+laska_key = 'Voiceover.Russian.Characters.Laska.All.09028.1.Name'
+
 def check_coverage(table, key, value, delta):
+    if table == 'English_Subtitles' and key == laska_key:
+        require(value == '' and re.search('[一-龥]', delta.get(key, '')),
+                'Missing Russian subtitle: ' + key)
+        require(text_units(delta[key]) <= 12, 'Long Russian subtitle: ' + key)
+        return
     # Reject omissions even under --update: recalculating a hash must not
     # legitimize accidentally dropping a completed group from a TSV.
     if table == 'English' and key in extra_base:
@@ -428,6 +449,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                     require(text == delta[other], 'Inconsistent tavern dialogue: ' + key)
     n_cues = n_parts = 0
     subtitle_keys = set()
+    speakers = {}
+    speaker_count = 0
     lines = raw.decode('utf-8-sig').split('\r\n')
     if table == 'English':
         check_place_names(lines, delta)
@@ -438,7 +461,9 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         key, value = line[1:].split('} ', 1)
         check_coverage(table, key, value, delta)
         if table == 'English_Subtitles':
-            if value.strip() in ('', '<empty>'):
+            if key == laska_key:
+                subtitle_keys.add(key)
+            elif value.strip() in ('', '<empty>'):
                 require(key not in delta, 'Modified subtitle placeholder: ' + key)
             else:
                 require(key in delta, 'Missing subtitle: ' + key)
@@ -464,14 +489,19 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
             if table == 'English':
                 check_prompt(key, value, zh)
             if table == 'English_Subtitles':
+                if '.Theater.' in key:
+                    speaker_count += check_speakers(key, value, zh, speakers)
                 timed, bounded = check_readability(key, zh)
                 n_cues += timed
                 n_parts += bounded
             lines[i] = '{' + key + '} ' + zh
     if table == 'English_Subtitles':
+        require((speaker_count, len(speakers)) == (195, 38), 'Unexpected theatre labels')
+        print('Theatre speaker labels:', speaker_count, 'distinct:', len(speakers))
         require((n_cues, n_parts) == (494, 129), 'Unexpected timed subtitle count')
         print('Readability checked:', n_cues, 'cues and', n_parts, 'bounded split segments')
-        print('Subtitle keys covered (excluding blanks and <empty>):', len(subtitle_keys))
+        require(len(subtitle_keys) == 5038, 'Unexpected subtitle coverage')
+        print('Subtitle keys covered (5037 original lines + 1 Russian take):', len(subtitle_keys))
     require(not delta, 'Missing keys: ' + ', '.join(delta))
     if table == 'English':
         check_action_labels(base_labels)
