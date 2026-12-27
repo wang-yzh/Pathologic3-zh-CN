@@ -109,12 +109,20 @@ def check_coverage(table, key, value, delta):
             require(re.search('[一-龥]', delta[key]), 'Missing Chinese base text: ' + key)
     if table != 'English_Dialogs':
         return
-    if key.startswith(('ArchiveDialogs.Day2.', 'ArchiveDialogs.NewArchive.Day2_Visitors.',
-                       'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_',
-                       'ArchiveDialogs.Day4.', 'ArchiveDialogs.NewArchive.Day4_',
-                       'ArchiveDialogs.Day5.', 'ArchiveDialogs.NewArchive.Day5_',
-                       'ArchiveDialogs.Day6.', 'ArchiveDialogs.NewArchive.Day6_',
-                       'ArchiveDialogs.Hospitals.')):
+    if key.startswith('ArchiveDialogs.'):
+        # The Test tree also contains complete scenes and directions to stashes.
+        # Exclude only the known scaffolding, not the whole tree.
+        if key.startswith(('ArchiveDialogs.Test.Candela_Test.', 'ArchiveDialogs.Test.StaffResources_Test.',
+                           'ArchiveDialogs.Test.Test2.', 'ArchiveDialogs.Test.Test2_-_(1).',
+                           'ArchiveDialogs.Test.TestExpression.', 'ArchiveDialogs.Test.Test_01.',
+                           'ArchiveDialogs.Test.Test_Reply.', 'ArchiveDialogs.Day1.Eva_Morning_11.',
+                           'ArchiveDialogs.Day1.Eva_Morning_12.')):
+            require(key not in delta, 'Modified archive test node: ' + key)
+            return
+        if key in ('ArchiveDialogs.Day9.Day9_Q1_Katerina_NewQuestions.50670',
+                   'ArchiveDialogs.Eva_Saved.24416'):
+            require(key not in delta, 'Modified deleted dialogue: ' + key)
+            return
         if key.startswith('ArchiveDialogs.Hospitals.') and value in ('?', '-'):
             require(key not in delta, 'Modified hospital placeholder: ' + key)
             return
@@ -131,12 +139,24 @@ def check_coverage(table, key, value, delta):
                     require(delta[key] == '……', 'Modified hospital silence: ' + key)
                 require(re.findall(r'\d+', value) == re.findall(r'\d+', delta[key]),
                         'Hospital number mismatch: ' + key)
+            if key.startswith('ArchiveDialogs.NewArchive.Old_Intro.') and 'S-104' in value:
+                require('S-104' in delta[key], 'Archive report number mismatch: ' + key)
             # Some archived letters and stage directions use plain delimiters rather than tags.
             markers = r'\*+|[\[\]]'
             require(re.findall(markers, value) == re.findall(markers, delta[key]),
                     'Archive marker mismatch: ' + key)
         return
-    if key.startswith(('Clouds.Flavor.', 'Clouds.Metabolism.', 'Clouds.Old.')):
+    if key.startswith('Clouds.'):
+        if key.startswith(('Clouds.CloudTest1.', 'Clouds.Day6.Day6_Q4_CathedralWorks.')) or key in (
+                'Clouds.Day2.Day2_Q5_EveningExhumation.Day2_Q5_Cloud_Door.14939',
+                'Clouds.Day3.Day3_Q1_AlarmBell.Day3_Q1_Cloud_Door.15430',
+                'Clouds.Day3.Day3_Q2_Lump.Day3_Q2_Cloud_Door.16666',
+                'Clouds.Day4.Day4_Q1_ThreeSimons.Day4_Q1_Tag_AfterThirdDoor.26276',
+                'Clouds.Day4.Day4_Q3_MortusEquipment.Day4_Q3_Cloud_Coffin.29658',
+                'Clouds.Day4.Day4_Q_SloughDoorLock.Day4_Q_Tag_LockDoor.21569',
+                'Clouds.Day6.Day6_Q3_PanicChase.Day6_Q3_Cloud_Inscription1.1033'):
+            require(key not in delta, 'Modified observation test or note: ' + key)
+            return
         if value == 'Не будет в демке':
             require(key not in delta, 'Modified demo note: ' + key)
         else:
@@ -153,13 +173,9 @@ def check_coverage(table, key, value, delta):
                'Dialogs2.Days.Day12.Day12_Q16_VisitingPolyhedron.Day12_Q16_Seraphima_Polyhedron.53599'):
         require(key not in delta, 'Modified dialogue placeholder: ' + key)
         return
-    if key.startswith(('Dialogs2.Days.', 'Dialogs2.Hospital.', 'Dialogs2.Eva.', 'Dialogs2.Shadows.',
-                       'Dialogs2.Citizens.', 'Dialogs2.Technical.', 'Dialogs2.MindPalace.',
-                       'Dialogs2.Decrees.', 'Clouds2.Decrees.',
-                       'Clouds2.FlavorNew.', 'Clouds2.Characters.', 'Clouds2.Days.',
-                       'Clouds2.Hospital.', 'Clouds2.Flavor.', 'Clouds2.GateTags.',
-                       'Clouds2.Technical.', 'Clouds2.Tags_Note_Default.')):
-        require(key in delta, 'Missing dialogue or observation: ' + key)
+    # Build 26404273 is pinned by the source hash. All remaining nonempty
+    # dialogue-table rows (including weather projections) require a delta.
+    require(key in delta, 'Missing dialogue or observation: ' + key)
 
 for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     file = Path(__file__).resolve().parents[1] / 'translations' / (table + '.tsv')
@@ -185,6 +201,10 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 other = key.replace('Hospital_Orderly_Day6.', 'Hospital_Orderly_-_(1).')
                 if other in delta:
                     require(text == delta[other], 'Inconsistent orderly dialogue: ' + key)
+            if key.startswith('ArchiveDialogs.Test.TestExport.'):
+                other = 'Dialogs2.Citizens.Citizens_Man_AndreyDead.' + key.rsplit('.', 1)[1]
+                if other in delta:
+                    require(text == delta[other], 'Inconsistent tavern dialogue: ' + key)
     subtitle_keys = set()
     lines = raw.decode('utf-8-sig').split('\r\n')
     for i, line in enumerate(lines):
@@ -212,6 +232,9 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     if table == 'English_Subtitles':
         print('Subtitle keys covered (excluding blanks and <empty>):', len(subtitle_keys))
     require(not delta, 'Missing keys: ' + ', '.join(delta))
+    if table == 'English_Dialogs':
+        require(len(rows) == 49704, 'Unexpected translated dialogue count')
+        print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))
     if args.update:
         file.write_bytes(('\n'.join([source_hash + '\t' + actual] + rows) + '\n').encode('utf-8'))
