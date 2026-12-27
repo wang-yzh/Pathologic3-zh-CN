@@ -327,7 +327,7 @@ def check_travel(actions):
 # Build-specific Unity object IDs and offsets. Never use on unrecognized files.
 RESOURCES = 'fffa73427dafec3c96bd9e31b380985c88ca3e2390b826740d52016a72e0712f'
 ORIGINAL = '11228b43404d583b20830f81beb0f43e9c5ad40b4803038a9c4e939ca4f55d40'
-PATCHED = '048725f1af655f1c6f952272174f40bbbc81ba5caee7d56273fb6a9ad0dba6c0'
+PATCHED = '167cf6b8b5705c1ff22f7a2e1a1e4e4677ee6575dcd82c2ffb137c2dfe4fe719'
 
 
 def check_installed_ui(raw, header, labels, used):
@@ -446,6 +446,26 @@ def audit_ui(res, fonts, patched, ids, labels):
     fallback = 934 if patched else 933
     require(pointer(asset(930, 3), 460) == (0, fallback), 'Unexpected Chianti fallback')
     require(string(asset(934, 3), 28)[0] == 'NotoSansSC-Regular SDF', 'SC font not found')
+
+    # Both Thoughts and the timed variant instantiate the same text controller.
+    for panel in (249802, 248831):
+        require(pointer(asset(panel), 68) == (0, 232075), 'Thought prefab changed')
+    require(pointer(asset(232075), 44) == (0, 240780), 'Thought body changed')
+    for pid in (240780, 236472, 237120, 238638, 242014, 242243, 247125, 251828, 252277, 257709):
+        tmp = asset(pid)
+        material = 988 if pid == 240780 else 990
+        require(pointer(tmp, 16) == (1, 9709) and pointer(tmp, 96) == (3, 937)
+                and pointer(tmp, 108) == (0, material), 'Unexpected thought/tag material')
+    for material, offset in ((988, 352), (990, 284)):
+        require(pointer(asset(material), offset) == (3, 38), 'Wrong projected font atlas')
+    face = asset(937, 3)
+    require(pointer(face, 404) == (0, 311 if patched else 314)
+            and struct.unpack_from('<I', face, 420)[0] == 1
+            and pointer(face, 440) == (0, 38), 'Unexpected dynamic thought font')
+    require(pointer(asset(934, 3), 324) == (0, 311)
+            and string(asset(311, 3), 0)[0] == 'NotoSansSC-Regular', 'Unexpected SC source')
+    print('Thoughts: 2 panels, 1 body, 9 floating labels; primary source:',
+          'Noto Sans SC' if patched else 'Vollkorn')
 
     # Empty descriptions normally use the action suffix. Seven buttons have
     # a separate state controller, so verify both sides of each toggle instead.

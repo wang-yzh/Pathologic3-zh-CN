@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.70.0.0")]
+[assembly:AssemblyVersion("0.70.1.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.70.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.70.1  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -141,10 +141,18 @@ class Patch {
             Require(BitConverter.ToInt64(source,offset)==933,"字体引用不匹配");
             Buffer.BlockCopy(BitConverter.GetBytes(934L),0,copy,offset,8);
         }
+        // ThoughtTextControl and projected tags use custom materials bound to
+        // Vollkorn's dynamic atlas (38). Populate it directly from bundled SC
+        // instead of sending CJK glyphs to a separate fallback submesh.
+        const int sourceFace = 26488648;
+        Require(BitConverter.ToInt64(source,sourceFace)==314 &&
+                BitConverter.ToInt64(source,26486024)==311,"思绪字体引用不匹配");
+        Buffer.BlockCopy(BitConverter.GetBytes(311L),0,copy,sourceFace,8);
         return copy;
     }
     // Known older outputs only. Never treat a third-party modification as ours.
     static readonly Dictionary<string,string[]> older=new Dictionary<string,string[]>{
+        {"sharedassets0.assets",new[]{"048725f1af655f1c6f952272174f40bbbc81ba5caee7d56273fb6a9ad0dba6c0"}},
         {"English",new[]{"8a8926ea9aa00cce0fa6d775d640386c6017915ebde6ee9ce965373ff2cfc972",
             "bcf776c8ebce1247137539d12177a17f13e439730b2a43a896a8cd6e42f228e8",
             "080859a0652978d9cb72765b893cebdc7bfc0684e1757ce6a08a9bd429290b73",
@@ -268,7 +276,7 @@ class Patch {
     class Change {public string Path,Backup;public byte[] Before,After,Original;}
 
     static string[] ExpectedHashes(StreamReader reader){
-        return reader==null?new[]{"11228b43404d583b20830f81beb0f43e9c5ad40b4803038a9c4e939ca4f55d40","048725f1af655f1c6f952272174f40bbbc81ba5caee7d56273fb6a9ad0dba6c0"}:reader.ReadLine().Split('\t');
+        return reader==null?new[]{"11228b43404d583b20830f81beb0f43e9c5ad40b4803038a9c4e939ca4f55d40","167cf6b8b5705c1ff22f7a2e1a1e4e4677ee6575dcd82c2ffb137c2dfe4fe719"}:reader.ReadLine().Split('\t');
     }
     // Optional, read-only report. Never include raw log lines, file paths or user text.
     static string LogSummary(string path,DateTime newestFile) {
@@ -325,6 +333,7 @@ class Patch {
                     if(hash==hashes[1] || russian){
                         if(name=="English_Subtitles")report.AppendLine(VideoStatus(russian));
                         state="当前补丁";installed++;
+                        if(font)report.AppendLine("思绪与浮字主字库：Noto Sans SC（游戏内置）。");
                         if(name=="English"){
                             string text=Encoding.UTF8.GetString(bytes);
                             int actions=Regex.Matches(text,@"(?m)^\{UI\.ControlsInfo\.[^}\r\n]+\} [^\r\n]*[一-龥]").Count;

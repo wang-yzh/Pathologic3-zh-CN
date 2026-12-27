@@ -21,7 +21,7 @@ try {
         if ($name -eq 'sharedassets0.assets') {
             $path = Join-Path $root $name
             $original = '11228b43404d583b20830f81beb0f43e9c5ad40b4803038a9c4e939ca4f55d40'
-            $target = '048725f1af655f1c6f952272174f40bbbc81ba5caee7d56273fb6a9ad0dba6c0'
+            $target = '167cf6b8b5705c1ff22f7a2e1a1e4e4677ee6575dcd82c2ffb137c2dfe4fe719'
         } else {
             $path = Join-Path $loc ($name + '.txt')
             $tsv = Join-Path $translations ($name + '.tsv')
@@ -36,6 +36,9 @@ try {
                 $state = '当前补丁'
                 '过场时码：俄配（车站开场、西蒙的信）。'
             }
+        }
+        if ($name -eq 'sharedassets0.assets' -and $state -eq '当前补丁') {
+            '思绪与浮字主字库：Noto Sans SC（游戏内置）。'
         }
         $states += $state
         $backup = $path + '.astra-' + $original.Substring(0,12) + '.bak'
