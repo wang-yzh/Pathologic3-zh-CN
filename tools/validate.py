@@ -63,6 +63,37 @@ def check_story_terms(key, source, text, counts):
         require('活人之家' in text, 'Shelter name mismatch: ' + key)
 
 
+def check_inspector(delta):
+    # For this build the nine quarantine lines have additional recordings in
+    # Inspector_New (03–11). Group by language as well as line, not by actor
+    # alone: e.g. the wordplay in 15019 and 15037 differs between voice tracks.
+    groups = {}
+    total = 0
+    for key, text in delta.items():
+        lang = key.split('.')[1]
+        if '.Inspector.Quarantine.' in key:
+            take = re.search(r'_(0[1-9])-\d+_?\.Name$', key)
+            require(take, 'Unknown quarantine take: ' + key)
+            line = int(take[1]) + 2
+        else:
+            take = re.search(r'\.150(\d\d)(?:\.\d)?(?:_?\(\d\))?\.Name$', key)
+            require(take, 'Unknown inspector take: ' + key)
+            line = int(take[1])
+        total += 1
+        group = (lang, line)
+        require(groups.setdefault(group, text) == text, 'Inspector take mismatch: ' + key)
+        if line == 15:
+            require(('Homo homini' in text) == (lang == 'English') and '仇敌' in text,
+                    'Inspector language mismatch: ' + key)
+        if line == 19:
+            require(('绞索' in text) == (lang == 'English'), 'Inspector language mismatch: ' + key)
+        if line == 37:
+            require(('授业' if lang == 'English' else '撒谎') in text,
+                    'Inspector language mismatch: ' + key)
+    require((total, len(groups)) == (294, 82), 'Unexpected inspector coverage')
+    print('Inspector takes:', total, 'language-specific groups:', len(groups))
+
+
 def check_monologues(entries):
     # Compare only story titles, never the timing, labels or full dialogue:
     # the same character may tell a substantially different story in Russian.
@@ -545,6 +576,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     subtitle_keys = set()
     speakers = {}
     monologues = []
+    inspector = {}
     speaker_count = 0
     lines = raw.decode('utf-8-sig').split('\r\n')
     if table == 'English':
@@ -587,6 +619,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
             if table == 'English':
                 check_prompt(key, value, zh)
             if table == 'English_Subtitles':
+                if '.Characters.Inspector' in key:
+                    inspector[key] = zh
                 if '.Theater.' in key:
                     speaker_count += check_speakers(key, value, zh, speakers)
                 timed, bounded = check_readability(key, zh)
@@ -597,6 +631,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 monologues.append((key, zh))
             lines[i] = '{' + key + '} ' + zh
     if table == 'English_Subtitles':
+        check_inspector(inspector)
         check_monologues(monologues)
         require((speaker_count, len(speakers)) == (195, 38), 'Unexpected theatre labels')
         print('Theatre speaker labels:', speaker_count, 'distinct:', len(speakers))
