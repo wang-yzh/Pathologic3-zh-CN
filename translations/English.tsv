@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	aec5e4952a304ccfef069b2b4b0e91795223819f16251f957dc8a35a2a636169
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	36f6c6deae2309f82100582ad045bef6bd2d6f6848148a6f11a399b10651b249
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -4001,7 +4001,7 @@ Note.Hospital_Platon_LetterFromAcademy.Name	国家植物科学院来信
 Note.NoteFromIsidore.Description	亲爱的丹科夫斯基学士：\n\n惊悉当权者有意关闭因您的死亡学研究而声名远扬的实验室，我深感痛惜。\n\n听说他们给您的工作扣上了“科学极端主义”的帽子，果真如此吗？若有人认为研究自然死亡、衰老及组织坏死的成因毫无前途，我已发现一个足以让他们闭嘴、为您恢复名誉的病例。\n\n本镇的执政者西蒙·凯恩，便是一个活生生的例子。他的长寿实在令人无从解释。请您即刻动身。这一发现或可轰动学界，既能保住您的实验室，又能为您赢得盛名。\n\n您忠实的同行\n伊西多尔·布拉赫\n\n又及：我已同西蒙谈过了。他答应襄助您这样一位享有盛名的学者，成就这番事业。我们这里的人一向敬重大胆的构想，哪怕计划在旁人看来异想天开。
 Note.NoteFromIsidore.Name	伊西多尔·布拉赫的来信
 Notifications.AddItems.Name	新物品：<item>
-Notifications.AddPersonalFile.Name	已添加个人档案：<file>
+Notifications.AddPersonalFile.Name	已添加病历：<file>
 Notifications.Days.Day1.Intro_Exam_Hint_Past.Description	两周前
 Notifications.Days.Day1.Intro_Exam_Hint_Past.Name	首都
 Notifications.Days.Day1.Intro_Morgue_Hint_Past.Description	两周前
@@ -4060,9 +4060,9 @@ Notifications.Notification_Hospital_AllDiagnosisComplete.Description	今天的�
 Notifications.Notification_Hospital_AllDiagnosisComplete.Name	诊断结果
 Notifications.Notification_Hospital_AllDiagnosisRight.Description	所有诊断均正确。至少今天，镇上能得到有效的疫苗。只差签署法令了。
 Notifications.Notification_Hospital_AllDiagnosisRight.Name	诊断成功
-Notifications.Notification_Hospital_AllDiagnosisWrong.Description	可惜，有人的诊断出了错。今天拿不到疫苗了。翻翻个人档案，看看哪位病人的治疗没有奏效。
+Notifications.Notification_Hospital_AllDiagnosisWrong.Description	可惜，有人被误诊了，今天拿不到疫苗。翻翻病历簿，查查哪位病人的治疗没奏效。
 Notifications.Notification_Hospital_AllDiagnosisWrong.Name	诊断有误
-Notifications.Notification_Hospital_NotAllDiagnosis.Description	必须为今天所有病人作出诊断，才能得到疫苗。查看个人档案，找出漏诊的病人。
+Notifications.Notification_Hospital_NotAllDiagnosis.Description	今天所有病人的诊断都得完成，才能拿到疫苗。打开病历簿，查查还有谁没确诊。
 Notifications.Notification_Hospital_NotAllDiagnosis.Name	诊断尚未完成
 Notifications.Notification_MindMapDaysTutorial.Description	每天都有新的难题，有时不同的思绪也会交汇。
 Notifications.Notification_MindMapDaysTutorial.Name	思维导图
@@ -4097,8 +4097,8 @@ Notifications.Tutorial.ConcentrationMode.Notification_FindMind.Description	要�
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_Apathy.Description	淡漠几乎把我吞没了。我得提提神。药物也好，别的什么也好……
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_LowHp.Description	再这样下去，我就要投入死亡的怀抱了。得找药，不然我活不下去。
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_Psychosis.Description	躁狂快到顶了！稳住，丹科夫斯基……找点镇静剂。
-Notifications.Tutorial.Matches.Notification_ChooseMatchSlot.Description	用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 选择快捷栏里的物品。
-Notifications.Tutorial.Matches.Notification_LightAFire.Description	按 <InputActions/Inventory/UseSelectedSlot> 划着火柴，扔向柴堆。
+Notifications.Tutorial.Matches.Notification_ChooseMatchSlot.Description	用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换快捷栏位，选中火柴。
+Notifications.Tutorial.Matches.Notification_LightAFire.Description	按 <InputActions/Inventory/UseSelectedSlot> 划燃火柴，扔向柴堆。
 Notifications.Tutorial.Matches.Notification_PlaceTheMatch.Description	生火得把火柴放在手边。按 <InputActions/UI/Inventory> 打开背包。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Description	按 <InputActions/UI/Mind> 查看思维导图。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Name	按 <InputActions/UI/Mind> 查看思维导图。
@@ -4112,11 +4112,11 @@ Notifications.Tutorial.Notification_BachelorSenseTutorial.Description	有些物�
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Name	凝神细看
 Notifications.Tutorial.Notification_BachelorToolTutorial.Description	按住 <InputActions/Weapon/Shoot> 蓄力。摆锤停下时松开。
 Notifications.Tutorial.Notification_BachelorToolTutorial.Name	原型机
-Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Description	要拿一件东西去换别的，得先把它放进交易栏。
+Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Description	要换到对方的东西，先把想要的物品放进对方那边的交易栏。
 Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Name	以物易物
-Notifications.Tutorial.Notification_BarterHowToSellTutorial.Description	想拿走什么，就得拿东西来换。把要给对方的东西放进我这边背包旁的格子里就行。
+Notifications.Tutorial.Notification_BarterHowToSellTutorial.Description	有来有往才叫交易。把我愿意拿来交换的物品放进自己这边的交易栏。
 Notifications.Tutorial.Notification_BarterHowToSellTutorial.Name	以物易物
-Notifications.Tutorial.Notification_BarterPriceTutorial.Description	要是我拿出的东西不值我想换的那些，人家可不会答应。
+Notifications.Tutorial.Notification_BarterPriceTutorial.Description	我拿出的东西至少得和想换的一样值钱，否则对方不会答应。
 Notifications.Tutorial.Notification_BarterPriceTutorial.Name	公平交易
 Notifications.Tutorial.Notification_BiopsyGlassesTutorial.Description	组织样本放在载玻片上。助手会备足载玻片。
 Notifications.Tutorial.Notification_BiopsyGlassesTutorial.Name	显微镜
@@ -4124,7 +4124,7 @@ Notifications.Tutorial.Notification_BiopsyOrgansTutorial.Description	疾病会�
 Notifications.Tutorial.Notification_BiopsyOrgansTutorial.Name	显微镜
 Notifications.Tutorial.Notification_CasebookDescriptionsTutorial.Description	按病名旁的按钮，可以查看传播途径、易感人群等详细资料。拿不准时，不妨查一查。
 Notifications.Tutorial.Notification_CasebookDescriptionsTutorial.Name	医学手册
-Notifications.Tutorial.Notification_CasebookDiagnosesGamepadTutorial.Description	<i>按 <InputActions/UI/TabletDiagnosis> 选择诊断，再按一次 <InputActions/UI/TabletDiagnosis> 确认。</i>
+Notifications.Tutorial.Notification_CasebookDiagnosesGamepadTutorial.Description	<i>按 <InputActions/UI/TabletDiagnosis> 切到诊断页。选好病名后，再按 <InputActions/UI/TabletDiagnosis> 确认。</i>
 Notifications.Tutorial.Notification_CasebookDiagnosesGamepadTutorial.Name	诊断
 Notifications.Tutorial.Notification_CasebookDiagnosesTutorial.Description	<i>在此点击病名，然后按 <InputActions/UI/TabletDiagnosis> 确认诊断。</i>
 Notifications.Tutorial.Notification_CasebookDiagnosesTutorial.Name	诊断
@@ -4136,7 +4136,7 @@ Notifications.Tutorial.Notification_ClockItemsInventory.Description	重要的东
 Notifications.Tutorial.Notification_ClockItemsInventory.Name	纷乱的思绪
 Notifications.Tutorial.Notification_ClockItemsTrigger.Description	物品只存在于找到它们的那一天。换到另一天时，它们会留在钟里。
 Notifications.Tutorial.Notification_ClockItemsTrigger.Name	记忆
-Notifications.Tutorial.Notification_CraftListTutorial.Description	要紧的是别莽撞。弄错一步，用上的原料就全毁了。最好先翻翻配方本 <InputActions/UI/CraftRecipes>。
+Notifications.Tutorial.Notification_CraftListTutorial.Description	要紧的是别莽撞。弄错一步，用上的原料就全毁了。最好先按 <InputActions/UI/CraftRecipes> 查看全部配方。
 Notifications.Tutorial.Notification_CraftListTutorial.Name	配制药物
 Notifications.Tutorial.Notification_CraftSlotsTutorial.Description	在这儿，我能用找到的材料配药。太复杂的做不了，两三味原料倒可以凑出点东西。
 Notifications.Tutorial.Notification_CraftSlotsTutorial.Name	配制药物
@@ -4170,7 +4170,7 @@ Notifications.Tutorial.Notification_GunBasicsTutorial.Description	最好还是�
 Notifications.Tutorial.Notification_GunBasicsTutorial.Name	凶而无胆
 Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Description	这地方危险。我得随时准备自卫。按住 <InputActions/UI/WeaponSelector> 选择武器。
 Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Name	战斗
-Notifications.Tutorial.Notification_GunBluffTutorial.Description	这地方危险。我得随时准备按 <InputActions/Weapon/Slot2> 取出武器自卫。
+Notifications.Tutorial.Notification_GunBluffTutorial.Description	这地方危险。我得随时准备自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪。
 Notifications.Tutorial.Notification_GunBluffTutorial.Name	战斗
 Notifications.Tutorial.Notification_GunFleeTutorial.Description	千万不能让他们知道我没子弹了。按 <InputActions/Movement/Run> 撒腿就跑倒也行，可不用兴奋剂，我跑得还不够快。
 Notifications.Tutorial.Notification_GunFleeTutorial.Name	战术撤退
@@ -4937,7 +4937,7 @@ Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_Beginning.Name	来�
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_EndOfDay.Description	今天能做的都做了。该回指挥部了。回家。回伊娃身边。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_EndOfDay.Name	片刻歇息
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_Examination.Description	医护员又送来三个人。给他们确诊，我就能离研制出疫苗更近一步。该动手了。
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_Examination.Name	病历档案
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_Examination.Name	病历
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_Rebellion.Description	人们对隔离措施的不满很快就要达到顶点。到那时，镇民将不再听从为救他们而颁布的法令。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_Rebellion.Name	暴动在酝酿
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_ThreeDiagnoses.Description	如果我诊断得对，疫苗就能帮到几百人。要是错了，他们的血就沾在我手上。
@@ -4984,7 +4984,7 @@ Prologue.Notifications.Hints.Notification_Hint_Apat.Description	越是淡漠，�
 Prologue.Notifications.Hints.Notification_Hint_Apat.Name	淡漠
 Prologue.Notifications.Hints.Notification_Hint_Bluff.Description	按 <InputActions/Weapon/Aim> 举起左轮手枪瞄准，威慑对方。
 Prologue.Notifications.Hints.Notification_Hint_Concentration.Description	按 <InputActions/Weapon/Tags> 查看值得留意的事物。
-Prologue.Notifications.Hints.Notification_Hint_Matches.Description	按 <InputActions/Weapon/Match> 划着火柴并扔出去。
+Prologue.Notifications.Hints.Notification_Hint_Matches.Description	<InputActions/Weapon/Match> 划燃火柴并扔出去。
 Prologue.Notifications.Hints.Notification_Hint_PlagueQuarter.Description	这个街区已经染疫。疫雾很危险，但能用原型机驱散。最好尽快离开。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Diagnosis.Description	得先作出诊断，再把病例交给助手。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_DialogsConcentration.Description	按 <InputActions/Weapon/Tags> 查看哪些人值得一谈。
@@ -5057,7 +5057,7 @@ Prologue.Notifications.Tutorial.Notification_ExtremeApathyTutorial_Prologue.Desc
 Prologue.Notifications.Tutorial.Notification_ExtremeApathyTutorial_Prologue.Name	忧郁
 Prologue.Notifications.Tutorial.Notification_ExtremePsychoTutorial_Prologue.Description	躁狂让心脏不堪重负，过于躁狂很快就会丧命。脚步快了，生命也流逝得更快。
 Prologue.Notifications.Tutorial.Notification_ExtremePsychoTutorial_Prologue.Name	狂乱
-Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Description	调查发现了新的症状。按 <InputActions/UI/Tablet> 将它们记入病历簿，再选择诊断。
+Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Description	调查发现了新的症状。按 <InputActions/UI/Tablet> 打开病历簿，勾选新症状，再选择诊断。
 Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Name	诊断
 Prologue.Notifications.Tutorial.Notification_HUDApathyTutorial_Prologue.Description	忧郁与淡漠会不断加深。过于淡漠时，行动会变慢，汞齐也会消耗殆尽。没有汞齐，就无法回到故事中的其他日子。
 Prologue.Notifications.Tutorial.Notification_HUDApathyTutorial_Prologue.Name	淡漠
@@ -5085,7 +5085,7 @@ Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Desc
 Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Name	健康
 Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Description	按住 <InputActions/Weapon/Shoot> 为原型机蓄力。摆锤停下后松开。
 Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Name	长按蓄力
-Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description	疫雾里暗藏危险。按住 <InputActions/UI/WeaponSelector>，用 <InputActions/Movement/Look> 选择原型机。
+Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description	疫雾里暗藏危险。按住 <InputActions/UI/WeaponSelector>，拨动摇杆 <InputActions/Movement/Look> 选择原型机。
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Name	学士的原型机
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Description	疫雾里暗藏危险。按 <InputActions/Weapon/Slot1> 取出原型机。
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Name	学士的原型机
@@ -5103,7 +5103,7 @@ Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Descrip
 Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Name	法令
 Prologue.Notifications.Tutorial.Notification_TabletDiagnosisTutorial_Prologue.Description	按住 <InputActions/UI/TabletDiagnosis> 确认诊断。随后即可合上病历簿。
 Prologue.Notifications.Tutorial.Notification_TabletDiagnosisTutorial_Prologue.Name	最终诊断
-Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Gamepad_Prologue.Description	勾选所有相关症状，再选择诊断。按 <InputActions/UI/TabletDiagnosis> 切换到诊断页。
+Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Gamepad_Prologue.Description	勾选所有相关症状，按 <InputActions/UI/TabletDiagnosis> 切到诊断页，再选择诊断。
 Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Gamepad_Prologue.Name	作出诊断
 Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Description	勾选所有相关症状，再选择诊断。
 Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Name	作出诊断
@@ -6500,7 +6500,7 @@ UI.ConfirmDialogs.ConfirmDialog.Confirm	<InputActions/UI/ConfirmDialog> 确认
 UI.ConfirmDialogs.ConfirmDialog.TurnOff	<InputActions/UI/Cancel> 关闭
 UI.ConfirmDialogs.ConfirmDialog.TurnOn	<InputActions/UI/ConfirmDialog> 开启
 UI.ConfirmDialogs.Mind.Description2	撤销某些关键事件会大幅改变未来：由此引发的后续事件也将一并消失。请准备好承担自己选择的后果。
-UI.ConfirmDialogs.Mind.Description	开始这一天后，所选事件的进度将重置。你可以从头再来。
+UI.ConfirmDialogs.Mind.Description	一旦开始这一天，所选事件的进度就会重置。届时可以重新经历这些事件。
 UI.ConfirmDialogs.TabletDiagnosis.Cancel	<InputActions/UI/Cancel> 再想想
 UI.ConfirmDialogs.TabletDiagnosis.Confirm	<InputActions/UI/ConfirmDialog> 确认
 UI.ConfirmDialogs.TabletDiagnosis.Description	今天的调查将到此为止。傍晚回到静水居，你就会得知诊断是否正确。
@@ -6514,19 +6514,19 @@ UI.ControlsInfo.AddToCraft	添加原料
 UI.ControlsInfo.AddToSlot	放入快捷栏
 UI.ControlsInfo.Add	添加
 UI.ControlsInfo.Aim	瞄准
-UI.ControlsInfo.Barter	以物易物
+UI.ControlsInfo.Barter	长按以物易物
 UI.ControlsInfo.Camera	镜头
 UI.ControlsInfo.CharacterScreenOpenDossier	打开档案
 UI.ControlsInfo.ContextMenu	打开菜单
 UI.ControlsInfo.DialogNavigation	选择回答
-UI.ControlsInfo.FastSlot	快捷栏位
+UI.ControlsInfo.FastSlot	使用快捷栏物品
 UI.ControlsInfo.Gun	拔枪／收枪
 UI.ControlsInfo.HideUI	隐藏界面
 UI.ControlsInfo.InspectionSelectBodyPart	选择身体部位
 UI.ControlsInfo.InspectionSubmitBodyPart	检查
 UI.ControlsInfo.InspectionTagsModeOff	退出检查模式
 UI.ControlsInfo.InspectionTagsModeOn	进入检查模式
-UI.ControlsInfo.Interact	交互
+UI.ControlsInfo.Interact	轻按交互
 UI.ControlsInfo.Inventory	背包
 UI.ControlsInfo.LoadSave	读取存档
 UI.ControlsInfo.Loot	拿取
@@ -6542,11 +6542,11 @@ UI.ControlsInfo.MoveRight	向右移动
 UI.ControlsInfo.MoveUp	前进
 UI.ControlsInfo.Movedown	后退
 UI.ControlsInfo.Movement	移动
-UI.ControlsInfo.NextItem	下一个快捷栏位
+UI.ControlsInfo.NextItem	切换到下一格
 UI.ControlsInfo.NextNote	下一篇笔记
 UI.ControlsInfo.Notes	笔记
 UI.ControlsInfo.Pause	暂停
-UI.ControlsInfo.PrevItem	上一个快捷栏位
+UI.ControlsInfo.PrevItem	切换到上一格
 UI.ControlsInfo.PrevNote	上一篇笔记
 UI.ControlsInfo.PrototypeProjectile	原型机：射弹模式
 UI.ControlsInfo.Prototype	取出／收起原型机
@@ -6575,7 +6575,7 @@ UI.ControlsInfo.WeaponSelector	长按选择武器
 UI.ControlsInfo.Zoom	缩放
 UI.CraftWindow.Buttons.ClearCells	清空槽位
 UI.CraftWindow.Buttons.ListOfRecipes	全部配方
-UI.CraftWindow.Buttons.Making	<InputActions/UI/StartCraft> 配制
+UI.CraftWindow.Buttons.Making	<InputActions/UI/StartCraft> 配制药物
 UI.CraftWindow.Buttons.UseRecipe	使用配方
 UI.CraftWindow.CraftNotifications.CraftCompleted	物品已放入背包
 UI.CraftWindow.CraftNotifications.CraftingFailed	配制失败
@@ -6814,9 +6814,9 @@ UI.Game.HudHints.Apathy	淡漠
 UI.Game.HudHints.Mania	躁狂
 UI.GameOver.YouDied	死亡并不存在
 UI.GameWindowSelector.CharacterScreen	人物
-UI.GameWindowSelector.Inventory	物品
-UI.GameWindowSelector.Map	小镇
-UI.GameWindowSelector.MindMap	思绪
+UI.GameWindowSelector.Inventory	背包
+UI.GameWindowSelector.Map	小镇地图
+UI.GameWindowSelector.MindMap	思维导图
 UI.GameWindowSelector.Notes	笔记
 UI.GameWindowSelector.QuestInventory	遗物
 UI.GameWindowSelector.QuestLog	日记
@@ -6954,7 +6954,7 @@ UI.MapWindow.Tooltips.RegionNameTitle	目的地：<location>
 UI.MapWindow.Tooltips.RegionStatusTitle	街区状态：<status>
 UI.MapWindow.Tooltips.TimeTravel	用时：<time_hours> 小时 <time_minutes> 分钟
 UI.MapWindow.Tooltips.Traveling	正在赶路
-UI.Menu.BottomButtons.Analyser	分析
+UI.Menu.BottomButtons.Analyser	检验
 UI.Menu.BottomButtons.Apply	应用
 UI.Menu.BottomButtons.BigPrintScreen	高清截图
 UI.Menu.BottomButtons.Cancel	返回
@@ -6969,7 +6969,7 @@ UI.Menu.BottomButtons.DiagnosisDescription	诊断说明
 UI.Menu.BottomButtons.EuthanasiaInject	注射
 UI.Menu.BottomButtons.HideUI	隐藏界面
 UI.Menu.BottomButtons.LeavePatient	放弃病人
-UI.Menu.BottomButtons.Load	读取
+UI.Menu.BottomButtons.Load	读取存档
 UI.Menu.BottomButtons.OpenStaffCommands	更换法令
 UI.Menu.BottomButtons.PrintScreen	截图
 UI.Menu.BottomButtons.ProfileDelete	删除档案
@@ -7095,17 +7095,17 @@ UI.Menu.Settings.GraphicsName.UpscalingSharpening	锐化
 UI.Menu.Settings.GraphicsName.Upscaling	超分辨率
 UI.Menu.Settings.GraphicsName.VolumetricLightingQuality	体积光质量
 UI.Menu.Settings.OtherHint.CameraSensitivity	调节镜头转动的灵敏度。
-UI.Menu.Settings.OtherHint.Fov	调节视野范围。
+UI.Menu.Settings.OtherHint.Fov	视野角度越大，看到的范围越广，物体看起来也越小。
 UI.Menu.Settings.OtherHint.GamepadSensitivity	调节手柄摇杆的灵敏度。
 UI.Menu.Settings.OtherHint.HUDVariant	切换淡漠与躁狂刻度、健康和汞齐指示器的布局。
 UI.Menu.Settings.OtherHint.HeadBobbingIntensity	调节冲刺时镜头的晃动幅度。
 UI.Menu.Settings.OtherHint.InvertCamera	反转镜头纵轴（向上推时向下看）。
 UI.Menu.Settings.OtherHint.InvertGamepad	反转手柄纵轴（向上推右摇杆时向下看）。
 UI.Menu.Settings.OtherHint.InvertMouse	反转鼠标纵轴（向前移动鼠标时向下看）。
-UI.Menu.Settings.OtherHint.Language	设置对话、字幕和物品说明的语言。
-UI.Menu.Settings.OtherHint.LargeUI	放大对话文字。
+UI.Menu.Settings.OtherHint.Language	设置对话、字幕和物品说明的语言。使用本补丁时请选择 English / 中文。
+UI.Menu.Settings.OtherHint.LargeUI	放大角色对话中的文字。
 UI.Menu.Settings.OtherHint.MouseSensitivity	调节鼠标灵敏度。
-UI.Menu.Settings.OtherHint.Replicas	设置角色对白、暴民呼喊等语音的语言。
+UI.Menu.Settings.OtherHint.Replicas	选择角色对白、暴民呼喊等配音的语言，不影响文本语言。
 UI.Menu.Settings.OtherHint.ShowSubtitles	显示字幕。
 UI.Menu.Settings.OtherHint.StreamerMode	隐藏裸露画面。
 UI.Menu.Settings.OtherHint.ThoughtButtonsEnabled	在思绪界面显示操作提示。
@@ -7208,15 +7208,15 @@ UI.MindWindow.Buttons.RightDay	后一天
 UI.MindWindow.Buttons.StartDayWithHint	<InputActions/UI/MindWindowStartDay> 开始这一天
 UI.MindWindow.Buttons.StartDay	开始这一天
 UI.MindWindow.KeyNodeHint.CantResetQuest	无法重置任务
-UI.MindWindow.KeyNodeHint.ComebackResourcesTitle	获得的资源：
+UI.MindWindow.KeyNodeHint.ComebackResourcesTitle	将返还的资源：
 UI.MindWindow.KeyNodeHint.HasMapLinkHint	<Key> 在地图上查看
 UI.MindWindow.KeyNodeHint.KeyNodeHint	<Key> 可改写此事的时间：
 UI.MindWindow.KeyNodeHint.NotEnoughtResourcesTitle	资源不足：
-UI.MindWindow.KeyNodeHint.RemovedResourcesTitle	失去的资源：
-UI.MindWindow.MindTooltip.Description	\t过去可以改变，未来也会随之改写。只要还有时间，你就能反复回到先前的日子，撤销自己的决定。将光标移到事件链的末端节点上，点击鼠标右键即可。末端节点的边缘有角标。
+UI.MindWindow.KeyNodeHint.RemovedResourcesTitle	将失去的资源：
+UI.MindWindow.MindTooltip.Description	\t过去可以改变，未来也会随之改写。只要还有时间，你就能反复回到先前的日子，撤销自己的决定。找到边缘带角标的末端节点，将光标移上去，按界面提示改写事件。
 UI.MindWindow.MindTooltip.Name	重过这一天
 UI.MindWindow.ResetPlace.ResetQuest	<Key> 改变事态走向
-UI.MindWindow.ResetPlace.RevertQuest	<Key> 重置进度
+UI.MindWindow.ResetPlace.RevertQuest	<Key> 撤销改动
 UI.MindWindow.StartDayHint.Title	当天开始时
 UI.Notifications.Groups.Days	天数
 UI.Notifications.Groups.DossierGamepad	已添加档案
@@ -7231,7 +7231,7 @@ UI.Notifications.Groups.MindHint	打开思维导图 <InputActions/UI/Mind>
 UI.Notifications.Groups.Minds	记忆
 UI.Notifications.Groups.NotEnoughInventorySpace	背包空间不足
 UI.Notifications.Groups.PersonalFileHint	打开病历簿 <InputActions/UI/Tablet>
-UI.Notifications.Groups.PersonalFiles	病历簿
+UI.Notifications.Groups.PersonalFiles	病历
 UI.Notifications.Groups.Probes	样本
 UI.Notifications.Groups.QuestItemDescription	已获得遗物
 UI.Notifications.Groups.RecipeGained	已学会配方：<recipe>
@@ -7429,13 +7429,13 @@ UI.Tablet.Conclusion.Correct	治疗初见成效，病人正在康复。
 UI.Tablet.Conclusion.NotCorrect	治疗无效，病人已死亡。
 UI.Tablet.Conclusion.Reset	重置
 UI.Tablet.ConclusionShort.Died	误诊
-UI.Tablet.ConclusionShort.Survived	诊断已确认
+UI.Tablet.ConclusionShort.Survived	诊断正确
 UI.Tablet.Function.Workless	无业
 UI.Tablet.General.AffectedOrgans	受累器官：
 UI.Tablet.General.PossibleDiagnoses	初步诊断：
-UI.Tablet.GetReports.CalculateAllConclusion	病例报告已备妥。打开病历簿即可查看。
+UI.Tablet.GetReports.CalculateAllConclusion	诊断结果已出。打开病历簿查看报告。
 UI.Tablet.GetReports.NoPersonalFiles	医院暂无病例。
-UI.Tablet.GetReports.NotAllApproved	所有病例均须确认诊断。
+UI.Tablet.GetReports.NotAllApproved	还有病人的诊断尚未确认。
 UI.Tablet.PersonalFileWindow.Age	年龄：
 UI.Tablet.PersonalFileWindow.BadHabits	不良嗜好：
 UI.Tablet.PersonalFileWindow.Day	日期：
@@ -7462,7 +7462,7 @@ UI.Tablet.Titles.ApproveDiagnosisButton	<Key> 确认诊断
 UI.Tablet.Titles.ArrivalDate	入院日期
 UI.Tablet.Titles.CurrentDayTab	当天
 UI.Tablet.Titles.Diagnoses	诊断列表
-UI.Tablet.Titles.DiagnosisApproved	已明确诊断
+UI.Tablet.Titles.DiagnosisApproved	诊断已确认
 UI.Tablet.Titles.Diagnosis	诊断
 UI.Tablet.Titles.FilterAll	全部
 UI.Tablet.Titles.FilterInteractable	已选

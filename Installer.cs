@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.53.0.0")]
+[assembly:AssemblyVersion("0.54.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.53.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.54.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -105,7 +105,8 @@ class Patch {
             "3c18e5b2c06dbd7e0db5cc4422a3edca5846bc3bca3c9afbb899af946c332f7e",
             "68c4a93c2f18db6c418bb1b7c343047ceed104518b97ecac67c7223ee9595895",
             "3033da13e1e0d69a3d713f5a1a8c2cc9c6c552dde8207002e3b824cd32f86271",
-            "084c0ab78a481632125af1cf23bbe28704062427ab6c7c2e546589468d17eab9"}},
+            "084c0ab78a481632125af1cf23bbe28704062427ab6c7c2e546589468d17eab9",
+            "aec5e4952a304ccfef069b2b4b0e91795223819f16251f957dc8a35a2a636169"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -152,7 +153,8 @@ class Patch {
             "6911f66763fec5b6e809964650cb2d57cea375cb4ef82a4122e3c2626849d49e",
             "e6d28ed5d1eaf7e5c02f4a328579b990df9f45341f8ae3deaffc50620684b1b4",
             "684e546a38c401297c2c5aec4e690bdc10545d26b2e7dfca4806eda4204d26cf",
-            "51784849135d303600763dc135d77786b49f7f8d06025f38c834b01552e45af9"}},
+            "51784849135d303600763dc135d77786b49f7f8d06025f38c834b01552e45af9",
+            "789474f0f5aef2bd7c17a2f0b9a05d8571149a14cdb8764211f4a0bddedfde59"}},
         {"English_Subtitles",new[]{"9ccf47d84ea7c95258618bbfcf531d69c23e7b914f9276ae824cf560aa7d93f4",
             "18eb40dd2e8b2d17525cbec2ee0d2c9204d41e6661eeb3f9307a152564fe31d6",
             "d29e526140f8c0adb6b75bdc9b331856d00aee660efd9db14ba4e45db2171f86",
@@ -166,7 +168,91 @@ class Patch {
     };
     class Change {public string Path,Backup;public byte[] Before,After,Original;}
 
+    static string[] ExpectedHashes(StreamReader reader){
+        return reader==null?new[]{"11228b43404d583b20830f81beb0f43e9c5ad40b4803038a9c4e939ca4f55d40","048725f1af655f1c6f952272174f40bbbc81ba5caee7d56273fb6a9ad0dba6c0"}:reader.ReadLine().Split('\t');
+    }
+    // Optional, read-only report. Never include raw log lines, file paths or user text.
+    static string LogSummary(string path,DateTime newestFile) {
+        if(!File.Exists(path))return "未找到游戏日志。";
+        try {
+            var stamp=File.GetLastWriteTimeUtc(path);
+            if(stamp<newestFile)return "日志早于游戏文件更新。请重启游戏，打开操作页后退出，再排查。";
+            const int limit=16*1024*1024;
+            var missing=new Regex(@"^The character with Unicode value \\u([0-9a-fA-F]{4,8}) was not found in the \[([^\]]{1,120})\] font asset");
+            var language=new Regex(@"^LocalizationService : Load language : (\w+)\s*,");
+            var codes=new List<string>();
+            int count=0,chianti=0,opened=0;string slot="未记录";
+            using(var stream=new FileStream(path,FileMode.Open,FileAccess.Read,FileShare.ReadWrite|FileShare.Delete)){
+                if(stream.Length>limit)return "日志超过 16 MiB，已跳过。";
+                using(var reader=new StreamReader(stream,Encoding.UTF8,true)){
+                    string line;
+                    while((line=reader.ReadLine())!=null){
+                        if(stream.Position>limit)return "日志过大，已停止读取。";
+                        if(line=="ComputeEnable : InputActionRebindingsWindow")opened++;
+                        var lang=language.Match(line);
+                        if(lang.Success){
+                            string id=lang.Groups[1].Value;
+                            slot=id=="English"?"English（补丁槽）":id=="Russian"?"Russian（请切到 English）":"其他（请切到 English）";
+                        }
+                        var match=missing.Match(line);
+                        if(!match.Success)continue;
+                        count++;if(match.Groups[2].Value.StartsWith("Chianti",StringComparison.Ordinal))chianti++;
+                        string code="U+"+match.Groups[1].Value.ToUpperInvariant();
+                        if(codes.Count<8&&!codes.Contains(code))codes.Add(code);
+                    }
+                }
+            }
+            return "最近日志 "+stamp.ToLocalTime().ToString("yyyy-MM-dd HH:mm")+"，最后加载的文本："+slot+
+                "\n改键页打开记录："+opened+" 次；缺字警告："+count+" 次（Chianti："+chianti+" 次）。"+
+                (codes.Count==0?"":"\n示例："+string.Join(" ",codes));
+        }catch(IOException){return "无法读取日志。";}catch(UnauthorizedAccessException){return "无权读取日志。";}
+    }
+    static string Diagnose(string root){
+        Require(!String.IsNullOrWhiteSpace(root)&&File.Exists(Path.Combine(root,"Pathologic3.exe")),"请选中含 Pathologic3.exe 的游戏根目录。");
+        var report=new StringBuilder();int installed=0,backups=0;
+        DateTime newest=DateTime.MinValue;
+        foreach(string name in tables.Concat(new[]{"sharedassets0.assets"})){
+            bool font=name=="sharedassets0.assets";
+            string path=font?Path.Combine(root,"Pathologic3_Data",name):Path.Combine(Folder(root),name+".txt");
+            string[] hashes;
+            using(var reader=font?null:new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream(name),new UTF8Encoding(false,true))){hashes=ExpectedHashes(reader);}
+            string backup=path+".astra-"+hashes[0].Substring(0,12)+".bak";
+            string state="缺失",bak="缺失";
+            try {
+                if(File.Exists(path)){
+                    DateTime modified=File.GetLastWriteTimeUtc(path);if(modified>newest)newest=modified;
+                    byte[] bytes=File.ReadAllBytes(path);string hash=Hash(bytes);
+                    if(hash==hashes[1]){
+                        state="当前补丁";installed++;
+                        if(name=="English"){
+                            string text=Encoding.UTF8.GetString(bytes);
+                            int actions=Regex.Matches(text,@"(?m)^\{UI\.ControlsInfo\.[^}\r\n]+\} [^\r\n]*[一-龥]").Count;
+                            int hints=Regex.Matches(text,@"(?m)^[^\r\n]*<InputActions/[^>\r\n]+>").Count;
+                            int keys=Regex.Matches(text,@"(?m)^[^\r\n]*<Key>").Count;
+                            report.AppendLine("操作说明："+actions+"/63；动态提示："+hints+"/102；通用键位提示："+keys+"/7");
+                        }
+                    }else if(hash==hashes[0])state="原版";
+                    else state=older.ContainsKey(name)&&older[name].Contains(hash)?"旧版":"不匹配";
+                }
+            }catch(IOException){state="读取失败";}catch(UnauthorizedAccessException){state="无权读取";}
+            try {
+                if(File.Exists(backup)){
+                    if(Hash(File.ReadAllBytes(backup))==hashes[0]){bak="原版";backups++;}else bak="不匹配";
+                }else if(state=="原版")bak="尚无需备份";
+            }catch(IOException){bak="读取失败";}catch(UnauthorizedAccessException){bak="无权读取";}
+            report.AppendLine(Path.GetFileName(path)+"："+state+"；备份："+bak);
+        }
+        report.AppendLine("当前补丁："+installed+"/4；原版备份："+backups+"/4。");
+        if(installed==4 && backups==4)report.AppendLine("请选 English / 中文。动作名应显示“使用快捷栏物品”，键帽可能仍是英文。");
+        else report.AppendLine("请退出游戏后点“检查文件”。如文件或备份异常，请勿强制覆盖。");
+        string local=Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+        if(local.Length!=0)report.AppendLine(LogSummary(Path.Combine(local,@"..\LocalLow\Ice-Pick Lodge\Pathologic 3\Player.log"),newest));
+        report.Append("只读排查，未联网。日志不能证明画面正常。反馈时请附局部截图，勿发完整日志。");
+        return report.ToString();
+    }
+
     static string Run(string root,string action) {
+        if(action=="diagnose")return Diagnose(root);
         Require(action=="install"||action=="restore"||action=="check","操作无效");
         Require(!String.IsNullOrWhiteSpace(root)&&File.Exists(Path.Combine(root,"Pathologic3.exe")),"请选中含 Pathologic3.exe 的游戏根目录。");
         Require(!Process.GetProcessesByName("Pathologic3").Any(),"请先完全退出游戏。");
@@ -174,7 +260,7 @@ class Patch {
         foreach(string name in tables.Concat(new[]{"sharedassets0.assets"})){
             bool font=name=="sharedassets0.assets";
             using(var reader=font?null:new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream(name),new UTF8Encoding(false,true))){
-            string[] hashes=font?new[]{"11228b43404d583b20830f81beb0f43e9c5ad40b4803038a9c4e939ca4f55d40","048725f1af655f1c6f952272174f40bbbc81ba5caee7d56273fb6a9ad0dba6c0"}:reader.ReadLine().Split('\t');
+            string[] hashes=ExpectedHashes(reader);
             string path=font?Path.Combine(root,"Pathologic3_Data",name):Path.Combine(loc,name+".txt");
             string backup=path+".astra-"+hashes[0].Substring(0,12)+".bak";
             byte[] old=File.ReadAllBytes(path);string current=Hash(old);
@@ -216,7 +302,7 @@ class Patch {
             try{stdout.WriteLine(Run(args[1],args[0]));return 0;}catch(Exception ex){stderr.WriteLine(ex.Message);return 1;}
         }
         Application.EnableVisualStyles();
-        var win=new Form{Text=title,ClientSize=new Size(560,265),Font=new Font("Microsoft YaHei UI",10),StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,AutoScaleMode=AutoScaleMode.Dpi};
+        var win=new Form{Text=title,ClientSize=new Size(560,314),Font=new Font("Microsoft YaHei UI",10),StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,AutoScaleMode=AutoScaleMode.Dpi};
         win.Controls.Add(new Label{Text="Pathologic 3   /   简体中文预览版",Font=new Font(win.Font.FontFamily,16,FontStyle.Bold),Bounds=new Rectangle(20,16,520,36)});
         win.Controls.Add(new Label{Text="由 GPT-6.3 Astra 翻译   ·   非官方   ·   部分汉化\n请退出游戏。将备份英文文本和字体引用，不改存档与配音。",Bounds=new Rectangle(22,59,525,55)});
         var dir=new TextBox{Text=Guess(),Bounds=new Rectangle(24,121,420,32)};win.Controls.Add(dir);
@@ -228,7 +314,14 @@ class Patch {
             btn.Click+=delegate{try{win.UseWaitCursor=true;MessageBox.Show(win,Run(dir.Text.Trim().Trim('"'),act),title);}catch(Exception ex){MessageBox.Show(win,ex.Message,title,MessageBoxButtons.OK,MessageBoxIcon.Error);}finally{win.UseWaitCursor=false;}};
             win.Controls.Add(btn);x+=176;
         }
-        win.Controls.Add(new Label{Text="Steam Windows  ·  Build 26404273  ·  保留安装器，以便还原或升级。",Bounds=new Rectangle(22,228,530,28),ForeColor=Color.DimGray});
+        var diagnose=new Button{Text="操作与缺字排查（只读文件和最近的游戏日志）",Bounds=new Rectangle(24,224,512,38)};
+        diagnose.Click+=delegate{
+            try{win.UseWaitCursor=true;MessageBox.Show(win,Diagnose(dir.Text.Trim().Trim('"')),title);}
+            catch(Exception){MessageBox.Show(win,"无法完成只读排查，请检查游戏目录和文件读取权限。",title);}
+            finally{win.UseWaitCursor=false;}
+        };
+        win.Controls.Add(diagnose);
+        win.Controls.Add(new Label{Text="Steam Windows  ·  Build 26404273  ·  保留安装器，以便还原或升级。",Bounds=new Rectangle(22,273,530,28),ForeColor=Color.DimGray});
         Application.Run(win);return 0;
     }
 }

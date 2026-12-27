@@ -1,4 +1,4 @@
-2c80fb26d372c29e3b62c5d0b498ec7dcc9aa2cb606a5ff4fb02a0b5acb584b0	789474f0f5aef2bd7c17a2f0b9a05d8571149a14cdb8764211f4a0bddedfde59
+2c80fb26d372c29e3b62c5d0b498ec7dcc9aa2cb606a5ff4fb02a0b5acb584b0	a5cc53d3ff842cb095687fe09341a7d54ed27cdac31c4091a02dcf3ba072ef23
 ArchiveDialogs.Day1.Day1_Q0_Interrogation.Day1_Q0_Interrogation.29158	怎么，我的学位还没被剥夺？真让人意外。
 ArchiveDialogs.Day1.Day1_Q0_Interrogation.Day1_Q0_Interrogation.29786	丹科夫斯基学士？
 ArchiveDialogs.Day1.Day1_Q5_ClosingBrokenStreet.Day1_Q5_Citizens1_Danger.10503	行，只要你离开这条街。
@@ -5912,7 +5912,7 @@ ArchiveDialogs.Hospitals.Hospital_Orderly_-_(1).24259	主诉呢？
 ArchiveDialogs.Hospitals.Hospital_Orderly_-_(1).27383	学生？
 ArchiveDialogs.Hospitals.Hospital_Orderly_-_(1).28965	跟斯塔马京学习。
 ArchiveDialogs.Hospitals.Hospital_Orderly_-_(1).30579	明白了，谢谢。
-ArchiveDialogs.Hospitals.Hospital_Orderly_-_(1).30657	我接到的命令是给您备好个人档案。
+ArchiveDialogs.Hospitals.Hospital_Orderly_-_(1).30657	我奉命给您备好病历。
 ArchiveDialogs.Hospitals.Hospital_Orderly_-_(1).6530	瓦西里，35 岁，未婚，蚁巢守卫。还有阿里斯塔赫，22 岁，未婚，学生。
 ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.12866	哪两位？
 ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.15486	说吧。
@@ -5924,7 +5924,7 @@ ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.24259	主诉呢？
 ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.27383	学生？
 ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.28965	跟斯塔马京学习。
 ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.30579	明白了，谢谢。
-ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.30657	我接到的命令是给您备好个人档案。
+ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.30657	我奉命给您备好病历。
 ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.6530	瓦西里，35 岁，未婚，蚁巢守卫。还有阿里斯塔赫，22 岁，未婚，学生。
 ArchiveDialogs.Hospitals.Hospital_Orderly_End.10329	病人的报告应该会送到您办公室的桌上。
 ArchiveDialogs.Hospitals.Hospital_Orderly_End.25822	剩下这点时间，您还是拿去睡一觉吧。
@@ -29521,7 +29521,7 @@ Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_MiraculouslyCured.58226	自行
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_MiraculouslyCured.59109	且看这奇迹能维持多久。
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_MiraculouslyCured.59360	这是干什么？让开！你们把医院大门堵住了。
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_MiraculouslyCured.8534	我为你父亲高兴。不过要是瘟疫夺走了他的命，重见光明对他也没多大用处。
-Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.12086	依我看，有三种办法。第一，一开始就把事情办对。第二，万一不幸出了差错，干脆给病人另开一份档案。涂涂改改，后患无穷，只会越弄越乱。\n\n第三，也许压根儿就不用费心。家属自然会把正确的姓名生卒都刻在墓碑上。
+Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.12086	依我看，有三种办法。第一，一开始就把事情办对。第二，万一写错了，索性给病人另开一份病历。涂涂改改，后患无穷，只会越弄越乱。\n\n第三，也许压根儿就不用费心。家属自然会把正确的姓名生卒都刻在墓碑上。
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.12954	谢谢，下次咱们就这么办！听咱们首席文书专家的。不过那人没亲属……一个都没有。只有个小男孩，老在附近转悠……\n\n啊，您醒啦，亲爱的医生！真是三生有幸！我是指派给您的助手，雅科夫·利特尔。
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.20428	病人们商量好一起死了？
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.20523	说来真难为情，我已经找了您两天了。今天天刚亮，我就又来碰运气！给您留过字条，也试过亲自来见您……不过这些都不打紧。\n\n丹科夫斯基医生，咱们医院里的病人眼看要走光了。唉，眼下就是这么个情形。
@@ -29542,7 +29542,7 @@ Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.57403	我还
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.58013	雅科夫，您这话可真让人吃惊。什么叫“没人主持”？\n\n咱们这位好大夫天天凌晨天不亮就出门，深更半夜才回来，问他什么他也不肯说。他要是没去医院，那还能上哪儿去？
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.58378	苍鹭，你这旁白不妨再大声一点。戈尔洪河对岸恐怕还听不清呢。
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.5840	我来处理。没法研究病人，简直是场灾难。不过我得知道出了什么事。
-Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.6348	……他们就把他登记成了“瓦西里”。后来证件送来了，上面写着真名，菲拉特。医护员就把名字改成了菲拉特，改了一半，另一半忘了改。偏偏档案袋上还拿红墨水写着个“瓦西利”！
+Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.6348	……他们就把他登记成了“瓦西里”。后来证件送来了，上面写着真名，菲拉特。医护员就把名字改成了菲拉特，改了一半，另一半忘了改。偏偏病历袋上还拿红墨水写着个“瓦西利”！
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.63724	骂上司谁都会。可真要自己站出来挑大梁，怎么连个自告奋勇的人都看不见？
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.63905	别误会，病人能痊愈，未必是什么坏事！\n\n可他们躲着不让复查……万一不是真的好了，只是催眠术起了作用呢？咱们这里从病人到医护员，个个对她言听计从……
 Dialogs2.Days.Day6.Day6_Q0_ChangelingCult.Day6_Q0_Watsons_NoVisites.9132	雅科夫·利特尔，我好像从没见过你。除了这团糊涂账，能不能汇报一下这里到底出了什么事？我很忙。
@@ -37962,7 +37962,7 @@ Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.18697	可惜。我还指望这个病例能让我们对瘟疫的研究有所进展，哪怕一点也好。
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.23216	依你看，怎样才算“了解瘟疫”？
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.23308	行了，别再懊悔了。再给你半分钟，然后就去看今天的病人。
-Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.24408	病人的档案到底能不能交给我了？该干活了。
+Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.24408	病历到底能不能交给我了？该干活了。
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.25769	别慌。也别诋毁军队。就我个人而言，我很高兴他们来了。
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.26885	我也有这种恐惧：还有件要紧事没做，日子却不等人，一刻不停地往前赶。
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_NoDiscoveryToday.28452	比你想象的还要明白。
@@ -38020,7 +38020,7 @@ Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.2
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.28665	什么？你确定？
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.39280	不，算了。回去干活吧。
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.40552	难以置信……我实在想不通！可转念一想……\n\n您听过街上的说法吗？说瘟疫不是来惩罚我们的，是来净化我们的。说咱们得进熔炉走一遭，才能脱胎换骨。我一直当这是胡扯，可您也这么说的话……
-Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.41287	我先喘口气，你去备好病人的个人档案。再伟大的发现也免不了例行检查。
+Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.41287	我先喘口气，你把病历备好。再伟大的发现也省不了例行检查。
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.41714	什么事，利特尔？你确定这比把今天的病历交给我更重要？
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.44426	你自己刚说过的。现在，为什么并发感染的病人会有这种表现，我们有了更确切的解释。
 Dialogs2.Days.Day9.Day9_Q19_TochechkaDevouring.Day9_Q19_Watson_WaysOfDiscovery.44590	连我自己都不大敢信这番话……这个冒失的假说，暂且你知我知。
@@ -43504,11 +43504,11 @@ Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.14709	那得归功于咱们的
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.14851	给我吧。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.15878	医生，这里出了点状况。原以为收了三个病人，够制疫苗了。可其中一个……
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.15935	怎么回事？利特尔，有话直说。
-Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.16422	医生！医生！对不起，我把另一位病人的档案忘得一干二净，没交给您。文书这么多……弄得我头都晕了！
+Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.16422	医生！医生！实在对不起，还有一位病人的病历，我居然忘了交给您。成天跟这些公文打交道……纸片子都快把我绕晕了！
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.17265	唉，出了点事，可以说是“紧急情况”……今天配给的吗啡被人偷了。咱们倒还有些存货，可这也真是，医院才开第二天，就遭了贼！
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.19875	人一听说自己只剩两天活头，难免干些傻事。我去跟那位流浪汉谈谈。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.19888	我再说一遍，利特尔，<i>别再想了</i>。这事跟你无关。
-Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.2075	出了这档子事，还请您再原谅我一回……现在把病人的档案交给您吗？
+Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.2075	出了这档子事，还请您再原谅我一回……现在把病历交给您吗？
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.21756	他想搭火车逃出镇子。有人向他保证，火车一定会开……不光向他，还向一大群人作了保证。\n\n结果，他们却出不来了。有人把他们锁在了里面。接着人群互相踩踏，几乎没一个活下来。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.21828	我去看看他。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.22759	我也不明白自己怎么就给忘了。下不为例。\n\n流浪汉博博克，本地人叫他“圣愚”。医护员送来的。他们说，他在一栋封了门窗的疫宅外头徘徊。
@@ -43531,7 +43531,7 @@ Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.38994	医生，请您想想办
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.4256	是流浪汉博博克，本地人叫他“圣愚”。我们把他带来，给他做了瘟疫检测，没亏待他呀。可他突然什么诊疗都不肯做了！您能劝劝他吗？
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.43923	真是缺什么来什么。又来个犟病人。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.45564	尖锋出了什么事？
-Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.46989	原来在你看来是这么回事……你觉得自己只是忘了一份档案。有意思。
+Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.46989	原来你是这么看的……你以为自己只是忘了一份病历。有意思。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.48115	别再为每一桩小事道歉了。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.52490	我已经查到是谁干的了。忘了这件事吧，责任不在你。
 Dialogs2.Hospital.Day5.Hospital_Day5_Orderly_Main.54882	你凭什么判断奥克泰疯了？

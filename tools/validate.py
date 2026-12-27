@@ -70,7 +70,8 @@ def check_readability(key, text):
 def check_prompt(key, source, text):
     if key.startswith('UI.ControlsInfo.'):
         require(text_units(text) <= 8, 'Control label width: ' + key)
-        if '(Hold)' in source:
+        # The default Barter action has a Hold interaction on both devices.
+        if '(Hold)' in source or key == 'UI.ControlsInfo.Barter':
             require('长按' in text or '按住' in text, 'Missing hold instruction: ' + key)
     if '<Key>' in source:
         require(re.search('[一-龥]', text), 'Missing key prompt: ' + key)
@@ -134,6 +135,54 @@ extra_base.update('UI.ProbeMinigame.Labels.' + part for part in
 for subject in ('HUDApathy', 'HUDBalance', 'HUDMania', 'HUDPolarity', 'PlayerStatsAmalgam', 'PlayerStatsHP'):
     extra_base.update('Prologue.Notifications.Tutorial.Notification_' + subject + 'Tutorial_Prologue.' + part
                       for part in ('Name', 'Description'))
+
+def check_action_labels(delta):
+    # Button legends and the related in-window prompts must agree. Only
+    # compare paired labels: one input action can mean different things in
+    # other contexts, e.g. choosing vs confirming a diagnosis.
+    buttons = 'UI.Menu.BottomButtons.'
+    pairs = {
+        'Analyser': 'Analyser.Buttons.Explore',
+        'ChargeSprayWeapon': 'SprayWeaponCharger.Buttons.Charge',
+        'CraftClearSlots': 'CraftWindow.Buttons.ClearCells',
+        'CraftRecipes': 'CraftWindow.Buttons.ListOfRecipes',
+        'CraftUseRecipes': 'CraftWindow.Buttons.UseRecipe',
+        'EuthanasiaInject': 'Euthanasia.Titles.Button',
+        'HideUI': 'ControlsInfo.HideUI',
+        'Load': 'Menu.LoadGame.Load',
+        'StartCraft': 'CraftWindow.Buttons.Making',
+        'StartMicroscope': 'Microscope.ResearchButton',
+        'TabletAllDays': 'Tablet.Titles.AllPatientsTab',
+        'TabletDiagnosis': 'Tablet.Titles.ApproveDiagnosisButton',
+        'TakeAll': 'LootWindow.Buttons.TakeAll',
+        'Trade': 'TradeWindow.Buttons.Change',
+    }
+    links = [(buttons + key, 'UI.' + value) for key, value in pairs.items()]
+    links.extend([
+        ('UI.ControlsInfo.LoadSave', 'UI.Menu.LoadGame.Load'),
+        ('UI.ControlsInfo.RemoveSave', 'UI.Menu.LoadGame.Delete'),
+        ('UI.ControlsInfo.SamplesGather', 'UI.Microscope.GetSampleButton'),
+        ('UI.ControlsInfo.CharacterScreenOpenDossier', 'UI.CharacterWindow.CharacterScreenHint.OpenDossier'),
+        ('UI.ControlsInfo.InspectionSelectBodyPart', 'UI.Inspection.HintCamera.SelectMode'),
+        ('UI.ControlsInfo.Tablet', 'UI.GameWindowSelector.Tablet'),
+        ('UI.ControlsInfo.Mindmap', 'UI.GameWindowSelector.MindMap'),
+        ('UI.ControlsInfo.Inventory', 'UI.GameWindowSelector.Inventory'),
+        ('UI.Tablet.Seal.Interactable', buttons + 'TabletDiagnosis'),
+        ('UI.Tablet.Seal.UnInteractable', 'UI.Tablet.Titles.DiagnosisApproved'),
+        ('UI.Tablet.RightMenu.PersonalFile', 'UI.Tablet.PersonalFileWindow.PersonalFile'),
+        ('UI.Tablet.RightMenu.PersonalFile', 'UI.Tablet.Titles.PersonalFile'),
+        ('UI.Tablet.RightMenu.PersonalFile', 'UI.Notifications.Groups.PersonalFiles'),
+    ])
+    def label(key):
+        return re.sub(r'^(?:<InputActions/[^>]+>|<Key>) *', '', delta[key])
+    for first, second in links:
+        require(label(first) == label(second), 'Action label mismatch: ' + first + ' vs ' + second)
+    for first, second in [('FastSlot', 'NextItem'), ('FastSlot', 'PrevItem'), ('NextItem', 'PrevItem')]:
+        require(label('UI.ControlsInfo.' + first) != label('UI.ControlsInfo.' + second),
+                'Ambiguous quickslot: UI.ControlsInfo.' + first)
+    require(label('UI.Tablet.ConclusionShort.Survived') != label('UI.Tablet.Seal.UnInteractable'),
+            'Diagnosis result confused with submission: UI.Tablet.ConclusionShort.Survived')
+    print('Paired action and chart labels:', len(links))
 
 def check_place_names(lines, delta):
     # Match only location and marker *titles*, never words in running text.
@@ -343,6 +392,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     lines = raw.decode('utf-8-sig').split('\r\n')
     if table == 'English':
         check_place_names(lines, delta)
+        base_labels = delta.copy()
     for i, line in enumerate(lines):
         if not line:
             continue
@@ -383,6 +433,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         print('Subtitle keys covered (excluding blanks and <empty>):', len(subtitle_keys))
     require(not delta, 'Missing keys: ' + ', '.join(delta))
     if table == 'English':
+        check_action_labels(base_labels)
         require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
         print('Base: 7479 nonempty translations and 18 Russian-backed UI fields')
     if table == 'English_Dialogs':
