@@ -235,6 +235,50 @@ def check_action_labels(delta):
             'Diagnosis result confused with submission: UI.Tablet.ConclusionShort.Survived')
     print('Paired action and chart labels:', len(links))
 
+def check_dossiers(entries, labels):
+    # Branches can contradict each other. Compare each day to its own source,
+    # never to another outcome or to a day inferred from the key's name.
+    prefix = 'UI.CharacterWindow.Tooltips.'
+    numbers = '零 一 二 三 四 五 六 七 八 九 十 十一 十二'.split()
+    total = dated = 0
+    for key, source in entries:
+        total += 1
+        text = labels[key]
+        days = re.findall(r'\bDay (\d+)\b', source)
+        expected = ['第' + numbers[int(day)] + '天' for day in days]
+        require(re.findall(r'第[零〇一二三四五六七八九十两\d]+[天日]', text) == expected,
+                'Dossier date mismatch: ' + key)
+        if not days:
+            continue
+        dated += 1
+        day, = expected
+        if source.startswith('On Day '):
+            valid = text.startswith(day + '，')
+        elif source.startswith(('Since Day ', 'Has been dead since Day ')):
+            valid = text.startswith('从' + day + '起')
+        elif source.startswith('By Day '):
+            valid = text.startswith('到' + day + '，')
+        elif source.startswith('Before Day '):
+            valid = day + '之前' in text
+        elif source.startswith('After Day '):
+            valid = text.startswith(day + '过后')
+        elif source.startswith('On the night of Day '):
+            valid = text.startswith(day + '夜里')
+        else:
+            valid = key.startswith(prefix + 'InvestigatorTooltips.') and day + '的事' in text
+        require(valid, 'Dossier time relation mismatch: ' + key)
+    require((total, dated) == (321, 252), 'Unexpected dossier coverage')
+    for suffix, name in [
+        ('AglayaTooltips.Sister', '姐姐妮娜'), ('VictorTooltips.Nina', '妮娜·凯娜'),
+        ('AndreyTooltips.Arrest', '彼得'), ('AndreyTooltips.DeathTwo', '彼得'),
+        ('PetrTooltips.Capture', '安德烈'), ('PetrTooltips.DeathTwo', '安德烈'),
+        ('PetrTooltips.Escape', '安德烈'), ('PetrTooltips.Replacement', '安德烈'),
+    ]:
+        key = prefix + suffix
+        require(name in labels[key], 'Dossier character mismatch: ' + key)
+    print('Character dossiers:', total, 'with explicit day:', dated)
+
+
 def check_place_names(lines, delta):
     # Match only location and marker *titles*, never words in running text.
     # For example, a capitalized Rod in dialogue may refer to a metal rod.
@@ -453,6 +497,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     speaker_count = 0
     lines = raw.decode('utf-8-sig').split('\r\n')
     if table == 'English':
+        dossiers = []
         check_place_names(lines, delta)
         base_labels = delta.copy()
     for i, line in enumerate(lines):
@@ -460,6 +505,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
             continue
         key, value = line[1:].split('} ', 1)
         check_coverage(table, key, value, delta)
+        if table == 'English' and key.startswith('UI.CharacterWindow.Tooltips.') and value.strip():
+            dossiers.append((key, value))
         if table == 'English_Subtitles':
             if key == laska_key:
                 subtitle_keys.add(key)
@@ -504,6 +551,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         print('Subtitle keys covered (5037 original lines + 1 Russian take):', len(subtitle_keys))
     require(not delta, 'Missing keys: ' + ', '.join(delta))
     if table == 'English':
+        check_dossiers(dossiers, base_labels)
         check_action_labels(base_labels)
         check_command_labels(base_labels)
         require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
