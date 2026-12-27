@@ -113,7 +113,11 @@ def check_coverage(table, key, value, delta):
                        'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_',
                        'ArchiveDialogs.Day4.', 'ArchiveDialogs.NewArchive.Day4_',
                        'ArchiveDialogs.Day5.', 'ArchiveDialogs.NewArchive.Day5_',
-                       'ArchiveDialogs.Day6.', 'ArchiveDialogs.NewArchive.Day6_')):
+                       'ArchiveDialogs.Day6.', 'ArchiveDialogs.NewArchive.Day6_',
+                       'ArchiveDialogs.Hospitals.')):
+        if key.startswith('ArchiveDialogs.Hospitals.') and value in ('?', '-'):
+            require(key not in delta, 'Modified hospital placeholder: ' + key)
+            return
         if key.startswith('ArchiveDialogs.Day5.Day5_Q1_BridesResearch.Q_T.'):
             require(key not in delta, 'Modified archive test node: ' + key)
             return
@@ -122,6 +126,11 @@ def check_coverage(table, key, value, delta):
             require(key not in delta, 'Modified dialogue identifier: ' + key)
         else:
             require(key in delta, 'Missing archived dialogue: ' + key)
+            if key.startswith('ArchiveDialogs.Hospitals.'):
+                if value == '...':
+                    require(delta[key] == '……', 'Modified hospital silence: ' + key)
+                require(re.findall(r'\d+', value) == re.findall(r'\d+', delta[key]),
+                        'Hospital number mismatch: ' + key)
             # Some archived letters and stage directions use plain delimiters rather than tags.
             markers = r'\*+|[\[\]]'
             require(re.findall(markers, value) == re.findall(markers, delta[key]),
@@ -172,6 +181,10 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 other = 'ArchiveDialogs.NewArchive.' + key.split('.', 2)[2]
                 if other in delta:
                     require(text == delta[other], 'Inconsistent visitor dialogue: ' + key)
+            if key.startswith('ArchiveDialogs.Hospitals.Hospital_Orderly_Day6.'):
+                other = key.replace('Hospital_Orderly_Day6.', 'Hospital_Orderly_-_(1).')
+                if other in delta:
+                    require(text == delta[other], 'Inconsistent orderly dialogue: ' + key)
     subtitle_keys = set()
     lines = raw.decode('utf-8-sig').split('\r\n')
     for i, line in enumerate(lines):
