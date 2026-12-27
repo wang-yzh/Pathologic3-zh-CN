@@ -40,6 +40,9 @@ def check_coverage(table, key, value, delta):
         return
     if table == 'English' and key.startswith('UI.ControlsInfo.'):
         require(re.search('[一-龥]', delta.get(key, '')), 'Missing Chinese control: ' + key)
+    if table == 'English' and key.startswith(('Minds2.', 'QuestMarkers.', 'Note.',
+                                               'ArchiveMinds.', 'ArchiveMarkers.', 'ArchiveDialogs.')):
+        require(key in delta, 'Missing task, marker or note: ' + key)
     if table in ('English', 'English_Dialogs') and key.startswith('Prologue.'):
         require(key in delta, 'Missing prologue text: ' + key)
     if table != 'English_Dialogs':
