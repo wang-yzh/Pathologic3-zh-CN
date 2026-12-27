@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	47133fa202794be0550117bf49b1cb6d1ad8f3ae59b314edefe71f637025302e
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	77840f46c5322959122b42387a1ff7fde286a8578d126910e4d0382cbbf5c64c
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -3614,10 +3614,10 @@ Minds2.Days.KeyNodes.KeyNode_WarnedVictim.Name	报告
 Minds2.Days.KeyNodes.KeyNode_YouAreSimon.Description	我成了西蒙的继承人。去过多面体之后，我就能为过去发生的事选择结局
 Minds2.Days.KeyNodes.KeyNode_YouAreSimon.Name	因与果
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_Diagnosed.Description	这么说，多亏基拉，今天的疫苗还有机会做出来。至少得有两名病人的血。
-Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_HouseIsExplored.Description	斯塔霍维亚克的儿子发现父亲在咳血。基拉不久前刚用过同一个杯子喝水。
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_HouseIsExplored.Name	萨夫卡医生
-Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_NoInfo.Description	斯塔霍维亚克相信这样能预防瘟疫。多半就是靠这法子，他染上了另一种病，又传给了基拉。该回医院，还是现在就下诊断？
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_NoInfo.Name	喝河水防瘟疫
@@ -3635,9 +3635,9 @@ Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_ToHouse.Description	她的雇主举�
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_ToHouse.Name	基拉担心学生的安危
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_WherereParents.Description	基拉的学生答应我，只要猜出他们最喜欢的游戏，就告诉我大人们都去哪儿了。得四下看看。
 Minds2.Hospital.Day10.Kira.Hospital_Kira_MM_WherereParents.Name	无人看管的孩子
-Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_Diagnosed.Description	利特尔的病历簿上盖了章，却仍旧一个字也没有。怎么会这样……
-Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人……不，询问我那不可或缺的助手。
+Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_Diagnosed.Description	利特尔那份病历明明盖了章，上头却还是一个字也没有。怎么会这样……
+Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问……不，得问问我那不可或缺的助手。
 Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_PersonalFile.Description	利特尔发现自己染上了瘟疫。职业风险……
 Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_PersonalFile.Name	这一天迟早会来
@@ -3646,8 +3646,8 @@ Minds2.Hospital.Day10.Tochechka.Hospital_Tochechka_MM_TimeForDiagnose.Name	不�
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Choice.Description	可以再找乌鸦谈谈，也可以现在就下诊断。
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Choice.Name	下一步呢？
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Diagnosed.Description	不论人们是不是从那批货上染的病，乌鸦的血都能帮我们研制疫苗。
-Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_NoCooperation.Description	我对乌鸦的猜疑惹恼了他。这下只好不做查体就下诊断了。我一开始就该说得婉转些。
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_NoCooperation.Name	僵局
@@ -3656,16 +3656,16 @@ Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_PersonalFile.Name	名声不�
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_TimeForDiagnose.Description	该知道的我都知道了。是时候下诊断了。
 Minds2.Hospital.Day4.Chernyak.Hospital_Chernyak_MM_TimeForDiagnose.Name	病史已采集完毕
 Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_Diagnosed.Description	可以把柳塔交给助手照料，去看下一位病人了。
-Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_Inspection.Description	查体后还得再问问病人，弄清一些细节。
 Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_PersonalFile.Description	柳塔。从疫区转移过来的。她等得最久，助手请我先看她。
 Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_PersonalFile.Name	医院的第一位病人
-Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_TimeForDiagnose.Description	柳塔的病情确实简单。只消从表里选出诊断，盖上章就行了。
+Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_TimeForDiagnose.Description	柳塔的病情确实简单。从诊断列表里选好病名，盖章确认就行。
 Minds2.Hospital.Day4.Liuta.Hospital_Liuta_MM_TimeForDiagnose.Name	该下诊断了
 Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_Diagnosed.Description	雀儿会按我的诊断接受治疗。到了傍晚，就知道诊断对不对了。
-Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_PersonalFile.Description	雀儿。怀疑自己染了瘟疫，主动来医院求诊。
 Minds2.Hospital.Day4.Schur.Hospital_Schur_MM_PersonalFile.Name	今天的第二位病人
@@ -3678,10 +3678,10 @@ Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Choice.Name	菲拉特的幻觉�
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Clues.Description	看过住处，有几件事就清楚了。现在得弄明白，我的发现跟病人的症状有何关联。
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Clues.Name	寻找线索
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Diagnosed.Description	菲拉特入院时说自己几乎没什么病。可惜，事实并非如此。
-Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Diagnosed.Name	菲拉特的诊断已定
+Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Diagnosed.Name	菲拉特的诊断已确认
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_House.Description	这病例棘手，我不愿瞎猜。得去看看菲拉特住的地方。
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_House.Name	查访住处
-Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Key.Description	有邻居的证词，再加上那间砸得稀烂的浴室，应该足以下诊断了。还是去菲拉特屋里看看？
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_Key.Name	拿到了钥匙
@@ -3692,7 +3692,7 @@ Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_TimeForDiagnose.Name	推心置�
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_ToTheHospital.Description	怕水。这就全说得通了。回医院再跟菲拉特谈谈，还是现在就下诊断？
 Minds2.Hospital.Day4.Vasiliy.Hospital_Vasiliy_MM_ToTheHospital.Name	谜底似已揭晓
 Minds2.Hospital.Day4.Zhitochnik.Hospital_Zhitochnik_MM_Diagnosed.Description	硬汉深信自己找到了包治百病的良药。最出奇的是，他竟当真让瘟疫迟了一步才来索命。
-Minds2.Hospital.Day4.Zhitochnik.Hospital_Zhitochnik_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day4.Zhitochnik.Hospital_Zhitochnik_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day4.Zhitochnik.Hospital_Zhitochnik_MM_Interview.Description	硬汉看见了些并不存在的东西。但愿不妨碍查体。
 Minds2.Hospital.Day4.Zhitochnik.Hospital_Zhitochnik_MM_Interview.Name	病人有幻觉
 Minds2.Hospital.Day4.Zhitochnik.Hospital_Zhitochnik_MM_PersonalFile.Description	也可能又是个江湖骗子。自称硬汉，以发明家自居。
@@ -3702,14 +3702,14 @@ Minds2.Hospital.Day4.Zhitochnik.Hospital_Zhitochnik_MM_TimeForDiagnose.Name	满�
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Bull.Description	可博博克一直惦记着，说他没把牛从什么地方“弄出来”。这笔糊涂账，得找别人问问。
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Bull.Name	小牛在这儿呢
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Diagnosed.Description	说实话，一个流浪汉的身子竟能抵抗瘟疫，这本身就够叫人吃惊了。
-Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Dump.Description	要弄清这流浪汉的症状是怎么回事，还有什么办法？只能去看看博博克平时怎么过活。
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Dump.Name	丹科夫斯基学士就该进垃圾堆
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Medicine.Description	得问问住在这儿的人，哪儿弄来这么多医药用品。
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Medicine.Name	流浪汉窝棚里的稀罕物
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_PersonalFile.Description	博博克是个无家可归的流浪汉。过这种日子，想不生病都难。
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_PersonalFile.Name	圣愚
-Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Symptoms.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Symptoms.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_Symptoms.Name	查体结果
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_TimeForDiagnose.Description	博博克的记性出了问题。不过，他这半辈子遭的罪，有一半记不起来，也许是件好事？
 Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_TimeForDiagnose.Name	沉重的负担
@@ -3718,16 +3718,16 @@ Minds2.Hospital.Day5.GodsFool.Hospital_GodsFool_MM_ToTheHospital.Name	伤心的�
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Brides.Description	送奥克泰来的草原女人提过一句，说他心脏有些毛病。值得问问他本人。
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Brides.Name	新娘们的线索
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Diagnosed.Description	看来奥克泰不大可能变成奥东格了。可惜。
-Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_PersonalFile.Description	一个名叫奥克泰的草原青年。不觉得自己有病，对草原上的怪谈倒是深信不疑。
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_PersonalFile.Name	部族来的病人
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_TimeForDiagnose.Description	奥克泰不光回答了我所有的问题，还告诉我，他可能是怎么染上病的。足够下诊断了。
 Minds2.Hospital.Day5.Oktay.Hospital_Oktay_MM_TimeForDiagnose.Name	该下诊断了
-Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Diagnosed.Description	诊断已下，病例可以归档了。
-Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Diagnosed.Description	诊断已下，病历可以归档了。
+Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Interview.Description	听着像是头痛、眩晕，可她说话颠三倒四，也许是我听错了。得给她做个检查。
 Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_Interview.Name	问诊结果
@@ -3738,8 +3738,8 @@ Minds2.Hospital.Day5.SakhMen.Hospital_SakhMen_MM_TimeForDiagnose.Name	假说
 Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Cough.Description	尖锋咳得很厉害，衣服上有血点。这事得特意问问他。
 Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Cough.Name	令人不安的症状
 Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Diagnosed.Description	经历了这么多事，尖锋总算可以歇一歇了。
-Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_PersonalFile.Description	昨夜，一群惊恐万分的人想乘火车逃出镇子。没逃成，几乎全死了。尖锋却活了下来。
 Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_PersonalFile.Name	上锁车厢里的幸存者
@@ -3748,10 +3748,10 @@ Minds2.Hospital.Day5.Tolkoviy.Hospital_Tolkoviy_MM_TimeForDiagnose.Name	显微�
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Curse.Description	他不大可能诅咒了布尔杜克。倒有可能把病传给了他。
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Curse.Name	拜访出卖灵魂的巫师
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Diagnosed.Description	布尔杜克以为自己受了诅咒。真相比这平常得多。
-Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Fail.Description	麻脸什么也不肯解释。我不该惹恼他的。
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Fail.Name	怪屋，怪人
-Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Investigation.Description	看来得见识一下黑道中人的日子是怎么过的。不然没法确定诊断。
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Investigation.Name	拜访匪巢
@@ -3768,16 +3768,16 @@ Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Tsipukh.Name	诅咒是�
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Warehouse.Description	布尔杜克的同伙都在咳嗽。也许他们患的是同一种病。
 Minds2.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_MM_Warehouse.Name	互相传染？
 Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_Diagnosed.Description	不必再拿问题烦松鸡了。她想沉默多久就沉默多久吧。
-Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。但愿我有办法让她开口。
+Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。但愿我有办法让她开口。
 Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_PersonalFile.Description	她叫松鸡。入院时手里一直攥着一小团黏土。
 Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_PersonalFile.Name	沉默寡言的女子
 Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_TimeForDiagnose.Description	布拉赫认识松鸡。他提醒我，松鸡在酒馆干活，成天都在分拣草药。她就是这样染上病的？
 Minds2.Hospital.Day6.Lun.Hospital_Lun_MM_TimeForDiagnose.Name	布拉赫的提示
 Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_Diagnosed.Description	去疫区拿货让塘鹅付出了沉重的代价。她染上了沙疫。可另一种病倒暂时延长了她的寿命。
-Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_PersonalFile.Description	有人看见塘鹅从疫区出来。
 Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_PersonalFile.Name	违反隔离令的女子
@@ -3788,12 +3788,12 @@ Minds2.Hospital.Day6.Olusha.Hospital_Olusha_MM_TimeForDiagnose.Name	草原的馈
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Delivery.Description	跑腿的男孩每天给艾米莉娅送去的食物多得惊人。这像是一种症状。
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Delivery.Name	食欲异常旺盛
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Diagnosed.Description	艾米莉娅还年轻，又热爱科学。可惜，第二种病只能让瘟疫的进程延缓两三天。
-Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_FindApt.Description	艾米莉娅的公寓就在这附近。还有邻居，也许能告诉我一些她的事。
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_FindApt.Name	四处看看
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_House.Description	她不像在撒谎，也不像有意妨碍诊断。可我还是下不了定论。
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_House.Name	去艾米莉娅家找答案？
-Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Letter.Description	看来艾米莉娅夸大了自己的成就。她跑过的地方，恐怕远没有自己说的那么多。
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_Letter.Name	植物考察是编的？
@@ -3808,36 +3808,36 @@ Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_TimeForDiagnosis.Name	答案近�
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_ToTheHospital.Description	艾米莉娅的家已经查了个遍。有些细节得再向她问清楚。
 Minds2.Hospital.Day7.Platon.Hospital_Platon_MM_ToTheHospital.Name	取证完毕
 Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_Diagnosed.Description	但愿图泰还能跳舞。至少再跳两三天……最好一直跳到找到治瘟疫的药那天。
-Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_PersonalFile.Description	图泰看起来不像草药新娘，却在试着跳她们的那支舞。就在医院里。
 Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_PersonalFile.Name	在医院跳舞
 Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_TimeForDiagnose.Description	下诊断时，得把图泰这股不知疲倦的劲头考虑进去。她似乎压根儿不会累。
 Minds2.Hospital.Day7.Tuutey.Hospital_Tuutey_MM_TimeForDiagnose.Name	谈了这么久，她一刻也没停
 Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_Diagnosed.Description	岩燕倒也没盼着自己能好。可另一种病的治疗方案，还是得给他开的。
-Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_PersonalFile.Description	岩燕的妻子死于沙疫。他自己暂时还活着。
 Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_PersonalFile.Name	不幸的鳏夫
 Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_TimeForDiagnose.Description	岩燕用河水洗衣做饭。得翻翻疾病清单，看看有哪些病会通过这条途径传播。
 Minds2.Hospital.Day7.Voronok.Hospital_Voronok_MM_TimeForDiagnose.Name	丧妻后的生活
 Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_Diagnosed.Description	这位勤劳的女人不得不在医院里歇上一阵子了。
-Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_PersonalFile.Description	发烧一星期，才来讨点退烧药。
 Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_PersonalFile.Name	能熬的阿斯特里尔德
 Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_TimeForDiagnose.Description	鲁宾插了几句话，我才弄清病人可能是在哪里、被谁传染的。这下我可以下定论了。
 Minds2.Hospital.Day8.Astrild.Hospital_Astrild_MM_TimeForDiagnose.Name	老相识的提示
-Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_BedBugs.Description	傻丫头背上的疹子多半是虫子咬的。值得记进病历簿。
+Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_BedBugs.Description	傻丫头背上的疹子多半是虫子咬的。病历簿里的“虫咬痕迹”值得勾上。
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_BedBugs.Name	卫生不佳
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Diagnosed.Description	可惜傻丫头非得住进医院，才能躲开母亲清静清静。
-Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_House.Description	傻丫头的母亲滔滔不绝，她自己却惜字如金。只好去她们家一趟，看能不能从日常起居中找到答案。
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_House.Name	查看住处
-Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Meat.Description	傻丫头要是吃过这些东西，准是这么染上病的。
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_Meat.Name	鲜血与生肉
@@ -3850,8 +3850,8 @@ Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_TimeForDiagnose.Name	该下结�
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_ToTheHospital.Description	奥东格说他尽力帮过忙，可就连他也被病人的母亲折腾得筋疲力尽。下诊断之前，我得先说她几句重话。
 Minds2.Hospital.Day8.Mirosya.Hospital_Mirosya_MM_ToTheHospital.Name	草原仪式失灵
 Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_Diagnosed.Description	但愿我开的方子多少能帮帮神志恍惚的海燕。
-Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_PersonalFile.Description	海燕是在大教堂附近被发现的。他很费劲才能答上医护员的问题。
 Minds2.Hospital.Day8.Petrel.Hospital_Petrel_MM_PersonalFile.Name	几乎忘了自己是谁的人
@@ -3864,7 +3864,7 @@ Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Artist.Name	画家眼尖，
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Blood.Description	艺术家们住的那栋房子里究竟出了什么事？有人需要帮忙吗？
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Blood.Name	血迹
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Diagnosed.Description	可阿里斯塔赫似乎根本不在乎。
-Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Diagnosed.Name	诊断已定
+Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Diagnosed.Name	诊断已确认
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_House.Description	好歹问到了地址。去看看这帮年轻艺术家过的是什么日子。
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_House.Name	栖息地
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_PersonalFile.Description	发现他时，人已不省人事。医护员差点拿运疫尸的车把他拉走了。他只是喝醉了，还是另有重症？
@@ -3873,7 +3873,7 @@ Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Pub.Description	真是个�
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Pub.Name	碎心酒馆的常客
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Room.Description	药品、女人的手帕，还有……一根断指！学艺术的学生，日子过得真是多姿多彩。
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Room.Name	阿里斯塔赫的房间
-Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Symptoms.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Symptoms.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Symptoms.Name	查体结果
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_TimeForDiagnosis.Description	阿里斯塔赫不肯开口，是因为周围的人本来就在指责他和赫拉的恋情。
 Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_TimeForDiagnosis.Name	真相大白，该下结论了
@@ -3884,8 +3884,8 @@ Minds2.Hospital.Day9.Aristarkh.Hospital_Aristarkh_MM_Valentina.Name	脚踏实地
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Children.Description	还有个孩子的症状。看来补丁家的孩子也病了。值得当面问问他。
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Children.Name	孩子的眼泪
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Diagnosed.Description	事情还没完。我得决定让不让补丁离开镇子。
-Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_No.Description	就算没染上沙疫，补丁和他的孩子也不能离开镇子。就这么定了。
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_No.Name	决定命运
@@ -3896,8 +3896,8 @@ Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_TimeForDiagnose.Name	全家�
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Yes.Description	给补丁和他的孩子一个机会，准他们撤出镇子吧。毕竟他们没染上沙疫。
 Minds2.Hospital.Day9.Poshinok.Hospital_Poshinok_MM_Yes.Name	决定命运
 Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_Diagnosed.Description	能躺在病床上清静几天，躲开自己的长官，渡渡鸟中士想必乐意得很。
-Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_Diagnosed.Name	诊断已定
-Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_Inspection.Description	先把查体时发现的症状记入病历簿，再就这些症状仔细询问病人。
+Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_Diagnosed.Name	诊断已确认
+Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_Inspection.Description	先在病历簿里勾选查体时发现的症状，再向病人逐一追问。
 Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_Inspection.Name	查体结果
 Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_PersonalFile.Description	军队刚到，就给我送来了头一个病人：渡渡鸟中士。
 Minds2.Hospital.Day9.SergeantDront.Hospital_SergeantDront_MM_PersonalFile.Name	暂时离队
@@ -4029,13 +4029,13 @@ Notifications.Days.Day9.Day9_Q15_SimonMoth.Day9_Q15_Hint_FirstDayIsOpen.Descript
 Notifications.Days.Day9.Day9_Q15_SimonMoth.Day9_Q15_Hint_FirstDayIsOpen.Name	第一天已解锁
 Notifications.EnableStaffCommand.Name	新法令可用：<command>
 Notifications.EndDay.Name	结束这一天
-Notifications.GameHint.Hint_AddPersonalFiles_Notification.Description	按 <InputActions/UI/Tablet> 打开病历簿，在这里为病人作出诊断。
+Notifications.GameHint.Hint_AddPersonalFiles_Notification.Description	按 <InputActions/UI/Tablet> 打开病历簿，在里面勾选症状、确认诊断。
 Notifications.GameHint.Hint_Concentration_Notification.Description	按住 <InputActions/Weapon/Tags> 进入\n专注模式
 Notifications.GameHint.Hint_DancerOsmotr_Notification.Description	为舞者诊断
 Notifications.GameHint.Hint_DancerOsmotr_Notification.Name	为舞者诊断
 Notifications.GameHint.Hint_FirstMM_Notification.Description	按 <InputActions/UI/Mind> 打开思维导图，查看当前目标。
 Notifications.GameHint.Hint_Late_Notification.Description	回到出发时所在的静水居，使用二楼的钟。
-Notifications.GameHint.Hint_Osmotr_Notification.Description	按 <InputActions/UI/Tablet> 打开病历簿，记录症状。
+Notifications.GameHint.Hint_Osmotr_Notification.Description	按 <InputActions/UI/Tablet> 打开病历簿，勾选查出的症状。
 Notifications.GameHint.Hint_Patients_Notification.Description	这些是你的病人。交谈时选择为他们查体，留意身体上任何异常的迹象。
 Notifications.GameHint.Hint_Staff_Notification.Description	在办公桌旁按 <InputActions/Interact/DefaultInteract> 打开应急指挥部菜单，在那里颁布法令。
 Notifications.GameHint.Hint_Vizir_Notification.Description	戴上观疫镜 <InputActions/Weapon/Visor>，就能看见疫区和疫雾。
@@ -4056,20 +4056,20 @@ Notifications.Notification_EnableTimeTravel.Description	今天，镇上所有的
 Notifications.Notification_EndDay.Description	一幕戏就此上演。
 Notifications.Notification_EndDay.Name	这一天结束了。
 Notifications.Notification_FatefulDecision.Description	我的决定在未来激起了回响。
-Notifications.Notification_Hospital_AllDiagnosisComplete.Description	今天的诊断已全部提交。傍晚六点后，结果会直接送到静水居。
-Notifications.Notification_Hospital_AllDiagnosisComplete.Name	诊断结果
-Notifications.Notification_Hospital_AllDiagnosisRight.Description	所有诊断均正确。至少今天，镇上能得到有效的疫苗。只差签署法令了。
-Notifications.Notification_Hospital_AllDiagnosisRight.Name	诊断成功
-Notifications.Notification_Hospital_AllDiagnosisWrong.Description	可惜，有人被误诊了，今天拿不到疫苗。翻翻病历簿，查查哪位病人的治疗没奏效。
+Notifications.Notification_Hospital_AllDiagnosisComplete.Description	今天的病历都盖好章了。傍晚六点后，诊断结果会直接送到静水居。
+Notifications.Notification_Hospital_AllDiagnosisComplete.Name	诊断已全部提交
+Notifications.Notification_Hospital_AllDiagnosisRight.Description	今天的病人都诊断对了。至少今天，镇上能用上有效的疫苗了。只差签署疫苗接种令。
+Notifications.Notification_Hospital_AllDiagnosisRight.Name	诊断全部正确
+Notifications.Notification_Hospital_AllDiagnosisWrong.Description	可惜有人被误诊了，今天拿不到疫苗。打开病历簿，查查哪位病人接受治疗后没有好转。
 Notifications.Notification_Hospital_AllDiagnosisWrong.Name	诊断有误
-Notifications.Notification_Hospital_NotAllDiagnosis.Description	今天所有病人的诊断都得完成，才能拿到疫苗。打开病历簿，查查还有谁没确诊。
+Notifications.Notification_Hospital_NotAllDiagnosis.Description	今天还有病人没下诊断，暂时拿不到疫苗。打开病历簿，查查谁的病历还没盖章。
 Notifications.Notification_Hospital_NotAllDiagnosis.Name	诊断尚未完成
 Notifications.Notification_MindMapDaysTutorial.Description	每天都有新的难题，有时不同的思绪也会交汇。
 Notifications.Notification_MindMapDaysTutorial.Name	思维导图
 Notifications.Notification_MindMapTutorial.Description	每个节点都是全貌的一部分。你可以在这里查看当前目标。
 Notifications.Notification_MindMapTutorial.Name	思维导图
 Notifications.Notification_OpenInventory.Description	按 <InputActions/UI/Inventory> 打开背包。
-Notifications.Notification_OpenTablet.Description	按 <InputActions/UI/Tablet> 打开病历簿，选择诊断。
+Notifications.Notification_OpenTablet.Description	按 <InputActions/UI/Tablet> 打开病历簿，选择病名。
 Notifications.Notification_ShabnackIsDead.Description	今天你已经制服了她。小镇正从瘟疫中恢复。她还在别的日子里等你。那时她会更强。
 Notifications.Notification_ShabnackIsDead.Name	沙布纳克暂退
 Notifications.Old.HintDay3.Description	第三天
@@ -4122,15 +4122,15 @@ Notifications.Tutorial.Notification_BiopsyGlassesTutorial.Description	组织样�
 Notifications.Tutorial.Notification_BiopsyGlassesTutorial.Name	显微镜
 Notifications.Tutorial.Notification_BiopsyOrgansTutorial.Description	疾病会侵袭人体的不同系统。显微镜能帮我查明哪个器官受了感染。
 Notifications.Tutorial.Notification_BiopsyOrgansTutorial.Name	显微镜
-Notifications.Tutorial.Notification_CasebookDescriptionsTutorial.Description	按病名旁的按钮，可以查看传播途径、易感人群等详细资料。拿不准时，不妨查一查。
+Notifications.Tutorial.Notification_CasebookDescriptionsTutorial.Description	拿不准该选哪种病时，按病名旁的按钮查看疾病详情。医学手册里列有传播途径、易患人群等线索。
 Notifications.Tutorial.Notification_CasebookDescriptionsTutorial.Name	医学手册
-Notifications.Tutorial.Notification_CasebookDiagnosesGamepadTutorial.Description	<i>按 <InputActions/UI/TabletDiagnosis> 切到诊断页。选好病名后，再按 <InputActions/UI/TabletDiagnosis> 确认。</i>
+Notifications.Tutorial.Notification_CasebookDiagnosesGamepadTutorial.Description	<i>先按 <InputActions/UI/TabletDiagnosis> 切到诊断页，选好病名，再按 <InputActions/UI/TabletDiagnosis> 确认诊断。</i>
 Notifications.Tutorial.Notification_CasebookDiagnosesGamepadTutorial.Name	诊断
-Notifications.Tutorial.Notification_CasebookDiagnosesTutorial.Description	<i>在此点击病名，然后按 <InputActions/UI/TabletDiagnosis> 确认诊断。</i>
+Notifications.Tutorial.Notification_CasebookDiagnosesTutorial.Description	<i>先在列表中点击病名，再按 <InputActions/UI/TabletDiagnosis> 确认诊断。</i>
 Notifications.Tutorial.Notification_CasebookDiagnosesTutorial.Name	诊断
-Notifications.Tutorial.Notification_CasebookPatientsTutorial.Description	这里记有病人的个人资料、生活习惯和主诉。病人对自身病情的判断常有偏差，但每一项主诉仍应记作症状。
+Notifications.Tutorial.Notification_CasebookPatientsTutorial.Description	这里记着病人的个人资料、生活习惯和主诉。病人未必说得准，但凡是他们提到的症状，都该先勾上。
 Notifications.Tutorial.Notification_CasebookPatientsTutorial.Name	病历簿
-Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Description	症状能帮我作出诊断。在病历簿里勾选症状后，我就能进一步询问病人。所以哪怕主诉可疑，也不妨先记下来，过后还能划去。
+Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Description	在病历簿里勾选症状后，就能向病人追问。拿不准的先勾上，问清后再划去。默认操作：鼠标左键勾选、右键划去；手柄轻按勾选、长按同一键划去。
 Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Name	勾选症状
 Notifications.Tutorial.Notification_ClockItemsInventory.Description	重要的东西我总记得住，我叫它们“遗物”。可衣袋里的小东西就难说了。<i>消耗品不能带到别的日子。哪天捡到的，回到哪天就能从钟里取回。</i>
 Notifications.Tutorial.Notification_ClockItemsInventory.Name	纷乱的思绪
@@ -4152,9 +4152,9 @@ Notifications.Tutorial.Notification_EuthanasiaBarTutorial.Description	让人陷�
 Notifications.Tutorial.Notification_EuthanasiaBarTutorial.Name	取走他们的时间
 Notifications.Tutorial.Notification_EuthanasiaTutorial.Description	引起淡漠的药让我接近目标，引起躁狂的药则让我远离目标。必须在脉搏达到 200 之前完成安乐死。
 Notifications.Tutorial.Notification_EuthanasiaTutorial.Name	取走他们的时间
-Notifications.Tutorial.Notification_ExamCasebookTutorial.Description	查体时发现的症状必须记进病历簿，才能向病人询问。按 <InputActions/UI/Tablet> 打开病历簿。
+Notifications.Tutorial.Notification_ExamCasebookTutorial.Description	按 <InputActions/UI/Tablet> 打开病历簿。先勾选查体时发现的症状，才能向病人追问。
 Notifications.Tutorial.Notification_ExamCasebookTutorial.Name	病历簿
-Notifications.Tutorial.Notification_ExamSymptomsTutorial.Description	病人身上既有线索，也有容易误导人的表象。按 <InputActions/Weapon/Tags> 仔细查看每一处症状。
+Notifications.Tutorial.Notification_ExamSymptomsTutorial.Description	查体时看到的异常未必都是症状。按 <InputActions/Weapon/Tags> 仔细查看，逐一分辨。
 Notifications.Tutorial.Notification_ExamSymptomsTutorial.Name	症状
 Notifications.Tutorial.Notification_FastTravelBasicsTutorial.Description	按 <InputActions/Weapon/Shoot> 选中街区，将它加入路线。再按一次即可出发。
 Notifications.Tutorial.Notification_FastTravelBasicsTutorial.Name	穿行小镇
@@ -4292,7 +4292,7 @@ Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	应急指�
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Name	小镇必须活下去
 Notifications.Tutorial.Notification_UseProbe.Description	这是战胜沙布纳克的关键。按 <InputActions/Interact/DefaultInteract> 把地上的孢子收进原型机。沙布纳克准会来捣乱，可我不能移开视线太久，更不能逃走。
 Notifications.Tutorial.Notification_UseProbe.Name	采集样本
-Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Description	当天所有病人都诊断正确，就能得到疫苗接种令。哪怕只误诊一人，也拿不到这道法令，必须重过这一天，纠正错误。
+Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Description	当天所有病人的诊断都正确，才能拿到疫苗接种令。哪怕只误诊一人，也得重过这一天，纠正误诊。
 Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Name	疫苗接种令
 Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_1.Description	原型机能拖慢她。
 Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_2.Description	篝火能拖慢她。
@@ -4632,7 +4632,7 @@ PersonalFiles.ConclusionNotes.Died.Astrild	病人阿斯特里尔德去世了。�
 PersonalFiles.ConclusionNotes.Died.Burduk	布尔杜克，那个一刻也不安分的强盗，发起了高烧。人都烧成那样了，又想起诅咒的事，非要从医院逃出去，大概是要找女巫。跟您说实话，我和医护员都怕了，没拦他。可怜他也没跑出多远，就死在医院附近。身子已经耗空了，哪经得起这么一逃。\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Died.Chernyak	商人乌鸦临死前一直在念叨，说买卖停了，货都要坏了。人都快咽气了，还翻来覆去只惦记着这一桩事。看着挺滑头的一个人，做起生意来倒是把整个人都搭进去了。他本是最有机会躲过沙疫的，偏又带着货回到闹瘟疫的镇上。我不明白这事能教人懂得什么道理，只觉得心里沉甸甸的。\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Died.Kira	唉，今天的疫苗就指望那位女教师基拉了，可她也死了。医护员没找到别的同时患有两种病的病人，耽搁了这么久，我想也找不到了。医生，这回咱们没有疫苗可用了。\n\n雅科夫·利特尔
-PersonalFiles.ConclusionNotes.Died.Lada	丹科夫斯基，你给我的呼兰看病，哪里弄错了吧。照你诊断的那种传染病，药我们好像都找齐了，她吃了反倒更糟。那就是你诊断错了。但愿你对沙疫和别的病之间关系的看法，至少大体上是对的。\n\n安德烈
+PersonalFiles.ConclusionNotes.Died.Lada	丹科夫斯基，我的呼兰这病，你怕是看走眼了。照你说的病去找药，药倒是找着了，可她吃了反而更糟。看来是诊断错了。但愿你说沙疫跟别的病有牵连，至少这一点没说错。\n\n安德烈
 PersonalFiles.ConclusionNotes.Died.Liuta	我不明白您的用意，医生。明明咱俩一起把什么都过了一遍，算得清清楚楚，您却给柳塔开了另一套方子。要说您是想做什么特别的试验，我可没看明白。\n\n不过，该报告的我还是得报告：那可怜姑娘死了，要她命的，恰恰是压住沙疫的那种病。这下做出来的疫苗也不对了。\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Died.Lun	斯塔马京店里来了人，打听他们伙计的消息。不瞒您说，起初我吓得不轻，安德烈·斯塔马京的暴脾气可是出了名的。谁知他们没打也没闹，倒把我灌醉了，说是给松鸡那姑娘送行，愿她安息。人还那么年轻，心思却那么难懂。医生，要是明天您发现医院乱作一团，还请原谅。\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Died.Mirosya	我已经告诉所有人了，什么首都来的名医，就是个庸医。你满嘴漂亮话，到头来却害死了我女儿。我还不如接着带她去找草原人，多少还能顶点用。诅咒你，丹科夫斯基。滚回你的首都去。\n\n米尔卡
@@ -4659,7 +4659,7 @@ PersonalFiles.ConclusionNotes.Survived.Astrild	病人阿斯特里尔德一丝不
 PersonalFiles.ConclusionNotes.Survived.Burduk	行啊，大夫，你真有两下子！还真不是诅咒，闹了半天你没唬我。喝了你那几服药，我舒坦多了。得，咱俩算两清了，往后你就是自己人。麻脸那小子，既然他的巫术不灵了，咱们照样收拾他。要不要分你一份？回见！\n\n布尔杜克
 PersonalFiles.ConclusionNotes.Survived.Chernyak	小商人乌鸦在此给您鞠躬道谢。求了您助手，让我读了读自己这病的来历，如今有个念头搅得我不得安宁。要是我在草原过夜时染的是霉草上的病，那我的货可真就染病了，当时都搁在同一片草上呢。但这不是沙疫，是能拖慢沙疫的病啊。我竟卖得那么便宜！
 PersonalFiles.ConclusionNotes.Survived.Kira	丹科夫斯基医生，谢谢您关心我的命运。您知道，我来医院时，压根儿没想到自己得了瘟疫。直到现在，我也还挺得住。那就是说，今天镇上的疫苗还有指望，对吗？祝您研究顺利。要说还有什么能救我们大家，那就是您的研究了。\n\n基拉
-PersonalFiles.ConclusionNotes.Survived.Lada	我的呼兰死了。照你诊断的那种传染病，我们没能给她找齐对症的药。要是有医院，说不定她还能多活些日子。最要紧的是，你别自责。你已经尽力了。\n\n安德烈·斯塔马京
+PersonalFiles.ConclusionNotes.Survived.Lada	我的呼兰死了。你诊断出的那种传染病，我们没来得及给她找到对症的药。要是有家医院，她兴许还能多活些日子。你可千万别自责。能做的，你都做了。\n\n安德烈·斯塔马京
 PersonalFiles.ConclusionNotes.Survived.Liuta	真逗，医生！干吗把您宝贵的时间浪费在我身上？退个烧我自己也会。不过还是得谢谢您，给我检查得那么讲究，跟首都一个样，可惜没用上观死镜。\n\n柳塔
 PersonalFiles.ConclusionNotes.Survived.Lun	松鸡吃了您开的药，已经不再吃那些不能吃的东西了。可要问她感觉如何，那可真是难如登天。除了“嗯哼”就是“嗯”。您究竟是怎么给她诊断对的？！丹科夫斯基医生，您真是妙手，真是妙手！\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Survived.Mirosya	我一向觉得母亲是神圣的，可这位病人的母亲却动摇了我的信念。我想不通，傻丫头怎么没早早给愁死，给那没完没了的唠叨活活烦死。医生，我搬出医院的规矩，把她母亲赶出去了。傻丫头好像立刻就好些了。\n\n雅科夫·利特尔
@@ -4669,21 +4669,21 @@ PersonalFiles.ConclusionNotes.Survived.Petrel	医生，不知道这封信能不�
 PersonalFiles.ConclusionNotes.Survived.Platon	医生，病情好转的艾米莉娅·普拉托诺娃正在妨碍医护员工作！一半人见了她就躲，生怕挨她一通奚落。另一半看她看得出了神，说她活像一位女王，竟还研究自然科学，差不多算是同行。她倒好，干脆给他们讲起植物学来了，害得他们连正事都干不了！\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Survived.Poshinok	院长先生！幸亏您坚持要查个明白。您给的药，我吃了管用，孩子们吃了也管用。我自己吃点苦没什么，单为孩子们不再遭罪这一桩，我就得给您磕个头。但愿这下别再染上瘟疫了……\n\n补丁
 PersonalFiles.ConclusionNotes.Survived.Prologue_PatientOne	真逗，医生！干吗把您宝贵的时间浪费在我身上？退个烧我自己也会。不过还是得谢谢您，给我检查得那么讲究，跟首都一个样，可惜没用上观死镜。\n\n柳塔
-PersonalFiles.ConclusionNotes.Survived.Prologue_PatientThree	丹科夫斯基医生，快救救我们吧！照您说的给病人挂了吊瓶，他精神一好，就开始跟医护员细数您的检疫措施错得多离谱。搅得他们没心思干活，还煽动大家闹事。谁能想到，治病救人这桩好事也能惹出这种祸！如今怎么才能让他消停？\n\n雅科夫·利特尔
-PersonalFiles.ConclusionNotes.Survived.Prologue_PatientTwo	唉，医生，他们已经跟我讲明白了。我病了，那可恶的瘟疫正从里头一点点吃掉我。您压根儿没打算治好我，只是想弄明白这病。可用我的血配成的药，能帮上镇里人的忙。比起我健健康康，照从前的样子过完一辈子，倒是做了更大的好事。那我想……说到底，我还得谢谢这该死的瘟疫。\n\n雀儿
+PersonalFiles.ConclusionNotes.Survived.Prologue_PatientThree	丹科夫斯基医生，快救救我们吧！照您的吩咐给病人输过液，他一有了精神，就拉着医护员数落您的隔离措施有多不对。害得他们没心思干活不说，还煽动大伙儿闹事。谁想得到，治病救人这桩好事能惹出这种祸来！这下怎么才能让他消停呢？\n\n雅科夫·利特尔
+PersonalFiles.ConclusionNotes.Survived.Prologue_PatientTwo	唉，医生，他们都跟我讲明白了。我病了，那该死的瘟疫正从里头一点点把我吃掉。您原就没打算治好我，只想弄明白这病是怎么回事。可拿我的血配成的药，能帮上镇里人的忙。就算我一直健健康康，照老样子活到老，也做不了这么大的好事。那我想……到头来，我还得谢谢这该死的瘟疫。\n\n雀儿
 PersonalFiles.ConclusionNotes.Survived.Sakhmen	医生，跟您说实话，他们抽我的血做疫苗时，我动过念头，想求他们放我回草原。我可以起誓，远远看见人或牲畜，绝不靠近。可那太不负责任了。万一我睡着了，昏过去了，或是有人来袭击我呢？我这染了沙疫的身子，就要害了旁人。只可惜，我再也见不到她了，我的心亲自选定的命运。\n\n萨赫·门
-PersonalFiles.ConclusionNotes.Survived.Schur	唉，医生，他们已经跟我讲明白了。我病了，那可恶的瘟疫正从里头一点点吃掉我。您压根儿没打算治好我，只是想弄明白这病。可用我的血配成的药，能帮上镇里人的忙。比起我健健康康，照从前的样子过完一辈子，倒是做了更大的好事。那我想……说到底，我还得谢谢这该死的瘟疫。\n\n雀儿
+PersonalFiles.ConclusionNotes.Survived.Schur	唉，医生，他们都跟我讲明白了。我病了，那该死的瘟疫正从里头一点点把我吃掉。您原就没打算治好我，只想弄明白这病是怎么回事。可拿我的血配成的药，能帮上镇里人的忙。就算我一直健健康康，照老样子活到老，也做不了这么大的好事。那我想……到头来，我还得谢谢这该死的瘟疫。\n\n雀儿
 PersonalFiles.ConclusionNotes.Survived.SergeantDront	部队里来了几个军官，打听中士的事，问我们到底治好他没有。请您原谅，丹科夫斯基先生，我说中士的情况很糟。其实您的药似乎起效了，可要让军官们知道，他有病没病都得立刻被拉回去挖战壕。我实在不忍心。\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Survived.Tochechka	医生，向您报告：我已经好些了。我想趁着还能干，抓紧时间多做点事。请别为这事骂我。咱俩都知道，分给我的时间不多了。既然这坟墓非进不可，能问心无愧地走进去，总归舒坦一些。\n\n仍是您的助手，\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Survived.Tolkoviy	法子奏效了！病人尖锋咳得轻些了，这说明咱们病也看准了，药也开对了。可换个角度看，他好像更难熬了。身子越好，眼前那些人被杀的情景就记得越清楚，嘴里一直胡乱念叨着那节上了锁的车厢。我怕他会伤害自己。\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Survived.Tuutey	草原姑娘图泰没日没夜地跳舞，我看她跳得还更好了。您开的药她照吃，也承认如今不大听得见那所谓的恶血了，可她认定帮了她的不是您，是跳舞。我没跟她争，心里倒替您委屈。\n\n雅科夫·利特尔
-PersonalFiles.ConclusionNotes.Survived.Vasiliy	丹科夫斯基医生，快救救我们吧！照您说的给病人挂了吊瓶，他精神一好，就开始跟医护员细数您的检疫措施错得多离谱。搅得他们没心思干活，还煽动大家闹事。谁能想到，治病救人这桩好事也能惹出这种祸！如今怎么才能让他消停？\n\n雅科夫·利特尔
+PersonalFiles.ConclusionNotes.Survived.Vasiliy	丹科夫斯基医生，快救救我们吧！照您的吩咐给病人输过液，他一有了精神，就拉着医护员数落您的隔离措施有多不对。害得他们没心思干活不说，还煽动大伙儿闹事。谁想得到，治病救人这桩好事能惹出这种祸来！这下怎么才能让他消停呢？\n\n雅科夫·利特尔
 PersonalFiles.ConclusionNotes.Survived.Voronok	医生，这究竟是怎么回事？好歹您给我讲讲。怎么我这个傻子喝了戈尔洪河里的脏水，倒给自己续了命，我的策策格给家里挑干净水，样样都做对了，反倒比我先死于瘟疫？不，这世上的事为什么这样安排，我想不明白。\n\n岩燕
 PersonalFiles.ConclusionNotes.Survived.Yurodiviy	医生，我是个小人物，不值一提。可您还是肯管我，费心找出哪些药片能让我少受点苦。平时人家倒多半想揍我，不过没什么，我不记仇。您这份好心，我打心底里感激。\n\n深深一鞠躬，\n流浪汉博博克
 PersonalFiles.ConclusionNotes.Survived.Zhitochnik	同行，您的药把那些小牛怪吓跑了。值得嘉许。能确认您并非江湖骗子，令人欣慰。不过说实话，我都有点想念它们了。我极想知道，这些小东西遭到放逐之后究竟去了哪里。毕竟我作出发现的时候，它们就在身边，一路陪着我探索科学。您说，小牛怪会不会窃取我的公式？\n\n硬汉
 PersonalFiles.Day10.Kira.Description	比起自己的安危，更挂心雇主见不得光的勾当。
 PersonalFiles.Day10.Kira.Name	基拉
-PersonalFiles.Day10.Poshinok.Description	想带孩子们出镇，前来开具所需的通行证明。
+PersonalFiles.Day10.Poshinok.Description	想把孩子们带出镇，来申请通行许可。
 PersonalFiles.Day10.Poshinok.Name	补丁
 PersonalFiles.Day10.SergeantDront.Description	随军抵达，奉长官之命入院。
 PersonalFiles.Day10.SergeantDront.Name	渡渡鸟中士
@@ -4691,15 +4691,15 @@ PersonalFiles.Day10.Tochechka.Description	连我的助手也没能逃过感染�
 PersonalFiles.Day10.Tochechka.Name	雅科夫·利特尔
 PersonalFiles.Day3.Lada.Description	用民间偏方接种过。
 PersonalFiles.Day3.Lada.Name	呼兰
-PersonalFiles.Day3.Tolkoviy.Description	曾试图乘火车逃走，险些死在人群的推挤中。
+PersonalFiles.Day3.Tolkoviy.Description	曾想乘火车逃走，险些在人群中被挤死。
 PersonalFiles.Day3.Tolkoviy.Name	尖锋
-PersonalFiles.Day4.Chernyak.Description	据传在卖染疫的货物。
+PersonalFiles.Day4.Chernyak.Description	据说卖过染疫的货物。
 PersonalFiles.Day4.Chernyak.Name	乌鸦
 PersonalFiles.Day4.Ganzhuur.Description	家人都死在了蚁巢，已不想活了。
 PersonalFiles.Day4.Ganzhuur.Name	甘珠尔
 PersonalFiles.Day4.Liuta.Description	住在锅炉房。自认身体健康。
 PersonalFiles.Day4.Liuta.Name	柳塔
-PersonalFiles.Day4.Schur.Description	颇有担当，主动到医院就诊。
+PersonalFiles.Day4.Schur.Description	很有责任心，自己来医院求诊。
 PersonalFiles.Day4.Schur.Name	雀儿
 PersonalFiles.Day4.Zhitochnik.Description	喝过受污染的水。
 PersonalFiles.Day4.Zhitochnik.Name	硬汉
@@ -4719,13 +4719,13 @@ PersonalFiles.Day6.Voronok.Description	新近丧偶，妻子死于沙疫。
 PersonalFiles.Day6.Voronok.Name	岩燕
 PersonalFiles.Day7.Oktay.Description	草原男子，满脑子迷信。
 PersonalFiles.Day7.Oktay.Name	奥克泰
-PersonalFiles.Day7.Platon.Description	富家女子。抱怨住院无聊，又说自己有幻觉。
+PersonalFiles.Day7.Platon.Description	家境富裕的年轻女子。抱怨住院无聊，还说自己出现了幻觉。
 PersonalFiles.Day7.Platon.Name	艾米莉娅
 PersonalFiles.Day7.Tuutey.Description	自入院起就一直跳舞，没停过。
 PersonalFiles.Day7.Tuutey.Name	图泰
-PersonalFiles.Day8.Mirosya.Description	受母亲压制的年轻女子。
+PersonalFiles.Day8.Mirosya.Description	年轻女子，在母亲面前抬不起头来。
 PersonalFiles.Day8.Mirosya.Name	傻丫头
-PersonalFiles.Day8.Petrel.Description	疲惫不堪的男子，记不起今天是哪一天。
+PersonalFiles.Day8.Petrel.Description	筋疲力尽的男子，记不起今天是第几天。
 PersonalFiles.Day8.Petrel.Name	海燕
 PersonalFiles.FamilyStatus.MarriedF	已婚
 PersonalFiles.FamilyStatus.Married	已婚
@@ -4945,20 +4945,20 @@ Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_ThreeDiagnoses.Name
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_TwoDiagnoses.Description	两名病人已交给助手。第三个是块硬骨头。要想确诊，得做点调查。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PartTwo_MM_TwoDiagnoses.Name	是侦探，不是医生
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_Diagnosed.Description	这边清楚了。去看下一位病人。
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_Diagnosed.Name	已确诊
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_Inspection.Description	我得把检查结果记在病历簿上，再和病人谈谈。
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_Diagnosed.Name	诊断已确认
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_Inspection.Description	先在病历簿里勾选查出的症状，再向病人逐一核实。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_Inspection.Name	检查完毕
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_PersonalFile.Description	她认定自己没病。可光凭自我感觉良好，什么也证明不了。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_PersonalFile.Name	今天的第一位病人
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_TimeForDiagnose.Description	该下诊断了。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientOne.Prologue_PatientOne_MM_TimeForDiagnose.Name	病史采集完毕
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_Diagnosed.Description	又下了一道判决。今天只剩最后一位病人了。
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_Diagnosed.Name	已确诊
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_Inspection.Description	别忘了把查出的症状记在病历簿上，之后还要和病人谈谈。
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_Diagnosed.Name	诊断已确认
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_Inspection.Description	别忘了在病历簿里勾选查出的症状，之后还得向病人追问。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_Inspection.Name	检查完毕
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_PersonalFile.Description	自己找上医院来的。难得有这份自觉！
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_PersonalFile.Name	第二位病人
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_TimeForDiagnose.Description	划掉假症状，留下真的，就能下诊断了。
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_TimeForDiagnose.Description	划去那项假症状，留下真正的症状，就能下诊断了。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_PatientTwo.Prologue_PatientTwo_MM_TimeForDiagnose.Name	病史采集完毕
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Alcoholic.Description	邻居说菲拉特是个酒鬼，在家里磕磕碰碰，还跟脑子里的声音说话。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Alcoholic.Name	据邻居说
@@ -4967,12 +4967,12 @@ Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Choice
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Clues.Description	那不是幻觉，是真有个男孩！我也许能向他打听菲拉特的日常起居，可要问到点子上，还得先找些线索。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Clues.Name	渐有眉目
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Diagnosed.Description	今天最后一位。总算完了。只剩下吩咐他们制备疫苗了。
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Diagnosed.Name	已确诊
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Diagnosed.Name	诊断已确认
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Evidences.Description	我得再仔细看看四周。这里也许还有线索。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Evidences.Name	有所遗漏
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_House.Description	棘手的病例。眼看就能确诊，病人却否认自己有一项症状。得去他家一趟，弄个明白。我真是受够他们了……
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_House.Name	出去走走
-Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Inspection.Description	还是老样子，把症状记下来，再问问病人我理解得对不对。希望能快点完事。
+Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Inspection.Description	照老规矩，先在病历簿里勾选症状，再问问病人我有没有弄错。希望这回能快点。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Inspection.Name	检查完毕
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Key.Description	现在去菲拉特的房间。跟他共用浴室的邻居固然能帮上忙，可要看清一个人，还得剖开他的日子，看看里头装了些什么。
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_Key.Name	钥匙到手了
@@ -4986,7 +4986,7 @@ Prologue.Notifications.Hints.Notification_Hint_Bluff.Description	按 <InputActio
 Prologue.Notifications.Hints.Notification_Hint_Concentration.Description	按 <InputActions/Weapon/Tags> 查看值得留意的事物。
 Prologue.Notifications.Hints.Notification_Hint_Matches.Description	选中快捷栏里的火柴，按 <InputActions/Inventory/UseSelectedSlot> 划燃并扔出。
 Prologue.Notifications.Hints.Notification_Hint_PlagueQuarter.Description	这个街区已经染疫。疫雾很危险，但能用原型机驱散。最好尽快离开。
-Prologue.Notifications.Hints.Notification_Hint_Prologue_Diagnosis.Description	得先作出诊断，再把病例交给助手。
+Prologue.Notifications.Hints.Notification_Hint_Prologue_Diagnosis.Description	得先确认诊断，再把病历交给助手。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_DialogsConcentration.Description	按 <InputActions/Weapon/Tags> 查看哪些人值得一谈。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Evidences.Description	得先找齐线索。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Gates.Description	时间不多了。要离开街区，去找挂钟的拱门。
@@ -5035,7 +5035,7 @@ Prologue.Notifications.Tutorial.Notification_ArcTutorial_Prologue.Description	�
 Prologue.Notifications.Tutorial.Notification_ArcTutorial_Prologue.Name	街区出口
 Prologue.Notifications.Tutorial.Notification_AskAgainTutorial_Prologue.Description	仔细检查病人，在病历簿里勾选遗漏的症状，再向病人询问。
 Prologue.Notifications.Tutorial.Notification_AskAgainTutorial_Prologue.Name	还有症状未勾选
-Prologue.Notifications.Tutorial.Notification_AskPatientTutorial_Prologue.Description	你记录了一项症状，现在可以向病人询问了。
+Prologue.Notifications.Tutorial.Notification_AskPatientTutorial_Prologue.Description	已勾选一项症状。现在可以向病人追问了。
 Prologue.Notifications.Tutorial.Notification_AskPatientTutorial_Prologue.Name	再次问诊
 Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Description	光是看见有人举起武器，暴民就会迟疑片刻。按 <InputActions/Weapon/Aim> 用左轮手枪瞄准。
 Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Name	武器能震慑人心
@@ -5057,7 +5057,7 @@ Prologue.Notifications.Tutorial.Notification_ExtremeApathyTutorial_Prologue.Desc
 Prologue.Notifications.Tutorial.Notification_ExtremeApathyTutorial_Prologue.Name	忧郁
 Prologue.Notifications.Tutorial.Notification_ExtremePsychoTutorial_Prologue.Description	躁狂让心脏不堪重负，过于躁狂很快就会丧命。脚步快了，生命也流逝得更快。
 Prologue.Notifications.Tutorial.Notification_ExtremePsychoTutorial_Prologue.Name	狂乱
-Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Description	调查发现了新的症状。按 <InputActions/UI/Tablet> 打开病历簿，勾选新症状，再选择诊断。
+Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Description	调查发现了新症状。按 <InputActions/UI/Tablet> 打开病历簿，勾选新发现的症状，再选择病名。
 Prologue.Notifications.Tutorial.Notification_FinalDiagnosisTutorial_Prologue.Name	诊断
 Prologue.Notifications.Tutorial.Notification_HUDApathyTutorial_Prologue.Description	忧郁与淡漠会不断加深。过于淡漠时，行动会变慢，汞齐也会消耗殆尽。没有汞齐，就无法回到故事中的其他日子。
 Prologue.Notifications.Tutorial.Notification_HUDApathyTutorial_Prologue.Name	淡漠
@@ -5067,7 +5067,7 @@ Prologue.Notifications.Tutorial.Notification_HUDManiaTutorial_Prologue.Descripti
 Prologue.Notifications.Tutorial.Notification_HUDManiaTutorial_Prologue.Name	躁狂
 Prologue.Notifications.Tutorial.Notification_HUDPolarityTutorial_Prologue.Description	精神状态有两个极端：淡漠和躁狂。
 Prologue.Notifications.Tutorial.Notification_HUDPolarityTutorial_Prologue.Name	心境的两极
-Prologue.Notifications.Tutorial.Notification_InspectionTutorial_Prologue.Description	为病人查体，把症状记入病历簿。按 <InputActions/UI/Tablet> 打开病历簿，查体过程中也能打开。
+Prologue.Notifications.Tutorial.Notification_InspectionTutorial_Prologue.Description	查体时也能按 <InputActions/UI/Tablet> 打开病历簿，勾选查出的症状。
 Prologue.Notifications.Tutorial.Notification_InspectionTutorial_Prologue.Name	查体
 Prologue.Notifications.Tutorial.Notification_InvestigationNotOverTutorial_Prologue.Description	按 <InputActions/Weapon/Tags> 仔细查看线索，再找熟悉病人的人问问。
 Prologue.Notifications.Tutorial.Notification_InvestigationNotOverTutorial_Prologue.Name	还没结束
@@ -5077,7 +5077,7 @@ Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Gamepad_Prologue.De
 Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Gamepad_Prologue.Name	思维导图
 Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Prologue.Description	每天都有大事发生。选择日期，回忆当天的事。
 Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Prologue.Name	思维导图
-Prologue.Notifications.Tutorial.Notification_PatientsTutorial_Prologue.Description	为病人问诊、查体，再把症状记入病历簿。
+Prologue.Notifications.Tutorial.Notification_PatientsTutorial_Prologue.Description	先问诊，再查体，把发现的症状逐一勾在病历簿里。
 Prologue.Notifications.Tutorial.Notification_PatientsTutorial_Prologue.Name	医院
 Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Description	学士穿行于不同的日子需要汞齐。为垂死之人施行安乐死或打碎镜子，都能补充汞齐。
 Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Name	汞齐
@@ -5101,19 +5101,19 @@ Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Descrip
 Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Name	传染与动乱
 Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Description	每天至多颁布三道法令。法令可在任意已解锁的日子施行，不限于当天。
 Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Name	法令
-Prologue.Notifications.Tutorial.Notification_TabletDiagnosisTutorial_Prologue.Description	按住 <InputActions/UI/TabletDiagnosis> 确认诊断。随后即可合上病历簿。
+Prologue.Notifications.Tutorial.Notification_TabletDiagnosisTutorial_Prologue.Description	按住 <InputActions/UI/TabletDiagnosis> 盖章，确认诊断。随后即可合上病历簿。
 Prologue.Notifications.Tutorial.Notification_TabletDiagnosisTutorial_Prologue.Name	最终诊断
-Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Gamepad_Prologue.Description	勾选所有相关症状，按 <InputActions/UI/TabletDiagnosis> 切到诊断页，再选择诊断。
+Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Gamepad_Prologue.Description	勾选所有相关症状，再按 <InputActions/UI/TabletDiagnosis> 切到诊断页，选择病名。
 Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Gamepad_Prologue.Name	作出诊断
-Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Description	勾选所有相关症状，再选择诊断。
+Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Description	勾选所有相关症状，再从诊断列表中选择病名。
 Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Name	作出诊断
-Prologue.Notifications.Tutorial.Notification_TabletTutorial_Prologue.Description	先勾选病人的疑似症状，再选择相应的诊断。当心，有些症状可能并不成立！
+Prologue.Notifications.Tutorial.Notification_TabletTutorial_Prologue.Description	先勾选疑似症状，再从诊断列表中选择病名。留神，有些症状可能是假象！
 Prologue.Notifications.Tutorial.Notification_TabletTutorial_Prologue.Name	病历簿
 Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Description	讲故事需要时间。汞齐就是时间的化身。每当我试图回忆另一天，就会消耗汞齐。
 Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Name	另一天
 Prologue.Notifications.Tutorial.Notification_TimetravelChooseTutorial_Prologue.Description	新的一天带来新的记忆。选一天，看看发生了什么。
 Prologue.Notifications.Tutorial.Notification_TimetravelChooseTutorial_Prologue.Name	另一天
-Prologue.Notifications.Tutorial.Notification_WrongSymptomsTutorial_Prologue.Description	勾选的症状有误，干扰了诊断。按 <InputActions/UI/Tablet> 打开病历簿再试一次。
+Prologue.Notifications.Tutorial.Notification_WrongSymptomsTutorial_Prologue.Description	勾错了症状，诊断受到了干扰。按 <InputActions/UI/Tablet> 打开病历簿，划去勾错的症状再试。
 Prologue.Notifications.Tutorial.Notification_WrongSymptomsTutorial_Prologue.Name	再次问诊
 Prologue.PersonalFiles.PatientOne.Description	住在锅炉房。自认身体健康。
 Prologue.PersonalFiles.PatientOne.Name	柳塔
@@ -5988,7 +5988,7 @@ SymptomGroups.Slizistie.Name	黏膜
 SymptomGroups.Zrenie.Description	眼疾性质各异，既可表现为眼部供血和生理机能的变化，也可直接反映在病人的主观感受上。
 SymptomGroups.Zrenie.Name	视觉
 Symptoms.Asfiksiya.Name	呼吸不畅
-Symptoms.Blednost.Description	面色苍白可能是血管收缩等原因造成的血行不畅，也可能是贫血，即血液中血红蛋白含量和红细胞数量减少。
+Symptoms.Blednost.Description	面色惨白可能是血管收缩等原因导致血液循环不畅，也可能是贫血，即血液中血红蛋白含量和红细胞数量减少。
 Symptoms.Blednost.Name	面色惨白
 Symptoms.BolGolova.Description	须与面部或颈部疼痛区分。疼痛部位在双眼、双耳及第一颈椎以上。偏头痛即为其中一种。
 Symptoms.BolGolova.Name	头痛
@@ -6013,7 +6013,7 @@ Symptoms.Ekzema.Description	以红斑为特征的皮肤炎症。多处皮损可�
 Symptoms.Ekzema.Name	湿疹
 Symptoms.Gallucinacii.Description	病人感知到客观上并不存在的事物或现象。视、听、触、味、嗅五觉均可受累。
 Symptoms.Gallucinacii.Name	幻觉
-Symptoms.Gematoma.Description	血管受损所致的皮下出血，外观呈边界模糊的青紫斑。可由外因或内因所致。
+Symptoms.Gematoma.Description	血管受损引起皮下出血，形成一片边界模糊的淤青。既可能是外伤所致，也可能另有内因。
 Symptoms.Gematoma.Name	血肿
 Symptoms.Geofagiya.Description	词源为希腊语，意为食土。吃的却不止是土：矿石、黏土，总之是未经加工的无机物。往往说明身体正试图排毒。
 Symptoms.Geofagiya.Name	食土癖
@@ -6073,20 +6073,20 @@ Symptoms.Rvota.Description	胃中翻腾，欲将胃内容物吐出。既可能�
 Symptoms.Rvota.Name	恶心呕吐
 Symptoms.SerdceJjenie.Description	心前区疼痛提示心脏受损、结构改变。须与部位不同的胸痛和单纯烧心区分。
 Symptoms.SerdceJjenie.Name	心前区灼热
-Symptoms.SerdceRitm.Description	反映心跳频率。正常脉搏为每分钟60至80次，此时高于正常范围。
+Symptoms.SerdceRitm.Description	脉搏反映心跳的快慢。正常范围为每分钟 60 至 80 次。病人的脉搏高于这一范围。
 Symptoms.SerdceRitm.Name	脉搏过快
 Symptoms.SerdceZamiranie.Name	心悸
-Symptoms.Sip.Description	皮肤上密布点状小隆起。除红色外，也可呈黑色或绿色。不同皮疹提示不同疾病。
+Symptoms.Sip.Description	皮肤上密布点状的小突起，除了红色，也可能是黑色或绿色。不同的皮疹提示不同的疾病。
 Symptoms.Sip.Name	皮疹
 Symptoms.SipBlack.Name	黑色皮疹
 Symptoms.SipGreen.Name	淡绿色皮疹
-Symptoms.Slabost.Description	病人精神萎靡，懒于活动，连日常起居都觉力不从心。常与低血压有关。
+Symptoms.Slabost.Description	病人精神萎靡，不愿活动，连日常起居都觉得没力气。乏力常与低血压有关。
 Symptoms.Slabost.Name	乏力
 Symptoms.SluhZatrudneniya.Description	听觉减退可能是耳道内黏膜发炎、肿胀，或分泌物堵塞耳道所致。
 Symptoms.SluhZatrudneniya.Name	听力下降
 Symptoms.UhudshenieZreniya.Description	表现不一：有人看不清远处，有人看不清近处，还有人看东西有重影。共同之处是，眼前的世界不再像从前那样清晰。
 Symptoms.UhudshenieZreniya.Name	视力下降
-Symptoms.Ukus.Description	虫咬处可见细小而色泽鲜明的红点，数量有时极多。与皮疹不同，红点并不隆起。
+Symptoms.Ukus.Description	虫咬处可见鲜红的小点，有时密密麻麻。与皮疹不同，虫咬留下的红点并不凸起。
 Symptoms.Ukus.Name	虫咬痕迹
 Symptoms.VeniPorajenie.Description	静脉曲张、颜色变深等多种原因，均可使四肢静脉在皮下清晰可见。
 Symptoms.VeniPorajenie.Name	静脉受损
@@ -6097,7 +6097,7 @@ Symptoms.Yazva.Name	溃疡
 Symptoms.YazvaBlood.Description	伴有出血的溃疡，创面因而呈血色。
 Symptoms.YazvaBlood.Name	出血性溃疡
 Symptoms.ZalojennieUshi.Name	耳闷
-Symptoms.ZamedlenniyPuls.Description	反映心跳频率。正常脉搏为每分钟60至80次，此时低于正常范围。
+Symptoms.ZamedlenniyPuls.Description	脉搏反映心跳的快慢。正常范围为每分钟 60 至 80 次。病人的脉搏低于这一范围。
 Symptoms.ZamedlenniyPuls.Name	脉搏过慢
 Symptoms.ZatrudnenieDihaniya.Description	空气通过呼吸道时受到不同程度的阻碍。
 Symptoms.ZatrudnenieDihaniya.Name	呼吸困难
@@ -6857,7 +6857,7 @@ UI.Headquarters.Tendencies.Tyrant	疫源已清除
 UI.Inspection.HintCamera.Description2	使用 <Key> 转动镜头
 UI.Inspection.HintCamera.Description	使用 <img> 转动镜头
 UI.Inspection.HintCamera.SelectMode	<InputActions/UI/InspectionSelectMode> 选择身体部位
-UI.Inspection.HintTime.Hint	用于检查每个身体部位
+UI.Inspection.HintTime.Hint	（每个部位的检查耗时）
 UI.Inspection.InspectionControl.ArmsBack	双臂背面
 UI.Inspection.InspectionControl.Arms	双臂正面
 UI.Inspection.InspectionControl.Back	背部
@@ -6965,7 +6965,7 @@ UI.Menu.BottomButtons.ContextMenu	菜单
 UI.Menu.BottomButtons.CraftClearSlots	清空槽位
 UI.Menu.BottomButtons.CraftRecipes	全部配方
 UI.Menu.BottomButtons.CraftUseRecipes	使用配方
-UI.Menu.BottomButtons.DiagnosisDescription	诊断说明
+UI.Menu.BottomButtons.DiagnosisDescription	疾病详情
 UI.Menu.BottomButtons.EuthanasiaInject	注射
 UI.Menu.BottomButtons.HideUI	隐藏界面
 UI.Menu.BottomButtons.LeavePatient	放弃病人
@@ -6987,7 +6987,7 @@ UI.Menu.BottomButtons.TabletDiagnosis	确认诊断
 UI.Menu.BottomButtons.Tablet	打开病历簿
 UI.Menu.BottomButtons.Tags	思绪
 UI.Menu.BottomButtons.TakeAll	全部拿取
-UI.Menu.BottomButtons.ToDiagnoses	选择诊断
+UI.Menu.BottomButtons.ToDiagnoses	选择病名
 UI.Menu.BottomButtons.TooltipOff	隐藏说明
 UI.Menu.BottomButtons.TooltipOn	显示说明
 UI.Menu.BottomButtons.Trade	交易
@@ -7432,13 +7432,13 @@ UI.Tablet.ConclusionShort.Died	误诊
 UI.Tablet.ConclusionShort.Survived	诊断正确
 UI.Tablet.Function.Workless	无业
 UI.Tablet.General.AffectedOrgans	受累器官：
-UI.Tablet.General.PossibleDiagnoses	初步诊断：
-UI.Tablet.GetReports.CalculateAllConclusion	诊断结果已出。打开病历簿查看报告。
-UI.Tablet.GetReports.NoPersonalFiles	医院暂无病例。
-UI.Tablet.GetReports.NotAllApproved	还有病人的诊断尚未确认。
+UI.Tablet.General.PossibleDiagnoses	可能的诊断：
+UI.Tablet.GetReports.CalculateAllConclusion	病历报告已出，请打开病历簿查看。
+UI.Tablet.GetReports.NoPersonalFiles	暂无可查看的病历报告。
+UI.Tablet.GetReports.NotAllApproved	还有病历未盖章，请先确认诊断。
 UI.Tablet.PersonalFileWindow.Age	年龄：
 UI.Tablet.PersonalFileWindow.BadHabits	不良嗜好：
-UI.Tablet.PersonalFileWindow.Day	日期：
+UI.Tablet.PersonalFileWindow.Day	天数：
 UI.Tablet.PersonalFileWindow.Diagnosis	诊断：
 UI.Tablet.PersonalFileWindow.FamilyStatus	婚姻状况：
 UI.Tablet.PersonalFileWindow.Name	姓名：
@@ -7465,7 +7465,7 @@ UI.Tablet.Titles.Diagnoses	诊断列表
 UI.Tablet.Titles.DiagnosisApproved	诊断已确认
 UI.Tablet.Titles.Diagnosis	诊断
 UI.Tablet.Titles.FilterAll	全部
-UI.Tablet.Titles.FilterInteractable	已选
+UI.Tablet.Titles.FilterInteractable	已勾选
 UI.Tablet.Titles.Habits	不良嗜好
 UI.Tablet.Titles.Inspection	现病史
 UI.Tablet.Titles.Location	住址
@@ -7475,12 +7475,12 @@ UI.Tablet.Titles.PersonalFileDay	天
 UI.Tablet.Titles.PersonalFile	病历
 UI.Tablet.Titles.PrevDay	上一日
 UI.Tablet.Titles.Status	婚姻状况
-UI.Tablet.Titles.SymptomsHint	可以向病人询问已勾选的症状
+UI.Tablet.Titles.SymptomsHint	勾选症状后，可向病人追问
 UI.Tablet.Titles.SymptomsView	疑似症状
 UI.Tablet.Titles.Symptoms	临床表现
 UI.Tablet.Titles.Work	职业
-UI.Tablet.VaccineTooltip.DescriptionAvailable	明天，就试着用它给镇民接种。看看这次免疫力能维持多久。
-UI.Tablet.VaccineTooltip.DescriptionNotAvailable	要研制疫苗，还需正确诊断更多与沙疫并发的疾病。
+UI.Tablet.VaccineTooltip.DescriptionAvailable	明天就用它给镇民接种，看看这次能保护他们多久。
+UI.Tablet.VaccineTooltip.DescriptionNotAvailable	要研制疫苗，还得为更多病人正确诊断出与沙疫并发的疾病。
 UI.Tablet.VaccineTooltip.StatusAvailable	已研制
 UI.Tablet.VaccineTooltip.StatusNotAvailable	未研制
 UI.Tablet.VaccineTooltip.StatusTitle	状态

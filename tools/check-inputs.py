@@ -40,6 +40,7 @@ class InputMap:
 
     def read(self):
         actions = {}
+        self.interactions = {}
         for _ in range(10):
             group = self.text()
             self.text()  # map ID
@@ -59,13 +60,14 @@ class InputMap:
                 self.text()  # composite part
                 self.text()  # ID
                 path = self.text()
-                self.text()  # interactions
+                interaction = self.text()
                 self.text()  # processors
                 self.text()  # control schemes
                 key = group + '/' + self.text()
                 self.integer()  # flags
                 if path.startswith('<'):
                     actions[key].add(path)
+                    self.interactions[key, path] = interaction
         if len(actions) != 129 or self.integer() != 3:  # scheme count
             raise ValueError('Unexpected input map size')
         return actions
@@ -89,6 +91,20 @@ def audit(actions, labels):
     return len(counts), sum(counts.values()), gamepad, no_default
 
 
+def check_casebook(actions, interactions):
+    # The two legends use the same face button but different interactions.
+    # Only the controller's discard binding has a Hold, not the mouse hint.
+    expected = {
+        'Hints/TabletSelectSymptomHint': ('<Mouse>/leftButton', ''),
+        'Hints/TabletDiscardSymptom': ('<Mouse>/rightButton', ''),
+        'UI/Submit': ('<Gamepad>/buttonSouth', 'Press(behavior=1)'),
+        'UI/DiscardTabletSymptom': ('<Gamepad>/buttonSouth', 'Hold'),
+    }
+    for key, (path, interaction) in expected.items():
+        if path not in actions.get(key, ()) or interactions.get((key, path)) != interaction:
+            raise ValueError('Unexpected symptom binding: ' + key)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('game', type=Path)
@@ -98,7 +114,10 @@ def main():
     labels = dict(row.split('\t') for row in rows)
     if len(labels) != len(rows):
         raise ValueError('Duplicate label')
-    actions = InputMap(args.game).read()
+    mapping = InputMap(args.game)
+    actions = mapping.read()
+    check_casebook(actions, mapping.interactions)
+    print('Symptom controls: left/right click; controller press/hold')
     unique, total, gamepad, no_default = audit(actions, labels)
     print('Defined action references:', total, 'distinct:', unique)
     print('References in gamepad-specific hints with a gamepad binding:', gamepad)

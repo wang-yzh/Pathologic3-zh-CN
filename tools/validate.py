@@ -344,6 +344,43 @@ def check_action_labels(delta):
             'Diagnosis result confused with submission: UI.Tablet.ConclusionShort.Survived')
     print('Paired action and chart labels:', len(links))
 
+def check_casebook(labels):
+    # The keyboard and controller share these legends. Only discarding on
+    # the controller requires a Hold; do not add it to the mouse legend.
+    for suffix, word in [('TabletChoseSymptom', '勾选症状'), ('TabletDiscardSymptom', '划去症状')]:
+        key = 'UI.ControlsInfo.' + suffix
+        require(labels[key] == word, 'Symptom action mismatch: ' + key)
+    key = 'Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Description'
+    require('鼠标左键勾选、右键划去' in labels[key] and '手柄轻按勾选、长按同一键划去' in labels[key],
+            'Symptom controls mismatch: ' + key)
+    for suffix, word in [('ConclusionShort.Survived', '诊断正确'), ('ConclusionShort.Died', '误诊'),
+                         ('Seal.UnInteractable', '诊断已确认'), ('Titles.FilterInteractable', '已勾选')]:
+        key = 'UI.Tablet.' + suffix
+        require(labels[key] == word, 'Casebook state mismatch: ' + key)
+    confirmed = 0
+    for key, text in labels.items():
+        if key.startswith(('Minds2.Hospital.', 'Prologue.Minds.Prologue_PartTwo_Hospital.')) and key.endswith('_MM_Diagnosed.Name'):
+            subject = '菲拉特的' if '.Hospital_Vasiliy_MM_' in key else ''
+            require(text == subject + labels['UI.Tablet.Seal.UnInteractable'], 'Chart confirmation mismatch: ' + key)
+            confirmed += 1
+    require(confirmed == 26, 'Unexpected chart confirmation count')
+    # Some patient IDs contain an old day number. Use the separate arrival
+    # labels, not the day embedded in the patient name or the quest ID.
+    for day, number in enumerate('三四五六七八九十', 3):
+        key = 'PersonalFiles.HospitalisationDate.Day' + str(day)
+        require(labels[key] == '瘟疫第' + number + '天', 'Admission day mismatch: ' + key)
+    for idx, patient, note in [('One', 'Day4.Liuta', 'Liuta'), ('Two', 'Day4.Schur', 'Schur'),
+                               ('Three', 'Vasiliy', 'Vasiliy')]:
+        key = 'Prologue.PersonalFiles.Patient' + idx + '.Name'
+        require(labels[key] == labels['PersonalFiles.' + patient + '.Name'], 'Patient name mismatch: ' + key)
+        key = 'PersonalFiles.ConclusionNotes.Survived.Prologue_Patient' + idx
+        require(labels[key] == labels['PersonalFiles.ConclusionNotes.Survived.' + note], 'Repeated report mismatch: ' + key)
+    # A correct diagnosis is not a guarantee of survival in the story.
+    key = 'PersonalFiles.ConclusionNotes.Survived.Lada'
+    require(labels['PersonalFiles.Day3.Lada.Name'] + '死了' in labels[key], 'Patient outcome mismatch: ' + key)
+    print('Casebook: 26 confirmations, 8 admission days, 3 paired patient names and reports')
+
+
 def check_dossiers(entries, labels):
     # Branches can contradict each other. Compare each day to its own source,
     # never to another outcome or to a day inferred from the key's name.
@@ -787,6 +824,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     if table == 'English':
         check_dossiers(dossiers, base_labels)
         check_action_labels(base_labels)
+        check_casebook(base_labels)
         check_command_labels(base_labels)
         check_inventory(base_labels)
         check_samples(base_labels)
