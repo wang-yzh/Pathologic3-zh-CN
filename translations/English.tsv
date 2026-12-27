@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	68c4a93c2f18db6c418bb1b7c343047ceed104518b97ecac67c7223ee9595895
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	3033da13e1e0d69a3d713f5a1a8c2cc9c6c552dde8207002e3b824cd32f86271
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -4108,7 +4108,7 @@ Notifications.Tutorial.Notification_AmalgamSources.Description	打碎镜子就�
 Notifications.Tutorial.Notification_AmalgamSources.Name	汞齐
 Notifications.Tutorial.Notification_AmalgamUsage.Description	不论是回到学士的过去，还是回到玩家的过去，都要消耗汞齐。读取存档也得付出代价。
 Notifications.Tutorial.Notification_AmalgamUsage.Name	汞齐
-Notifications.Tutorial.Notification_BachelorSenseTutorial.Description	有些东西能派上用场。只要按住 <InputActions/Weapon/Tags> 集中精神，我就能轻易发现它们。
+Notifications.Tutorial.Notification_BachelorSenseTutorial.Description	有些物件能派上用场。按住 <InputActions/Weapon/Tags> 进入专注模式，就能轻易发现它们。
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Name	凝神细看
 Notifications.Tutorial.Notification_BachelorToolTutorial.Description	按住 <InputActions/Weapon/Shoot> 蓄力。摆锤停下时松开。
 Notifications.Tutorial.Notification_BachelorToolTutorial.Name	原型机
@@ -4142,7 +4142,7 @@ Notifications.Tutorial.Notification_CraftSlotsTutorial.Description	在这儿，�
 Notifications.Tutorial.Notification_CraftSlotsTutorial.Name	配制药物
 Notifications.Tutorial.Notification_CraftStationTutorial.Description	药店都关了门，存药也所剩无几。好在有这套设备，我需要的东西几乎都能自己配。
 Notifications.Tutorial.Notification_CraftStationTutorial.Name	新配方
-Notifications.Tutorial.Notification_DeviateFromThePath.Description	也可以拐进另一道拱门。不过那就得按 <InputActions/Map/RemoveAllPoints> 重新规划路线，危险的街区也得再亲自走一遍。
+Notifications.Tutorial.Notification_DeviateFromThePath.Description	我也可以拐进另一道拱门。不过那就得按 <InputActions/Map/RemoveAllPoints> 清空路线，重新规划。危险的街区也得再亲自走一遍。
 Notifications.Tutorial.Notification_DeviateFromThePath.Name	不安的小镇
 Notifications.Tutorial.Notification_DialogMetabolismTutorial.Description	过于淡漠或躁狂时，我很难与人交谈。得先稳住心神。
 Notifications.Tutorial.Notification_DialogMetabolismTutorial.Name	可怕的极端
@@ -4164,11 +4164,11 @@ Notifications.Tutorial.Notification_FastTravelTimeTutorial.Description	赶路要
 Notifications.Tutorial.Notification_FastTravelTimeTutorial.Name	穿行小镇
 Notifications.Tutorial.Notification_FindProbe.Description	这里有一处疫源，我得找到它。声音越响，离它就越近。
 Notifications.Tutorial.Notification_FindProbe.Name	疫源
-Notifications.Tutorial.Notification_FollowThePath.Description	只要按 <InputActions/UI/Map> 上的路线穿过拱门，不走岔路，余下的路途就会平安无事。
+Notifications.Tutorial.Notification_FollowThePath.Description	按 <InputActions/UI/Map> 查看路线。只要沿途穿过指定的拱门，不偏离路线，余下的路就能平安走完。
 Notifications.Tutorial.Notification_FollowThePath.Name	不安的小镇
 Notifications.Tutorial.Notification_GunBasicsTutorial.Description	最好还是按 <InputActions/Weapon/Reload> 把子弹装上。不过当地人可不知道枪里有没有子弹。只要按 <InputActions/Weapon/Aim> 瞄准，他们眼里就只剩下黑洞洞的枪口。
 Notifications.Tutorial.Notification_GunBasicsTutorial.Name	凶而无胆
-Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Description	这地方危险。我得随时准备按 <InputActions/UI/WeaponSelector> 取出武器自卫。
+Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Description	这地方危险。我得随时准备自卫。按住 <InputActions/UI/WeaponSelector> 选择武器。
 Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Name	战斗
 Notifications.Tutorial.Notification_GunBluffTutorial.Description	这地方危险。我得随时准备按 <InputActions/Weapon/Slot2> 取出武器自卫。
 Notifications.Tutorial.Notification_GunBluffTutorial.Name	战斗
@@ -4176,21 +4176,21 @@ Notifications.Tutorial.Notification_GunFleeTutorial.Description	千万不能让�
 Notifications.Tutorial.Notification_GunFleeTutorial.Name	战术撤退
 Notifications.Tutorial.Notification_GunPanicTutorial.Description	他们也知道怕。朝天放一枪，或者让他们看见同伙倒下，迟早能把他们吓退。
 Notifications.Tutorial.Notification_GunPanicTutorial.Name	凡人而已
-Notifications.Tutorial.Notification_HowKillShabnak.Description	现在得去找沙布纳克。找到她后，按 <InputActions/Weapon/Silver> 让原型机准备发射，再按 <InputActions/Weapon/Shoot> 击中瘟疫的化身，减轻疫情。我只有一次机会。
+Notifications.Tutorial.Notification_HowKillShabnak.Description	得去找沙布纳克。找到她后，按 <InputActions/Weapon/Silver> 将原型机切到射弹模式，再按 <InputActions/Weapon/Shoot> 射击。击中瘟疫的化身，就能减轻疫情。我只有一次机会。
 Notifications.Tutorial.Notification_HowKillShabnak.Name	传染源
-Notifications.Tutorial.Notification_HowKillShabnakGamepad.Description	现在得去找沙布纳克。找到她后，按 <InputActions/UI/WeaponSelector> 让原型机准备发射，再按 <InputActions/Weapon/Shoot> 击中瘟疫的化身，减轻疫情。我只有一次机会。
+Notifications.Tutorial.Notification_HowKillShabnakGamepad.Description	得去找沙布纳克。找到她后，按住 <InputActions/UI/WeaponSelector> 选择原型机的射弹模式，再按 <InputActions/Weapon/Shoot> 射击。击中瘟疫的化身，就能减轻疫情。我只有一次机会。
 Notifications.Tutorial.Notification_HowKillShabnakGamepad.Name	传染源
-Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Description	火柴、药瓶之类的小东西，放在衣袋里比塞进旅行包方便。
+Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Description	火柴、药瓶这类小东西，放在衣袋（快捷栏）里，比每次都翻背包方便。
 Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_LightBonfiresTutorial.Description	这个街区已被感染，封锁了。只有点起几堆篝火，我才能离开。
 Notifications.Tutorial.Notification_LightBonfiresTutorial.Name	信号篝火
-Notifications.Tutorial.Notification_LootingTutorial.Description	孩子们会给有用的东西做记号。按住 <InputActions/Weapon/Tags> 集中精神，我就能找到它们。
+Notifications.Tutorial.Notification_LootingTutorial.Description	孩子们会给有用的东西做记号。按住 <InputActions/Weapon/Tags> 进入专注模式，就能找到它们。
 Notifications.Tutorial.Notification_LootingTutorial.Name	搜寻与采集
-Notifications.Tutorial.Notification_MapAddPointTutorial.Description	小镇无非是一连串街区。至于先走哪儿，后走哪儿，由我按 <InputActions/Map/AddOrRemovePointHint> 决定。
+Notifications.Tutorial.Notification_MapAddPointTutorial.Description	小镇由一个个街区组成。按 <InputActions/Map/AddOrRemovePointHint> 添加或移除途经点，决定先去哪里、再去哪里。
 Notifications.Tutorial.Notification_MapAddPointTutorial.Name	规划路线
 Notifications.Tutorial.Notification_MapDangerousDistricts.Description	平静的街区很容易通过。危险的街区却得我亲自小心走过去。这些地方都标了颜色。
 Notifications.Tutorial.Notification_MapDangerousDistricts.Name	充满敌意的小镇
-Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Description	不必心急。改了主意，随时可以按 <InputActions/Map/RemoveLastPoint> 撤销上一步，或按 <InputActions/Map/RemoveAllPoints> 从头再来。
+Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Description	不必着急。改了主意，可以按 <InputActions/Map/RemoveLastPoint> 移除最后的途经点，或按 <InputActions/Map/RemoveAllPoints> 清空路线。
 Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Name	规划路线
 Notifications.Tutorial.Notification_MapStartNavigationTutorial.Description	也可以按 <InputActions/Map/StartNavigation> 直奔目的地。
 Notifications.Tutorial.Notification_MapStartNavigationTutorial.Name	规划路线
@@ -4238,7 +4238,7 @@ Notifications.Tutorial.Notification_QuestResetTutorial.Description	照我的决�
 Notifications.Tutorial.Notification_QuestResetTutorial.Name	另一种经过
 Notifications.Tutorial.Notification_QuestResetTutorial_Special.Description	过去的事也能撤销。<i>对准齿轮形节点按 <InputActions/Hints/MindQuestResetHint>。节点变红，表示这一天开始时，通往该节点的整串事件都会被撤销。别人会忘记说过的话，我也会失去在这段故事里得到的遗物。</i>务必撤销第四天那场失败的出逃，否则明天我还会在牢里醒来。
 Notifications.Tutorial.Notification_QuestResetTutorial_Special.Name	另一种说法
-Notifications.Tutorial.Notification_QuickSlotTutorial.Description	消耗品最好放在这里。用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换衣袋，按 <InputActions/Inventory/UseSelectedSlot> 就能立刻使用。
+Notifications.Tutorial.Notification_QuickSlotTutorial.Description	把消耗品放进衣袋，就能从快捷栏使用。用 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换栏位，按 <InputActions/Inventory/UseSelectedSlot> 使用所选物品。
 Notifications.Tutorial.Notification_QuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_RushTutorial.Description	躁狂高涨，世界便会加速，我的健康也会受损。再过了头，眼前竟会浮现指路的线索。
 Notifications.Tutorial.Notification_RushTutorial.Name	躁狂
@@ -4298,8 +4298,8 @@ Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_1.Descriptio
 Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_2.Description	篝火能拖慢她。
 Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Description	在办公桌前撤销疫苗接种令。
 Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Name	在办公桌前撤销疫苗接种令。
-Notifications.Tutorial.Traps.Notification_EnableVision.Description	按 <InputActions/Weapon/Visor> 环顾四周。你会看见一团团疫雾。它们会给你惹麻烦，甚至要你的命。
-Notifications.Tutorial.Traps.Notification_EnableVision.Name	按 <InputActions/Weapon/Visor> 环顾四周。你会看见一团团疫雾。它们会给你惹麻烦，甚至要你的命。
+Notifications.Tutorial.Traps.Notification_EnableVision.Description	按 <InputActions/Weapon/Visor> 戴上观疫镜，环顾四周。你会看见一团团疫雾。小心，它们能要你的命。
+Notifications.Tutorial.Traps.Notification_EnableVision.Name	按 <InputActions/Weapon/Visor> 戴上观疫镜，环顾四周。你会看见一团团疫雾。小心，它们能要你的命。
 Notifications.Tutorial.Traps.Notification_Run.Description	快逃，甩掉沙布纳克。寻找拱门，那是离开街区的出口。
 Notifications.Tutorial.Traps.Notification_Run.Name	快逃，甩掉沙布纳克。寻找拱门，那是离开街区的出口。
 Notifications.Tutorial.Traps.Notification_TakeTheTool.Description	按 <InputActions/Weapon/Slot1> 取出原型机。
@@ -5038,7 +5038,7 @@ Prologue.Notifications.Tutorial.Notification_AskPatientTutorial_Prologue.Descrip
 Prologue.Notifications.Tutorial.Notification_AskPatientTutorial_Prologue.Name	再次问诊
 Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Description	光是看见有人举起武器，暴民就会迟疑片刻。按 <InputActions/Weapon/Aim> 用左轮手枪瞄准。
 Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Name	武器能震慑人心
-Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Description	反抗隔离的暴民想要我的命。我得自卫。按 <InputActions/UI/WeaponSelector> 拔出左轮手枪，按 <InputActions/Weapon/Reload> 装填。
+Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Description	反抗隔离的暴民想要我的命。我得自卫。按住 <InputActions/UI/WeaponSelector> 选择左轮手枪，按 <InputActions/Weapon/Reload> 装填。
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Name	左轮手枪
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Description	反抗隔离的暴民想要我的命。我得自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪，按 <InputActions/Weapon/Reload> 装填。
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Name	左轮手枪
@@ -5076,9 +5076,9 @@ Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prolog
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Name	学士的原型机
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Description	疫雾里暗藏危险。按 <InputActions/Weapon/Slot1> 取出原型机。
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Name	学士的原型机
-Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Gamepad_Prologue.Description	把消耗品放在手边。按 <InputActions/UI/PrevItem>／<InputActions/UI/NextItem> 选择衣袋里的物品，按 <InputActions/UI/Submit> 快速使用。
+Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Gamepad_Prologue.Description	衣袋就是快捷栏。按 <InputActions/UI/PrevItem>／<InputActions/UI/NextItem> 选择其中的消耗品，按 <InputActions/UI/Submit> 快速使用。
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Gamepad_Prologue.Name	四个衣袋
-Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Prologue.Description	把消耗品放在手边。按 <InputActions/Inventory/FastSlot1>／<InputActions/Inventory/FastSlot2>／<InputActions/Inventory/FastSlot3>／<InputActions/Inventory/FastSlot4> 快速使用衣袋里的物品。
+Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Prologue.Description	衣袋就是快捷栏。按 <InputActions/Inventory/FastSlot1>／<InputActions/Inventory/FastSlot2>／<InputActions/Inventory/FastSlot3>／<InputActions/Inventory/FastSlot4> 快速使用其中的消耗品。
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Prologue.Name	四个衣袋
 Prologue.Notifications.Tutorial.Notification_StaffCarouselTutorial_Prologue.Description	不同的法令会给小镇带来不同影响，图表上看得一清二楚。要把资源分配得当，就得仔细斟酌。
 Prologue.Notifications.Tutorial.Notification_StaffCarouselTutorial_Prologue.Name	法令
@@ -6505,7 +6505,7 @@ UI.ControlsInfo.Barter	以物易物
 UI.ControlsInfo.Camera	镜头
 UI.ControlsInfo.CharacterScreenOpenDossier	打开档案
 UI.ControlsInfo.ContextMenu	打开菜单
-UI.ControlsInfo.DialogNavigation	选择
+UI.ControlsInfo.DialogNavigation	选择回答
 UI.ControlsInfo.FastSlot	快捷栏位
 UI.ControlsInfo.Gun	拔枪／收枪
 UI.ControlsInfo.HideUI	隐藏界面
@@ -6519,7 +6519,7 @@ UI.ControlsInfo.LoadSave	读取存档
 UI.ControlsInfo.Loot	拿取
 UI.ControlsInfo.MapAddOrRemovePoint	添加／移除途经点
 UI.ControlsInfo.MapRemoveAllPoints	清空路线
-UI.ControlsInfo.MapRemoveLastPoint	移除最后一个途经点
+UI.ControlsInfo.MapRemoveLastPoint	移除最后的途经点
 UI.ControlsInfo.MapStartNavigation	出发
 UI.ControlsInfo.Map	地图
 UI.ControlsInfo.MicroscopeMoveCamera	移动视野
@@ -6540,14 +6540,14 @@ UI.ControlsInfo.Prototype	取出／收起原型机
 UI.ControlsInfo.Quickslots	快捷栏
 UI.ControlsInfo.Reload	重新装填
 UI.ControlsInfo.RemoveSave	删除存档
-UI.ControlsInfo.SamplesGather	采集样本
+UI.ControlsInfo.SamplesGather	采样
 UI.ControlsInfo.SamplesLeft	上一个样本
 UI.ControlsInfo.SamplesRight	下一个样本
 UI.ControlsInfo.SamplesSelect	选择样本
 UI.ControlsInfo.ScrollCursorModeOff	关闭自由光标
 UI.ControlsInfo.ScrollCursorModeOn	启用自由光标
 UI.ControlsInfo.SelectDay	选择日期
-UI.ControlsInfo.SelectDialog	说出所选回答
+UI.ControlsInfo.SelectDialog	确认回答
 UI.ControlsInfo.SelectSave	选择存档
 UI.ControlsInfo.SettingsSetBindingsToDefault	恢复默认按键
 UI.ControlsInfo.Shoot	使用装置／开枪
@@ -6939,7 +6939,7 @@ UI.MapWindow.Notifications.Twirin	还有一些地点尚未探索
 UI.MapWindow.Tooltips.MapNavigationTitle	正在规划路线
 UI.MapWindow.Tooltips.RegionNameTitle	目的地：<location>
 UI.MapWindow.Tooltips.RegionStatusTitle	街区状态：<status>
-UI.MapWindow.Tooltips.TimeTravel	路程：<time_hours> 小时 <time_minutes> 分钟
+UI.MapWindow.Tooltips.TimeTravel	用时：<time_hours> 小时 <time_minutes> 分钟
 UI.MapWindow.Tooltips.Traveling	正在赶路
 UI.Menu.BottomButtons.Analyser	分析
 UI.Menu.BottomButtons.Apply	应用
@@ -6966,7 +6966,7 @@ UI.Menu.BottomButtons.RemoveStaffCommand	撤销法令
 UI.Menu.BottomButtons.Reset	重置
 UI.Menu.BottomButtons.Save	保存
 UI.Menu.BottomButtons.StartCraft	配制药物
-UI.Menu.BottomButtons.StartMicroscope	检查
+UI.Menu.BottomButtons.StartMicroscope	检验
 UI.Menu.BottomButtons.Submit	确认
 UI.Menu.BottomButtons.SymptomsTooltip	症状说明
 UI.Menu.BottomButtons.TabletAllDays	所有病人
@@ -7081,7 +7081,7 @@ UI.Menu.Settings.GraphicsName.UpscalingQuality	超分辨率质量
 UI.Menu.Settings.GraphicsName.UpscalingSharpening	锐化
 UI.Menu.Settings.GraphicsName.Upscaling	超分辨率
 UI.Menu.Settings.GraphicsName.VolumetricLightingQuality	体积光质量
-UI.Menu.Settings.OtherHint.CameraSensitivity	调节镜头响应速度。
+UI.Menu.Settings.OtherHint.CameraSensitivity	调节镜头转动的灵敏度。
 UI.Menu.Settings.OtherHint.Fov	调节视野范围。
 UI.Menu.Settings.OtherHint.GamepadSensitivity	调节手柄摇杆的灵敏度。
 UI.Menu.Settings.OtherHint.HeadBobbingIntensity	调节冲刺时镜头的晃动幅度。
@@ -7102,7 +7102,7 @@ UI.Menu.Settings.OtherName.GamepadSensitivity	手柄灵敏度
 UI.Menu.Settings.OtherName.Group	常规
 UI.Menu.Settings.OtherName.HUDVariant	界面布局
 UI.Menu.Settings.OtherName.HeadBobbingIntensity	镜头晃动强度
-UI.Menu.Settings.OtherName.InvertCamera	反转镜头
+UI.Menu.Settings.OtherName.InvertCamera	反转镜头纵轴
 UI.Menu.Settings.OtherName.InvertGamepad	反转手柄纵轴
 UI.Menu.Settings.OtherName.InvertMouse	反转鼠标纵轴
 UI.Menu.Settings.OtherName.Language	文本语言

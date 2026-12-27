@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import re
+import unicodedata
 from pathlib import Path
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -31,6 +32,55 @@ def cues(text):
         require(body and all(line.strip() for line in body), 'Empty subtitle cue: ' + number)
         result.append((number, timecode, [controls.findall(line) for line in body]))
     return result
+
+def text_units(text):
+    # An editorial budget, not measured pixels. Count punctuation and names,
+    # not formatting tags. Treat ambiguous-width symbols as full width.
+    plain = re.sub(r'<[^>]+>', '', text)
+    return sum(1 if unicodedata.east_asian_width(c) in 'FWA' else 0.5 for c in plain)
+
+def seconds(stamp):
+    h, m, s, ms = map(int, re.split('[:,]', stamp))
+    return h * 3600 + m * 60 + s + ms / 1000
+
+def check_readability(key, text):
+    timed = bounded = 0
+    if ' --> ' in text:
+        for block in text.split(r'\n\n'):
+            number, clock, *body = block.split(r'\n')
+            start, stop = map(seconds, clock.split(' --> '))
+            widths = [text_units(line) for line in body]
+            label = key + ' #' + number
+            require(all(0 < w <= 16 for w in widths), 'Caption width: ' + label)
+            require(sum(widths) <= 8 * (stop - start) + 1e-6, 'Caption speed: ' + label)
+            timed += 1
+    elif '<split=' in text:
+        # The final segment has no end time. Do not guess it from another take.
+        start = 0.0
+        parts = re.split(r'<split=([0-9.]+)>', text)
+        for part, end in zip(parts[::2], parts[1::2]):
+            stop = float(end)
+            require(stop >= start, 'Non-monotonic split: ' + key)
+            if part.strip():
+                require(text_units(part) <= 8 * (stop - start) + 1e-6, 'Split speed: ' + key)
+                bounded += 1
+            start = stop
+    return timed, bounded
+
+def check_prompt(key, source, text):
+    if key.startswith('UI.ControlsInfo.'):
+        require(text_units(text) <= 8, 'Control label width: ' + key)
+        if '(Hold)' in source:
+            require('长按' in text or '按住' in text, 'Missing hold instruction: ' + key)
+    if '<Key>' in source:
+        require(re.search('[一-龥]', text), 'Missing key prompt: ' + key)
+    for token in re.findall(r'(?i)\bhold\s+(<InputActions/[^>]+>)', source):
+        require(re.search(r'(?:按住|长按)\s*' + re.escape(token), text), 'Missing hold instruction: ' + key)
+    if '<InputActions/UI/WeaponSelector>' in source:
+        require(re.search(r'(?:按住|长按)\s*<InputActions/UI/WeaponSelector>', text),
+                'Missing weapon wheel hold: ' + key)
+    if 'Notification_HowKillShabnak' in key and key.endswith('.Description'):
+        require('射弹模式' in text, 'Missing projectile mode: ' + key)
 
 def check_credits(key, value, delta):
     # Only translate job titles and headings, never contributor names or handles.
@@ -177,6 +227,7 @@ def check_coverage(table, key, value, delta):
     # dialogue-table rows (including weather projections) require a delta.
     require(key in delta, 'Missing dialogue or observation: ' + key)
 
+pending = []
 for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     file = Path(__file__).resolve().parents[1] / 'translations' / (table + '.tsv')
     header, *rows = file.read_text(encoding='utf-8').splitlines()
@@ -205,6 +256,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 other = 'Dialogs2.Citizens.Citizens_Man_AndreyDead.' + key.rsplit('.', 1)[1]
                 if other in delta:
                     require(text == delta[other], 'Inconsistent tavern dialogue: ' + key)
+    n_cues = n_parts = 0
     subtitle_keys = set()
     lines = raw.decode('utf-8-sig').split('\r\n')
     for i, line in enumerate(lines):
@@ -228,8 +280,19 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 require(segments(value) == segments(zh), 'Subtitle segment mismatch: ' + key)
             if ' --> ' in value or key.startswith('Videos.'):
                 require(cues(value) == cues(zh), 'Cue mismatch: ' + key)
+            require(zh != value, 'Untranslated row: ' + key)
+            require(zh == zh.strip() and not re.search(r'[\x00-\x1f\x7f-\x9f\u200b-\u200f\ufeff\ufffd]', zh),
+                    'Unexpected whitespace or invisible character: ' + key)
+            if table == 'English':
+                check_prompt(key, value, zh)
+            if table == 'English_Subtitles':
+                timed, bounded = check_readability(key, zh)
+                n_cues += timed
+                n_parts += bounded
             lines[i] = '{' + key + '} ' + zh
     if table == 'English_Subtitles':
+        require((n_cues, n_parts) == (494, 129), 'Unexpected timed subtitle count')
+        print('Readability checked:', n_cues, 'cues and', n_parts, 'bounded split segments')
         print('Subtitle keys covered (excluding blanks and <empty>):', len(subtitle_keys))
     require(not delta, 'Missing keys: ' + ', '.join(delta))
     if table == 'English_Dialogs':
@@ -237,7 +300,12 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))
     if args.update:
-        file.write_bytes(('\n'.join([source_hash + '\t' + actual] + rows) + '\n').encode('utf-8'))
+        pending.append((file, ('\n'.join([source_hash + '\t' + actual] + rows) + '\n').encode('utf-8')))
     else:
         require(actual == target_hash, 'Output mismatch: ' + table)
     print(table, len(rows), actual)
+
+# Do not change any headers if a later table fails validation.
+for file, content in pending:
+    if content != file.read_bytes():
+        file.write_bytes(content)
