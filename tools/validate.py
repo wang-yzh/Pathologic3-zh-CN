@@ -51,6 +51,7 @@ def check_coverage(table, key, value, delta):
         require(key not in delta, 'Modified piano number sequence: ' + key)
         return
     if key.startswith(('Dialogs2.Citizens.', 'Dialogs2.Technical.', 'Dialogs2.MindPalace.',
+                       'Dialogs2.Decrees.', 'Clouds2.Decrees.',
                        'Clouds2.FlavorNew.', 'Clouds2.Characters.', 'Clouds2.Days.',
                        'Clouds2.Hospital.', 'Clouds2.Flavor.', 'Clouds2.GateTags.',
                        'Clouds2.Technical.', 'Clouds2.Tags_Note_Default.')):
