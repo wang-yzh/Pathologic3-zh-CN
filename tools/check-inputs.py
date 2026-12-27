@@ -105,6 +105,33 @@ def check_casebook(actions, interactions):
             raise ValueError('Unexpected symptom binding: ' + key)
 
 
+def check_travel(actions):
+    # The reset hint uses the same gamepad face button as Submit, not the
+    # separate action that starts a day or confirms a dialog.
+    expected = {
+        'Hints/MindQuestResetHint': ('<Mouse>/leftButton', 'buttonSouth'),
+        'UI/SelectorLeft': ('z', 'leftShoulder'),
+        'UI/SelectorRIght': ('c', 'rightShoulder'),  # spelling in the input map
+        'UI/Zoom': ('<Mouse>/scroll', 'rightStick'),
+        'UI/UINavigationScrollMode': ('', 'leftStickPress'),
+        'UI/MindWindowStartDay': ('space', 'buttonWest'),
+        'UI/ConfirmDialog': ('space', 'buttonWest'),
+        'UI/TimeSkipMoveLeft': ('a leftArrow', 'dpad/left leftStick/left'),
+        'UI/TimeSkipMoveRight': ('d rightArrow', 'dpad/right leftStick/right'),
+        'UI/TimeSkip': ('space', 'buttonWest'),
+        'Map/AddOrRemovePointHint': ('<Mouse>/leftButton', 'buttonSouth'),
+        'Map/RemoveLastPoint': ('backspace', 'rightShoulder'),
+        'Map/RemoveAllPoints': ('z', 'buttonNorth'),
+        'Map/StartNavigation': ('space', 'buttonWest'),
+    }
+    for key, (desktop, gamepad) in expected.items():
+        paths = {p if p.startswith('<') else '<Keyboard>/' + p for p in desktop.split()}
+        paths.update('<Gamepad>/' + p for p in gamepad.split())
+        if actions.get(key) != paths:
+            raise ValueError('Unexpected travel binding: ' + key)
+    return len(expected)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('game', type=Path)
@@ -117,6 +144,7 @@ def main():
     mapping = InputMap(args.game)
     actions = mapping.read()
     check_casebook(actions, mapping.interactions)
+    print('Travel bindings checked:', check_travel(actions))
     print('Symptom controls: left/right click; controller press/hold')
     unique, total, gamepad, no_default = audit(actions, labels)
     print('Defined action references:', total, 'distinct:', unique)

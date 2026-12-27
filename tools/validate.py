@@ -344,6 +344,46 @@ def check_action_labels(delta):
             'Diagnosis result confused with submission: UI.Tablet.ConclusionShort.Survived')
     print('Paired action and chart labels:', len(links))
 
+def check_travel(labels):
+    # The stock help contradicts this build's pointer handling and input map.
+    # Selecting an endpoint toggles a flag. Starting the day applies it.
+    key = 'UI.MindWindow.MindTooltip.Description'
+    help_text = labels[key]
+    require('鼠标左键' in help_text and '右键' not in help_text and 'RMB' not in help_text
+            and '变红' in help_text and '取消重置' in help_text, 'Reset help mismatch: ' + key)
+    for suffix, text in [('ResetPlace.ResetQuest', '<Key> 标记重置'),
+                         ('ResetPlace.RevertQuest', '<Key> 取消重置'),
+                         ('Buttons.LeftDay', '前一天'), ('Buttons.RightDay', '后一天'),
+                         ('Buttons.StartDay', '开始这一天')]:
+        key = 'UI.MindWindow.' + suffix
+        require(labels[key] == text, 'Day control mismatch: ' + key)
+    key = 'UI.MindWindow.Buttons.StartDayWithHint'
+    require(labels[key].endswith(labels['UI.MindWindow.Buttons.StartDay']), 'Day prompt mismatch: ' + key)
+    key = 'UI.TimeSkip.Buttons.TimeSkip'
+    require(labels[key].endswith(labels['UI.Interact.TimeSkip']) and '跳过时间' in labels[key],
+            'Time skip mismatch: ' + key)
+    tutorial = 'Notifications.Tutorial.Notification_'
+    for suffix, words in [
+        ('QuestResetTutorial', ('开始这一天之前', '标记重置')),
+        ('QuestResetTutorial_Special', ('齿轮', '变红', '这一天开始', '第四天', '遗物')),
+        ('MapAddPointTutorial', ('添加途经点', '再选一次路线终点', '撤掉最后一段路')),
+        ('MapRemoveNavigationTutorial', (labels['UI.ControlsInfo.MapRemoveLastPoint'],
+                                         labels['UI.ControlsInfo.MapRemoveAllPoints'])),
+        ('MapStartNavigationTutorial', (labels['UI.ControlsInfo.MapStartNavigation'],)),
+        ('ClockItemsInventory', ('遗物', '消耗品不能带到别的日子', '时钟')),
+        ('AmalgamUsage', ('汞齐', '读取存档')),
+    ]:
+        key = tutorial + suffix + '.Description'
+        require(all(word in labels[key] for word in words), 'Travel tutorial mismatch: ' + key)
+    # Day4_2 uses a different field order and isn't in the 12 main definitions.
+    for day, number in enumerate('一 二 三 四 五 六 七 八 九 十 十一 十二'.split(), 1):
+        prefix = 'Days.Day' + str(day)
+        for suffix, ending in [('.Name', ''), ('.Name_StartDay', '，')]:
+            key = prefix + suffix
+            require(labels[key] == '第' + number + '天' + ending, 'Chapter day mismatch: ' + key)
+    print('Travel: 12 chapter pairs, 7 tutorials and separate reset/undo prompts')
+
+
 def check_casebook(labels):
     # The keyboard and controller share these legends. Only discarding on
     # the controller requires a Hold; do not add it to the mouse legend.
@@ -825,6 +865,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_dossiers(dossiers, base_labels)
         check_action_labels(base_labels)
         check_casebook(base_labels)
+        check_travel(base_labels)
         check_command_labels(base_labels)
         check_inventory(base_labels)
         check_samples(base_labels)

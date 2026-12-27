@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	77840f46c5322959122b42387a1ff7fde286a8578d126910e4d0382cbbf5c64c
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	cb3eb7370dab4d407f232a31896d915e6e2f2026581501febe785bbef4ba71d6
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -288,13 +288,13 @@ CraftRecipes.Tvirin_CraftRecipe.Name	特维尔酒
 Days.Capital.Description	此时此刻
 Days.Capital.Name_StartDay	首都。
 Days.Capital.Name	首都
-Days.Day1.Description	此时，灾祸尚可阻止。
+Days.Day1.Description	灾祸还来得及阻止。
 Days.Day1.Name_StartDay	第一天，
 Days.Day1.Name	第一天
 Days.Day10.Description	医院关门了。
 Days.Day10.Name_StartDay	第十天，
 Days.Day10.Name	第十天
-Days.Day11.Description	死亡学的若干论点得到了实践的验证。
+Days.Day11.Description	死亡学的几个论点在实践中得到了印证。
 Days.Day11.Name_StartDay	第十一天，
 Days.Day11.Name	第十一天
 Days.Day12.Description	换个角度看，这也许是第一天。
@@ -303,28 +303,28 @@ Days.Day12.Name	第十二天
 Days.Day2.Description	学士两度惊动了大地。
 Days.Day2.Name_StartDay	第二天，
 Days.Day2.Name	第二天
-Days.Day3.Description	钟声响起。
+Days.Day3.Description	警钟敲响。
 Days.Day3.Name_StartDay	第三天，
 Days.Day3.Name	第三天
-Days.Day4.Description	这一天结束得比哪一天都突然。
+Days.Day4.Description	这一天比其他日子结束得更突然。
 Days.Day4.Name_StartDay	第四天，
 Days.Day4.Name	第四天
 Days.Day4_2.Description	第四天，
 Days.Day4_2.Name_StartDay	剧院的新演出季就此开幕。
 Days.Day4_2.Name	第四天
-Days.Day5.Description	学士将抓住最后一根可能引他找到西蒙·凯恩的线。
+Days.Day5.Description	学士将抓住最后一条线索，或许能借此找到西蒙·凯恩。
 Days.Day5.Name_StartDay	第五天，
 Days.Day5.Name	第五天
 Days.Day6.Description	一切尚未结束。
 Days.Day6.Name_StartDay	第六天，
 Days.Day6.Name	第六天
-Days.Day7.Description	学士将想起他所亲近的人。
+Days.Day7.Description	学士将想起与自己亲近的人。
 Days.Day7.Name_StartDay	第七天，
 Days.Day7.Name	第七天
 Days.Day8.Description	学士误以为这是个好日子。
 Days.Day8.Name_StartDay	第八天，
 Days.Day8.Name	第八天
-Days.Day9.Description	学士履行了自己的本职。
+Days.Day9.Description	学士履行了医生的本分。
 Days.Day9.Name_StartDay	第九天，
 Days.Day9.Name	第九天
 Diagnoses.Bonkovskiy.Description	邦科夫斯基医生曾详述此病。病势凶险，极易传染。虽偶有大规模流行，却仅见于热带，即气候炎热潮湿的地区。帝国境内病例极少，患者多为南下朝圣的信徒，或是与热带诸国有贸易往来的商人。病毒迅速侵袭肺部，使人呼吸困难，继而侵袭心肌。病至此期，几乎无药可医。\n\n易患人群：前往热带诸国的朝圣者、商人和旅客。
@@ -2195,21 +2195,21 @@ Minds2.Days.Day4.Day4_Q1_RescueGrif.Day4_Q1_MM_Weakness.Description	恶棍格里
 Minds2.Days.Day4.Day4_Q1_RescueGrif.Day4_Q1_MM_Weakness.Name	当贼的名声
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_AbandonedTown.Description	我为这座小镇惋惜，可它注定要灭亡。我毕生的事业比我自己更重要，更不用说草原上这么个小小的聚落。
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_AbandonedTown.Name	小镇是座陷阱
-Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_DeadBodies.Description	该死！车厢里装满了死于瘟疫的尸体。这是圈套！出去，快出去！
+Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_DeadBodies.Description	该死，满车厢都是死于瘟疫的人！这是个圈套！快出去，出去！
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_DeadBodies.Name	恶臭
-Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_End.Description	几个小小的巡逻员竟敢抓我，把我关进牢里。等着瞧吧，我总能出去的！
+Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_End.Description	区区几个巡逻员，竟敢抓住我，把我扔进牢里。等着瞧，我总有出去的时候！
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_End.Name	还没完呢
-Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Impossible.Description	从一开始就不可能逃出去。不过我躲开了他们布下的陷阱，倒让本地人高看了我一眼。
+Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Impossible.Description	出逃从一开始就不可能成功。好在我没落入圈套，倒叫镇上的人高看了一眼。
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Impossible.Name	烈火中的列车
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Jebroa.Description	……我要是敢逃，就会像耗子一样被捉住，关进笼子。还是说，其实有办法？
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Jebroa.Name	或者像只小旱獭
-Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_NeedfulTrain.Description	我已经看见铁轨上的列车了，随时可以发车。恶棍格里夫没骗我！
+Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_NeedfulTrain.Description	看见了，列车就在铁轨上，随时可以发车。恶棍格里夫果然没骗我！
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_NeedfulTrain.Name	交易
-Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Prison.Description	看来今晚得在牢里过夜了。好吧，明天他们就会知道自己招惹了谁！
+Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Prison.Description	出逃失败，看来今晚得在牢里过夜。也罢，明天他们就会知道自己招惹了谁！
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Prison.Name	没人会来
-Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Protectors.Description	民兵就埋伏在附近，只等我一脚踏进车厢，便要把我捆起来。或许能先找到他们，叫他们相信我是清白的？
+Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Protectors.Description	巡逻员正埋伏在附近。我一踏进车厢，他们就会把我捆起来。要不先找到他们，设法证明我的清白？
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Protectors.Name	小镇卫士
-Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Station.Description	出逃的一切都准备妥当了。赶到车站，我还来得及跳上最后一节车厢。
+Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Station.Description	出逃的准备都做好了。现在赶到火车站，还来得及跳上最后一节车厢。
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_Station.Name	拿我的王国换一匹马
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_WrongWay.Description	不，这条路出不了镇。我当时怎么想的？想跟自己耍心眼？
 Minds2.Days.Day4.Day4_Q2_Escape.Day4_Q2_MM_WrongWay.Name	再试一次
@@ -2255,25 +2255,25 @@ Minds2.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_MM_Patient.Description	布�
 Minds2.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_MM_Patient.Name	幸存者
 Minds2.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_MM_StrangeHouse.Description	要么是有个孩子不见了，要么是我受骗上当，掺和进了一场蠢游戏。得去那座门会忽现忽隐的房子周围找找。
 Minds2.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_MM_StrangeHouse.Name	一潭浑水
-Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_BadBegining.Description	我再也出不去了。先是叫他们困在这该死的镇子里，如今又困在一间牢房里。
+Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_BadBegining.Description	我再也出不去了。他们先把我困在这该死的镇上，如今又把我锁进了牢房。
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_BadBegining.Name	开端的终结
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Escape.Description	斯坦尼斯拉夫·鲁宾医生也许知道些西蒙·凯恩生前身后的事。要是能见到他就好了……
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Escape.Name	最后一条线索
-Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_FirstMindPalace.Description	真不该把时间浪费在瞻前顾后上。全完了。想做的事，我一件也没做成。
+Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_FirstMindPalace.Description	早知如此，何必浪费时间去回想。全完了。我想做的事，一件也没做成。
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_FirstMindPalace.Name	黑暗
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Freedom.Description	街区已染疫。人们把自己关在市政厅里，可疫雾已经渗进来了。想办法，丹科夫斯基！快想！
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Freedom.Name	虚假的自由
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Outdoor.Description	我获准出门，去为一群忘恩负义的人卖命了。啊，这才是自由的乐趣！
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Outdoor.Name	命运在我手中
-Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Prototype.Description	这台试验装置能驱散疫雾！只要清理干净会议厅，他们就放我出去。总不至于比停尸房还糟吧？
+Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Prototype.Description	原型机能驱散疫雾！只要把会议厅里的疫雾清干净，他们就肯放我出去。总不至于比停尸房还糟吧？
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_Prototype.Name	原型机
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_VladJr.Description	我让权力落在了不配掌权的人手里。后果有目共睹。
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_1_MM_VladJr.Name	小弗拉德
-Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_Chicanery.Description	要让医护员解除街区封锁，就得点起五堆篝火。不是三堆，不是四堆。五堆。
+Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_Chicanery.Description	要让医护员解除街区封锁，得点燃五堆篝火。不是三堆，不是四堆。五堆。
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_Chicanery.Name	死抠条文
-Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_GatesOpen.Description	穿越这片恐怖之地的路已畅通无阻，市政厅里的人也得救了。至少今天如此。
+Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_GatesOpen.Description	穿过这片人间地狱的路总算通了，市政厅里的人也有救了。至少今天有救了。
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_GatesOpen.Name	高墙已倒
-Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_ItsATrap.Description	染疫的街区一旦陷入黑暗，就会被判定无可救药。按照奥尔吉姆斯基的法令，里面的人一律算作死人。
+Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_ItsATrap.Description	疫区一旦没了火光，就会被判定为无可救药。按奥尔吉姆斯基的法令，里面的人一律视为已死。
 Minds2.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_2_MM_ItsATrap.Name	身陷囹圄
 Minds2.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_MM_NoBell.Description	铃铛丢了。我没法召来老鼠先知。
 Minds2.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_MM_NoBell.Name	仪式
@@ -3497,9 +3497,9 @@ Minds2.Days.KeyNodes.KeyNode_DangerousPolyhedron.Description	我不知道多面�
 Minds2.Days.KeyNodes.KeyNode_DangerousPolyhedron.Name	达摩克利斯之剑
 Minds2.Days.KeyNodes.KeyNode_EmptyStillwater.Description	静水居已经空了许多年
 Minds2.Days.KeyNodes.KeyNode_EmptyStillwater.Name	废弃的天文台
-Minds2.Days.KeyNodes.KeyNode_EscapeFail.Description	出逃失败了。眼下的情形，根本不可能逃出镇子
+Minds2.Days.KeyNodes.KeyNode_EscapeFail.Description	出逃失败。照眼下的情形，我根本逃不出这座镇子
 Minds2.Days.KeyNodes.KeyNode_EscapeFail.Name	隔离
-Minds2.Days.KeyNodes.KeyNode_EscapeProcess.Description	等我把所需的东西备齐，第二天就能出逃
+Minds2.Days.KeyNodes.KeyNode_EscapeProcess.Description	备齐出逃所需的一切，隔天我就能动身
 Minds2.Days.KeyNodes.KeyNode_EscapeProcess.Name	归途
 Minds2.Days.KeyNodes.KeyNode_EvaIsAlwaysDead.Description	过去的伊娃已经死了
 Minds2.Days.KeyNodes.KeyNode_EvaIsAlwaysDead.Name	时间之外
@@ -4011,11 +4011,11 @@ Notifications.Days.Day10.Day10_Q11_EvaOnTheStairs.Day10_Q11_Hint_NoEva.Descripti
 Notifications.Days.Day12.Day12_Q13_BullAtThePolyhedron.Day12_Q13_Hint_BullHint.Description	衣袋里的纸牛在颤动。
 Notifications.Days.Day2.Day2_Q4_Hint_NoBox.Description	我把伊西多尔的包裹留在了他的书房里。心里一阵莫名的怅惘。
 Notifications.Days.Day2.Day2_Q4_Hint_NoExit.Description	我没从伊西多尔的书房里拿走那个带蝴蝶的包裹。恐怕不会再有机会了。
-Notifications.Days.Day3.Day3_Q8_FindHospital.Day3_Q8_Hint_SecondDayIsOpen.Description	现在，关于过去，我能讲得更多了。
+Notifications.Days.Day3.Day3_Q8_FindHospital.Day3_Q8_Hint_SecondDayIsOpen.Description	关于过去的事，我现在可以多讲一些了。
 Notifications.Days.Day3.Day3_Q8_FindHospital.Day3_Q8_Hint_SecondDayIsOpen.Name	第二天已解锁
 Notifications.Days.Day4.Day4_Q2_Escape.Day4_Q2_Hint_EndOfDay.Description	过去没有改变。学士企图逃出小镇，被巡逻员扣下。今晚他会在牢里过夜。
 Notifications.Days.Day4.Day4_Q2_Escape.Day4_Q2_Hint_EndOfDay.Name	再无他事
-Notifications.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_Hint_FreeToGo.Description	疫病肆虐的脊梁区燃起了篝火。出去的路通了。
+Notifications.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_Hint_FreeToGo.Description	脊梁区虽已染疫，篝火却烧起来了。出口已经打通。
 Notifications.Days.Day5.Day5_Q1_Hint_Fire_1.Description	再点一堆篝火，就能回医护员那儿了。
 Notifications.Days.Day5.Day5_Q1_Hint_Fire_2.Description	再点两堆篝火就行。
 Notifications.Days.Day5.Day5_Q1_Hint_Fire_3.Description	还剩三堆篝火。
@@ -4025,7 +4025,7 @@ Notifications.Days.Day5.Day5_Q1_Hint_Fire_NoMatches.Description	去市政厅，�
 Notifications.Days.Day5.Day5_Q1_Hint_PlagueAdministration.Description	外面危险。得从柜台上拿走防疫原型机。
 Notifications.Days.Day5.Day5_Q1_Hint_PlagueNotCleaned.Description	我得用原型机驱散疫雾。
 Notifications.Days.Day9.Day9_Q15_SimonMoth.Day9_Q15_Hint_Box.Description	伊西多尔书房里的那只盒子变热了。
-Notifications.Days.Day9.Day9_Q15_SimonMoth.Day9_Q15_Hint_FirstDayIsOpen.Description	现在，关于过去，我能讲得更多了。
+Notifications.Days.Day9.Day9_Q15_SimonMoth.Day9_Q15_Hint_FirstDayIsOpen.Description	关于过去的事，我现在可以多讲一些了。
 Notifications.Days.Day9.Day9_Q15_SimonMoth.Day9_Q15_Hint_FirstDayIsOpen.Name	第一天已解锁
 Notifications.EnableStaffCommand.Name	新法令可用：<command>
 Notifications.EndDay.Name	结束这一天
@@ -4034,7 +4034,7 @@ Notifications.GameHint.Hint_Concentration_Notification.Description	按住 <Input
 Notifications.GameHint.Hint_DancerOsmotr_Notification.Description	为舞者诊断
 Notifications.GameHint.Hint_DancerOsmotr_Notification.Name	为舞者诊断
 Notifications.GameHint.Hint_FirstMM_Notification.Description	按 <InputActions/UI/Mind> 打开思维导图，查看当前目标。
-Notifications.GameHint.Hint_Late_Notification.Description	回到出发时所在的静水居，使用二楼的钟。
+Notifications.GameHint.Hint_Late_Notification.Description	回到最初出发的静水居，使用二楼的时钟。
 Notifications.GameHint.Hint_Osmotr_Notification.Description	按 <InputActions/UI/Tablet> 打开病历簿，勾选查出的症状。
 Notifications.GameHint.Hint_Patients_Notification.Description	这些是你的病人。交谈时选择为他们查体，留意身体上任何异常的迹象。
 Notifications.GameHint.Hint_Staff_Notification.Description	在办公桌旁按 <InputActions/Interact/DefaultInteract> 打开应急指挥部菜单，在那里颁布法令。
@@ -4044,15 +4044,15 @@ Notifications.HintNeedAProbe.Description	需要一份样本。
 Notifications.HintOpenMM.Description	<InputActions/UI/Mind> 打开思维导图
 Notifications.HintOpenMap.Description	<InputActions/UI/Map> 小镇地图
 Notifications.HintOpenMap.Name	打开地图
-Notifications.Map.Map_Drop_Block_Notification.Description	这个街区不安全，得步行穿过。
+Notifications.Map.Map_Drop_Block_Notification.Description	这里不安全，无法直接通行，得步行穿过街区。
 Notifications.Map.Map_Drop_Block_Notification.Name	此地危险
-Notifications.Map.Map_Drop_Infection_Notification.Description	这个街区已经染疫，只能步行穿过。
+Notifications.Map.Map_Drop_Infection_Notification.Description	街区已染疫，无法直接通行，得步行穿过。
 Notifications.Map.Map_Drop_Infection_Notification.Name	空气中有疫病
-Notifications.Map.Map_Drop_Infection_Shabnak_Notification.Description	这个街区只能步行穿过。她正在这里吞噬活人。
+Notifications.Map.Map_Drop_Infection_Shabnak_Notification.Description	这个街区得步行穿过。她就在这里，正吞吃活人。
 Notifications.Map.Map_Drop_Infection_Shabnak_Notification.Name	她在这里
-Notifications.Map.Map_EndDay_Notification.Description	这一天即将结束，暂时无法使用。
+Notifications.Map.Map_EndDay_Notification.Description	当天结束时无法使用地图。
 Notifications.Map.Map_EndDay_Notification.Name	已关闭
-Notifications.Notification_EnableTimeTravel.Description	今天，镇上所有的钟都能用来穿梭时间了。
+Notifications.Notification_EnableTimeTravel.Description	今天已能借镇上的任意一座时钟穿梭时间。
 Notifications.Notification_EndDay.Description	一幕戏就此上演。
 Notifications.Notification_EndDay.Name	这一天结束了。
 Notifications.Notification_FatefulDecision.Description	我的决定在未来激起了回响。
@@ -4064,9 +4064,9 @@ Notifications.Notification_Hospital_AllDiagnosisWrong.Description	可惜有人�
 Notifications.Notification_Hospital_AllDiagnosisWrong.Name	诊断有误
 Notifications.Notification_Hospital_NotAllDiagnosis.Description	今天还有病人没下诊断，暂时拿不到疫苗。打开病历簿，查查谁的病历还没盖章。
 Notifications.Notification_Hospital_NotAllDiagnosis.Name	诊断尚未完成
-Notifications.Notification_MindMapDaysTutorial.Description	每天都有新的难题，有时不同的思绪也会交汇。
+Notifications.Notification_MindMapDaysTutorial.Description	每天都有各自的难题，不同日子的思绪有时也会交汇。
 Notifications.Notification_MindMapDaysTutorial.Name	思维导图
-Notifications.Notification_MindMapTutorial.Description	每个节点都是全貌的一部分。你可以在这里查看当前目标。
+Notifications.Notification_MindMapTutorial.Description	每个节点都是全局的一部分。这里也列出了你当前的目标。
 Notifications.Notification_MindMapTutorial.Name	思维导图
 Notifications.Notification_OpenInventory.Description	按 <InputActions/UI/Inventory> 打开背包。
 Notifications.Notification_OpenTablet.Description	按 <InputActions/UI/Tablet> 打开病历簿，选择病名。
@@ -4102,11 +4102,11 @@ Notifications.Tutorial.Matches.Notification_LightAFire.Description	按 <InputAct
 Notifications.Tutorial.Matches.Notification_PlaceTheMatch.Description	要生火，先按 <InputActions/UI/Inventory> 打开背包，把火柴放进衣袋。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Description	按 <InputActions/UI/Mind> 查看思维导图。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Name	按 <InputActions/UI/Mind> 查看思维导图。
-Notifications.Tutorial.Notification_AmalgamMeter.Description	回忆过去需要汞齐。
+Notifications.Tutorial.Notification_AmalgamMeter.Description	要回忆过去，就得消耗汞齐。
 Notifications.Tutorial.Notification_AmalgamMeter.Name	汞齐
 Notifications.Tutorial.Notification_AmalgamSources.Description	打碎镜子就能得到汞齐……另外还有一两种办法。
 Notifications.Tutorial.Notification_AmalgamSources.Name	汞齐
-Notifications.Tutorial.Notification_AmalgamUsage.Description	不论是回到学士的过去，还是回到玩家的过去，都要消耗汞齐。读取存档也得付出代价。
+Notifications.Tutorial.Notification_AmalgamUsage.Description	回到学士的过去要消耗汞齐，回到玩家自己的过去也一样。就连读取存档，也得用汞齐来换。
 Notifications.Tutorial.Notification_AmalgamUsage.Name	汞齐
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Description	有些物件能派上用场。按住 <InputActions/Weapon/Tags> 进入专注模式，就能轻易发现它们。
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Name	凝神细看
@@ -4132,9 +4132,9 @@ Notifications.Tutorial.Notification_CasebookPatientsTutorial.Description	这里�
 Notifications.Tutorial.Notification_CasebookPatientsTutorial.Name	病历簿
 Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Description	在病历簿里勾选症状后，就能向病人追问。拿不准的先勾上，问清后再划去。默认操作：鼠标左键勾选、右键划去；手柄轻按勾选、长按同一键划去。
 Notifications.Tutorial.Notification_CasebookSymptomsTutorial.Name	勾选症状
-Notifications.Tutorial.Notification_ClockItemsInventory.Description	重要的东西我总记得住，我叫它们“遗物”。可衣袋里的小东西就难说了。<i>消耗品不能带到别的日子。哪天捡到的，回到哪天就能从钟里取回。</i>
+Notifications.Tutorial.Notification_ClockItemsInventory.Description	要紧的东西，也就是遗物，我总记得住。那些零碎物件却容易忘。<i>消耗品不能带到别的日子。在哪天捡到的，就得回到哪天，从时钟里取回。</i>
 Notifications.Tutorial.Notification_ClockItemsInventory.Name	纷乱的思绪
-Notifications.Tutorial.Notification_ClockItemsTrigger.Description	换到另一天时，消耗品会留在钟里。只有回到找到它们的那一天，才能取回。
+Notifications.Tutorial.Notification_ClockItemsTrigger.Description	换到另一天，消耗品就会留在时钟里。要取回它们，得回到当初找到它们的那一天。
 Notifications.Tutorial.Notification_ClockItemsTrigger.Name	记忆
 Notifications.Tutorial.Notification_CraftListTutorial.Description	配错了，放进去的原料就全白费了。最好先按 <InputActions/UI/CraftRecipes> 查看全部配方。
 Notifications.Tutorial.Notification_CraftListTutorial.Name	配制药物
@@ -4142,7 +4142,7 @@ Notifications.Tutorial.Notification_CraftSlotsTutorial.Description	我可以用�
 Notifications.Tutorial.Notification_CraftSlotsTutorial.Name	配制药物
 Notifications.Tutorial.Notification_CraftStationTutorial.Description	药店都关了门，存药也所剩无几。好在有这套设备，我需要的东西几乎都能自己配。
 Notifications.Tutorial.Notification_CraftStationTutorial.Name	新配方
-Notifications.Tutorial.Notification_DeviateFromThePath.Description	我也可以拐进另一道拱门。不过那就得按 <InputActions/Map/RemoveAllPoints> 清空路线，重新规划。危险的街区也得再亲自走一遍。
+Notifications.Tutorial.Notification_DeviateFromThePath.Description	我也可以走别的拱门。不过一旦偏离路线，就得按 <InputActions/Map/RemoveAllPoints> 清空路线，重新规划。遇上危险街区，还得再走一遍。
 Notifications.Tutorial.Notification_DeviateFromThePath.Name	不安的小镇
 Notifications.Tutorial.Notification_DialogMetabolismTutorial.Description	过于淡漠或躁狂时，我很难与人交谈。得先稳住心神。
 Notifications.Tutorial.Notification_DialogMetabolismTutorial.Name	可怕的极端
@@ -4164,7 +4164,7 @@ Notifications.Tutorial.Notification_FastTravelTimeTutorial.Description	赶路要
 Notifications.Tutorial.Notification_FastTravelTimeTutorial.Name	穿行小镇
 Notifications.Tutorial.Notification_FindProbe.Description	这里有一处疫源，我得找到它。声音越响，离它就越近。
 Notifications.Tutorial.Notification_FindProbe.Name	疫源
-Notifications.Tutorial.Notification_FollowThePath.Description	按 <InputActions/UI/Map> 查看路线。只要穿过指定的拱门，不偏离路线，余下的路就能平安走完。
+Notifications.Tutorial.Notification_FollowThePath.Description	按 <InputActions/UI/Map> 查看路线。只要照着路线穿过对应的拱门，剩下的路就能平安走完。
 Notifications.Tutorial.Notification_FollowThePath.Name	不安的小镇
 Notifications.Tutorial.Notification_GunBasicsTutorial.Description	最好还是按 <InputActions/Weapon/Reload> 把子弹装上。不过当地人可不知道枪里有没有子弹。只要按 <InputActions/Weapon/Aim> 瞄准，他们眼里就只剩下黑洞洞的枪口。
 Notifications.Tutorial.Notification_GunBasicsTutorial.Name	凶而无胆
@@ -4186,15 +4186,15 @@ Notifications.Tutorial.Notification_LightBonfiresTutorial.Description	这个街�
 Notifications.Tutorial.Notification_LightBonfiresTutorial.Name	信号篝火
 Notifications.Tutorial.Notification_LootingTutorial.Description	孩子们会给有用的东西做记号。按住 <InputActions/Weapon/Tags> 进入专注模式，就能找到它们。
 Notifications.Tutorial.Notification_LootingTutorial.Name	搜寻与采集
-Notifications.Tutorial.Notification_MapAddPointTutorial.Description	小镇无非是一个接一个的街区。按 <InputActions/Map/AddOrRemovePointHint> 添加或移除途经点，先去哪儿、再去哪儿，由我决定。
+Notifications.Tutorial.Notification_MapAddPointTutorial.Description	小镇由一个个街区连成。按 <InputActions/Map/AddOrRemovePointHint> 添加途经点；再选一次路线终点，就能撤掉最后一段路。先去哪儿、再去哪儿，由我决定。
 Notifications.Tutorial.Notification_MapAddPointTutorial.Name	规划路线
-Notifications.Tutorial.Notification_MapDangerousDistricts.Description	平静的街区很容易通过。地图上用颜色标出的危险街区，我得亲自走过去，步步当心。
+Notifications.Tutorial.Notification_MapDangerousDistricts.Description	平静的街区可以直接通过。地图上用颜色标出的危险街区，我得亲自步行穿过，一步也大意不得。
 Notifications.Tutorial.Notification_MapDangerousDistricts.Name	充满敌意的小镇
-Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Description	改了主意也不迟。按 <InputActions/Map/RemoveLastPoint> 移除末尾途经点，或按 <InputActions/Map/RemoveAllPoints> 清空路线，重新规划。
+Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Description	不必急着走。改了主意，可以按 <InputActions/Map/RemoveLastPoint> 移除末尾途经点，也可以按 <InputActions/Map/RemoveAllPoints> 清空路线，从头规划。
 Notifications.Tutorial.Notification_MapRemoveNavigationTutorial.Name	规划路线
-Notifications.Tutorial.Notification_MapStartNavigationTutorial.Description	也可以按 <InputActions/Map/StartNavigation> 出发，走最短的路线直奔目的地。
+Notifications.Tutorial.Notification_MapStartNavigationTutorial.Description	如果只选目的地，再按 <InputActions/Map/StartNavigation> 出发，我就会沿最短路线直奔那里。
 Notifications.Tutorial.Notification_MapStartNavigationTutorial.Name	规划路线
-Notifications.Tutorial.Notification_MapStepByStepTutorial.Description	我可以逐段规划路线，小心绕开危险街区。
+Notifications.Tutorial.Notification_MapStepByStepTutorial.Description	我也可以逐个添加途经点，绕开沿途的危险街区。
 Notifications.Tutorial.Notification_MapStepByStepTutorial.Name	规划路线
 Notifications.Tutorial.Notification_MedicalAddictionTutorial.Description	存药撑不了多久。每用一次，药效就会减弱。在这里，我能配出比本地的药更强效的制剂。
 Notifications.Tutorial.Notification_MedicalAddictionTutorial.Name	成瘾
@@ -4210,9 +4210,9 @@ Notifications.Tutorial.Notification_MicroscopeTimerTutorial.Description	培养�
 Notifications.Tutorial.Notification_MicroscopeTimerTutorial.Name	微观世界
 Notifications.Tutorial.Notification_MicroscopeZoomTutorial.Description	用 <InputActions/Microscope/Layers> 调节放大倍数，再用 <InputActions/Microscope/TutorialMicroscopeCamera> 在样本里寻找红色细菌。
 Notifications.Tutorial.Notification_MicroscopeZoomTutorial.Name	微观世界
-Notifications.Tutorial.Notification_MindMapDaysTutorial.Description	每天都有新的疑问。有时，不同的思绪也会交汇。
+Notifications.Tutorial.Notification_MindMapDaysTutorial.Description	每一天都有自己的疑问，不同日子的思绪有时也会交汇。
 Notifications.Tutorial.Notification_MindMapDaysTutorial.Name	思维导图
-Notifications.Tutorial.Notification_MindMapTutorial.Description	我对每天发生的事有何看法，得出了什么结论，都记在这里。<i>选择圆环上的日期，就能查看当天的事件。</i>
+Notifications.Tutorial.Notification_MindMapTutorial.Description	每天的所见所思、推断和结论，都在这张图上。<i>选中圆环上的数字，就能查看那一天发生的事。</i>
 Notifications.Tutorial.Notification_MindMapTutorial.Name	思维导图
 Notifications.Tutorial.Notification_MindPalaceTutorial.Description	有时得暂且抽身，把事情从头到尾推想一遍。这样才能拼出全貌。
 Notifications.Tutorial.Notification_MindPalaceTutorial.Name	推理
@@ -4220,7 +4220,7 @@ Notifications.Tutorial.Notification_OpenTablet.Description	按 <InputActions/UI/
 Notifications.Tutorial.Notification_OpenTablet.Name	按 <InputActions/UI/Tablet> 查看病历簿。
 Notifications.Tutorial.Notification_PanicLootTutorial.Description	他们也怕死。投降的敌人不再构成威胁，甚至会任你拿走随身物品。
 Notifications.Tutorial.Notification_PanicLootTutorial.Name	人之常情
-Notifications.Tutorial.Notification_Permadeath.Description	要是死时连一点汞齐都没有，那就真的死了。无论如何都得留一些。
+Notifications.Tutorial.Notification_Permadeath.Description	要是我死时一点汞齐都不剩，那可就真死了，再也回不来。我得随时留些汞齐在手里。
 Notifications.Tutorial.Notification_Permadeath.Name	不容有失
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Description	淡漠会不断加深，人也会越来越无动于衷。要想走快些，就得提高躁狂，抵消淡漠。
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Name	躁狂与淡漠
@@ -4232,12 +4232,12 @@ Notifications.Tutorial.Notification_PropsMetabolismTutorial.Description	按 <Inp
 Notifications.Tutorial.Notification_PropsMetabolismTutorial.Name	物质世界
 Notifications.Tutorial.Notification_PrototypeEmpty.Description	原型机的饱和度一归零，就驱不散疫雾了。得回静水居的黄铜装填台重新装填。旁边箱子里的原料通常够装填一次。
 Notifications.Tutorial.Notification_PrototypeEmpty.Name	原型机饱和度归零
-Notifications.Tutorial.Notification_QuestResetAutomaticTutorial.Description	只有讲完的故事才会写进审讯记录。故事若讲到一半就撂下，只能从头再讲。
+Notifications.Tutorial.Notification_QuestResetAutomaticTutorial.Description	只有讲完的故事才会写进审讯记录。讲到一半就中断的故事，得从头讲起。
 Notifications.Tutorial.Notification_QuestResetAutomaticTutorial.Name	笔胜于剑
-Notifications.Tutorial.Notification_QuestResetTutorial.Description	照我的决定走下去，不论如何都免不了坐牢。我得换个做法。找到思绪链的末端，在开始这一天之前按 <InputActions/Hints/MindQuestResetHint> 改写往事。
-Notifications.Tutorial.Notification_QuestResetTutorial.Name	另一种经过
-Notifications.Tutorial.Notification_QuestResetTutorial_Special.Description	过去的事也能撤销。<i>对准齿轮形节点按 <InputActions/Hints/MindQuestResetHint>。节点变红，表示这一天开始时，通往该节点的整串事件都会被撤销。别人会忘记说过的话，我也会失去在这段故事里得到的遗物。</i>务必撤销第四天那场失败的出逃，否则明天我还会在牢里醒来。
-Notifications.Tutorial.Notification_QuestResetTutorial_Special.Name	另一种说法
+Notifications.Tutorial.Notification_QuestResetTutorial.Description	照先前的做法，我总免不了坐牢。得换个办法。开始这一天之前，找到思绪链的末端节点，按 <InputActions/Hints/MindQuestResetHint> 标记重置。
+Notifications.Tutorial.Notification_QuestResetTutorial.Name	改写往事
+Notifications.Tutorial.Notification_QuestResetTutorial_Special.Description	我能改写过去。<i>对准齿轮形节点按 <InputActions/Hints/MindQuestResetHint>，标记重置。节点变红后，等这一天开始，通往该节点的整串事件才会被撤销。旁人会忘记说过的话，我也会失去这段故事里得到的遗物。</i>我必须重置第四天那次失败的出逃，否则明天醒来还在牢里。
+Notifications.Tutorial.Notification_QuestResetTutorial_Special.Name	改写出逃的结局
 Notifications.Tutorial.Notification_QuickSlotTutorial.Description	把消耗品放进衣袋，就能随手取用。按 <InputActions/Inventory/NextSlot>／<InputActions/Inventory/PrevSlot> 切换快捷栏位，再按 <InputActions/Inventory/UseSelectedSlot> 使用选中的物品。
 Notifications.Tutorial.Notification_QuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_RushTutorial.Description	躁狂高涨，世界便会加速，我的健康也会受损。再过了头，眼前竟会浮现指路的线索。
@@ -4286,8 +4286,8 @@ Notifications.Tutorial.Notification_SuicideTutorial.Description	淡漠已到极�
 Notifications.Tutorial.Notification_SuicideTutorial.Name	终点
 Notifications.Tutorial.Notification_TagsMetabolismTutorial.Description	有些念头会影响你的精神状态。
 Notifications.Tutorial.Notification_TagsMetabolismTutorial.Name	扰人的思绪
-Notifications.Tutorial.Notification_TakeThings.Description	从钟表机芯下方的柜子里取回物品。
-Notifications.Tutorial.Notification_TakeThings.Name	从钟表机芯下方的柜子里取回物品。
+Notifications.Tutorial.Notification_TakeThings.Description	从时钟机芯下方的柜子里取回物品。
+Notifications.Tutorial.Notification_TakeThings.Name	从时钟机芯下方的柜子里取回物品。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	应急指挥部的趋势图上，传染程度或动乱程度一旦越过红线，小镇就没有未来了。想继续往前走，我就得每天设法挽救小镇：颁布有效的法令，或清除疫源。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Name	小镇必须活下去
 Notifications.Tutorial.Notification_UseProbe.Description	这是战胜沙布纳克的关键。按 <InputActions/Interact/DefaultInteract> 把地上的孢子收进原型机。沙布纳克准会来捣乱，可我不能移开视线太久，更不能逃走。
@@ -5011,15 +5011,15 @@ Prologue.Notifications.Logo.Notification_Prologue_Logo_2.Description	为了求�
 Prologue.Notifications.Logo.Notification_Prologue_Logo_3.Description	它像野火一般吞噬了小镇。人类从未见过传染如此之快、致死率如此之高的疾病。而挡在这场空前瘟疫面前的医生，只有我一个。
 Prologue.Notifications.Logo.Notification_Prologue_PostCredits_1.Description	2025 年推出
 Prologue.Notifications.Logo.Notification_Prologue_Suicide.Description	让这镇子、这些人、这场瘟疫统统见鬼去吧。救不回来了。倒不如从头再来。\n\n我不想。
-Prologue.Notifications.Notification_Prologue_Day1.Description	西蒙·凯恩莫名其妙地避而不见学士。
+Prologue.Notifications.Notification_Prologue_Day1.Description	西蒙·凯恩不知为何避着学士，不肯见他。
 Prologue.Notifications.Notification_Prologue_Day1.Name	第一天，
-Prologue.Notifications.Notification_Prologue_Day2.Description	学士惊动了脚下的土地，而且不止一次，足有两次。
+Prologue.Notifications.Notification_Prologue_Day2.Description	学士惊动了脚下的土地，不止一次，而是两次。
 Prologue.Notifications.Notification_Prologue_Day2.Name	第二天，
-Prologue.Notifications.Notification_Prologue_Day3.Description	钟声响起。
+Prologue.Notifications.Notification_Prologue_Day3.Description	警钟敲响。
 Prologue.Notifications.Notification_Prologue_Day3.Name	第三天，
 Prologue.Notifications.Notification_Prologue_Day4.Description	学士被迫以意想不到的手段对抗死亡。
 Prologue.Notifications.Notification_Prologue_Day4.Name	第四天，
-Prologue.Notifications.Notification_Prologue_Day5.Description	学士先是放弃，继而又挺身而出。
+Prologue.Notifications.Notification_Prologue_Day5.Description	学士先是撒手不管，随后又挺身而出。
 Prologue.Notifications.Notification_Prologue_Day5.Name	第五天，
 Prologue.Notifications.Notification_Prologue_Diagnosis_Correct.Description	诊断全部正确。助手们正在制备今天的疫苗，小镇的覆灭将再推迟一天。
 Prologue.Notifications.Notification_Prologue_Diagnosis_Correct.Name	诊断完毕
@@ -5027,7 +5027,7 @@ Prologue.Notifications.Notification_Prologue_Diagnosis_Incorrect.Description	可
 Prologue.Notifications.Notification_Prologue_Diagnosis_Incorrect.Name	诊断完毕
 Prologue.Notifications.Notification_Prologue_Hall.Description	草原小镇覆灭后，学士蒙羞而归。
 Prologue.Notifications.Notification_Prologue_Hall.Name	首都，
-Prologue.Notifications.Notification_Prologue_Steppe.Description	学士告别希望，试图逃离注定覆灭的草原小镇。
+Prologue.Notifications.Notification_Prologue_Steppe.Description	学士不再抱有希望，试图逃出这座注定覆灭的草原小镇。
 Prologue.Notifications.Notification_Prologue_Steppe.Name	第八天，
 Prologue.Notifications.Notification_Prologue_Thanatica.Description	学士决定赌一把，离开首都，前往那座该死的草原小镇。
 Prologue.Notifications.Notification_Prologue_Thanatica.Name	前一天，
@@ -5043,7 +5043,7 @@ Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.De
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Name	左轮手枪
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Description	反抗隔离的暴民想要我的命。我得自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪，按 <InputActions/Weapon/Reload> 装填。
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Name	左轮手枪
-Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Description	地图上无法直接穿过危险街区。得步行穿过街区，找到一道挂着钟、未被封锁的拱门。
+Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Description	不能靠地图直接穿过危险街区。得自己走过去，找一座挂着时钟、没有封锁的拱门。
 Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Name	危险街区
 Prologue.Notifications.Tutorial.Notification_EuthanasiaDoseTutorial_Prologue.Description	注射药物会使刻度条上的指针移动。必须赶在垂死之人心率骤升之前，让指针落进高亮区域。用药过量只会加重痛苦，而我要做的是减轻痛苦。
 Prologue.Notifications.Tutorial.Notification_EuthanasiaDoseTutorial_Prologue.Name	剂量必须恰到好处
@@ -5071,15 +5071,15 @@ Prologue.Notifications.Tutorial.Notification_InspectionTutorial_Prologue.Descrip
 Prologue.Notifications.Tutorial.Notification_InspectionTutorial_Prologue.Name	查体
 Prologue.Notifications.Tutorial.Notification_InvestigationNotOverTutorial_Prologue.Description	按 <InputActions/Weapon/Tags> 仔细查看线索，再找熟悉病人的人问问。
 Prologue.Notifications.Tutorial.Notification_InvestigationNotOverTutorial_Prologue.Name	还没结束
-Prologue.Notifications.Tutorial.Notification_MapTutorial_Prologue.Description	选择要去的街区名称或地图标记，即可规划路线。
+Prologue.Notifications.Tutorial.Notification_MapTutorial_Prologue.Description	选中街区名称或地图标记，规划前往那里的路线。
 Prologue.Notifications.Tutorial.Notification_MapTutorial_Prologue.Name	在镇上行路
-Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Gamepad_Prologue.Description	每天都有大事发生。按 <InputActions/UI/SelectorLeft> 和 <InputActions/UI/SelectorRIght> 选择日期，再按 <InputActions/UI/Submit> 回忆当天的事。
+Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Gamepad_Prologue.Description	每天都有大事发生。用 <InputActions/UI/SelectorLeft> 和 <InputActions/UI/SelectorRIght> 切换日期，按 <InputActions/UI/Submit> 回忆所选那一天的事。
 Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Gamepad_Prologue.Name	思维导图
-Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Prologue.Description	每天都有大事发生。选择日期，回忆当天的事。
+Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Prologue.Description	每天都有大事发生。选中一天，回忆那天发生的事。
 Prologue.Notifications.Tutorial.Notification_MindMapTutorial_Prologue.Name	思维导图
 Prologue.Notifications.Tutorial.Notification_PatientsTutorial_Prologue.Description	先问诊，再查体，把发现的症状逐一勾在病历簿里。
 Prologue.Notifications.Tutorial.Notification_PatientsTutorial_Prologue.Name	医院
-Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Description	学士穿行于不同的日子需要汞齐。为垂死之人施行安乐死或打碎镜子，都能补充汞齐。
+Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Description	学士在不同日子间穿行时会消耗汞齐。打碎镜子或为垂死之人施行安乐死，可以补充汞齐。
 Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Name	汞齐
 Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Description	受到伤害时，健康会下降。涂抹疗伤药膏可以恢复健康。
 Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Name	健康
@@ -5109,9 +5109,9 @@ Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Des
 Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Name	作出诊断
 Prologue.Notifications.Tutorial.Notification_TabletTutorial_Prologue.Description	先勾选疑似症状，再从诊断列表中选择病名。留神，有些症状可能是假象！
 Prologue.Notifications.Tutorial.Notification_TabletTutorial_Prologue.Name	病历簿
-Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Description	讲故事需要时间。汞齐就是时间的化身。每当我试图回忆另一天，就会消耗汞齐。
+Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Description	讲故事要花时间。时间化作了汞齐。每当我试着回忆另一天，就会消耗汞齐。
 Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Name	另一天
-Prologue.Notifications.Tutorial.Notification_TimetravelChooseTutorial_Prologue.Description	新的一天带来新的记忆。选一天，看看发生了什么。
+Prologue.Notifications.Tutorial.Notification_TimetravelChooseTutorial_Prologue.Description	新的一天带来新的记忆。选一天，看看我还记得什么。
 Prologue.Notifications.Tutorial.Notification_TimetravelChooseTutorial_Prologue.Name	另一天
 Prologue.Notifications.Tutorial.Notification_WrongSymptomsTutorial_Prologue.Description	勾错了症状，诊断受到了干扰。按 <InputActions/UI/Tablet> 打开病历簿，划去勾错的症状再试。
 Prologue.Notifications.Tutorial.Notification_WrongSymptomsTutorial_Prologue.Name	再次问诊
@@ -5483,7 +5483,7 @@ QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Water.Descript
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Water.Name	静水居
 QuestMarkers.Days.Day4.Day4_Q1_RescueGrif.Day4_Q1_GrifBase.Description	有人想要格里夫死，可我得让他活着！
 QuestMarkers.Days.Day4.Day4_Q1_RescueGrif.Day4_Q1_GrifBase.Name	格里夫的老巢
-QuestMarkers.Days.Day4.Day4_Q2_Tracks.Day4_Q2_Tracks.Description	恶棍格里夫给想逃出镇的人安排了车。
+QuestMarkers.Days.Day4.Day4_Q2_Tracks.Day4_Q2_Tracks.Description	恶棍格里夫在火车站给想逃出镇子的人安排了一节车厢。
 QuestMarkers.Days.Day4.Day4_Q2_Tracks.Day4_Q2_Tracks.Name	火车站
 QuestMarkers.Days.Day4.Day4_Q3_OdongRevenge.Day4_Q3_Graveyard.Description	墓园里有人被活埋了。得赶在他闷死之前去救他。
 QuestMarkers.Days.Day4.Day4_Q3_OdongRevenge.Day4_Q3_Graveyard.Name	墓园
@@ -5497,7 +5497,7 @@ QuestMarkers.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_Playground.Descriptio
 QuestMarkers.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_Playground.Name	游乐场
 QuestMarkers.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_Stillwater.Description	我该用分析仪检验取自病人的样本。
 QuestMarkers.Days.Day4.Day4_Q6_PatientFromAbattoir.Day4_Q6_Stillwater.Name	静水居
-QuestMarkers.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_Exit.Description	萨布罗夫的手下在这里。他们应该会放我离开这个街区。
+QuestMarkers.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_Exit.Description	萨布罗夫的手下守在这里。他们应该肯放我出街区。
 QuestMarkers.Days.Day5.Day5_Q0_PrisonBreak.Day5_Q0_Exit.Name	街区入口
 QuestMarkers.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_StairwayToHeaven.Description	老鼠先知？这又是什么妖术？今晚就能见分晓。
 QuestMarkers.Days.Day5.Day5_Q10_RatProphet.Day5_Q10_StairwayToHeaven.Name	通天梯
@@ -6499,8 +6499,8 @@ UI.ConfirmDialogs.ConfirmDialog.Cancel	<InputActions/UI/Cancel> 再想想
 UI.ConfirmDialogs.ConfirmDialog.Confirm	<InputActions/UI/ConfirmDialog> 确认
 UI.ConfirmDialogs.ConfirmDialog.TurnOff	<InputActions/UI/Cancel> 关闭
 UI.ConfirmDialogs.ConfirmDialog.TurnOn	<InputActions/UI/ConfirmDialog> 开启
-UI.ConfirmDialogs.Mind.Description2	撤销某些关键事件会大幅改变未来：由此引发的后续事件也将一并消失。请准备好承担自己选择的后果。
-UI.ConfirmDialogs.Mind.Description	一旦开始这一天，所选事件的进度就会重置。届时可以重新经历这些事件。
+UI.ConfirmDialogs.Mind.Description2	重置关键事件可能大幅改变未来。由它们引发的后续事件也将不复发生。你准备好承担这一选择的后果了吗？
+UI.ConfirmDialogs.Mind.Description	开始这一天后，标红的事件将重置进度，你可以从头再来。
 UI.ConfirmDialogs.TabletDiagnosis.Cancel	<InputActions/UI/Cancel> 再想想
 UI.ConfirmDialogs.TabletDiagnosis.Confirm	<InputActions/UI/ConfirmDialog> 确认
 UI.ConfirmDialogs.TabletDiagnosis.Description	今天的调查将到此为止。傍晚回到静水居，你就会得知诊断是否正确。
@@ -6774,26 +6774,26 @@ UI.DemoWindow.Labels.WorkInProgress	界面仍在开发中，不代表最终品�
 UI.DifficultyWindow.Difficulty.Easy	兵
 UI.DifficultyWindow.Difficulty.Hard	王后
 UI.DifficultyWindow.Difficulty.Normal	棋子
-UI.DifficultyWindow.DifficultyEasyDescription.Five	<b>跨日回溯较为宽松。</b>只有自尽才会使汞齐容器开裂。汞齐的消耗量较低，足以用到故事结束。
+UI.DifficultyWindow.DifficultyEasyDescription.Five	<b>在不同日子间穿行很容易。</b>只有自尽才会使汞齐容器开裂。汞齐消耗较少，足够用到故事结束。
 UI.DifficultyWindow.DifficultyEasyDescription.Four	<b>外面的世界相对安全。</b>左轮手枪足以震慑歹徒。疫区的危险不难应付。沙布纳克追得很慢。
 UI.DifficultyWindow.DifficultyEasyDescription.One	<b>挑战极少。</b>故事如小说般徐徐展开。
 UI.DifficultyWindow.DifficultyEasyDescription.Three	<b>心绪平稳。</b>淡漠增长较慢，躁狂也不会造成伤害。
 UI.DifficultyWindow.DifficultyEasyDescription.Two	<b>管理小镇较为轻松。</b>传染程度和动乱概率较低，解锁新的一天更容易。控制疫情、平息动乱的成果会延续到次日。
-UI.DifficultyWindow.DifficultyHardDescription.Four	<b>跨日回溯须慎之又慎。</b>汞齐容器极易破碎，汞齐消耗也很快。你很可能会被困在时间里。
+UI.DifficultyWindow.DifficultyHardDescription.Four	<b>跨越时间须慎重选择。</b>汞齐容器极易破碎，汞齐消耗也快。你很可能被困在某一天，再也无法脱身。
 UI.DifficultyWindow.DifficultyHardDescription.One	<b>挑战严酷。</b>极端精神状态十分危险。你越想拯救小镇，它反抗得越激烈。
 UI.DifficultyWindow.DifficultyHardDescription.Three	<b>外面的世界危机四伏。</b>歹徒肆无忌惮，沙布纳克更是致命。
 UI.DifficultyWindow.DifficultyHardDescription.TwoTwo	<b>心神濒临崩溃。</b>淡漠增长极快。躁狂让你难以奔跑，消耗品的效果减弱，心脏也随时可能停跳。
 UI.DifficultyWindow.DifficultyHardDescription.Two	<b>管理小镇困难重重。</b>你必须研制疫苗、清除疫源、慎选法令，做出艰难的抉择。
 UI.DifficultyWindow.DifficultyMenuItems.CreateProfile	<InputActions/UI/ConfirmDialog> 创建档案
 UI.DifficultyWindow.DifficultyMenuItems.GameProfile	游戏档案
-UI.DifficultyWindow.DifficultyNormalDescription.Five	<b>跨日回溯需要代价。</b>汞齐容器只有在最绝望的境地下才会受损。
+UI.DifficultyWindow.DifficultyNormalDescription.Five	<b>在不同日子间穿行要付出代价。</b>只有在最绝望的境地，汞齐容器才会受损。
 UI.DifficultyWindow.DifficultyNormalDescription.Four	<b>外面的世界险象环生。</b>左轮手枪可以震慑歹徒。疫区的危险会造成严重伤害。沙布纳克不容小觑。
 UI.DifficultyWindow.DifficultyNormalDescription.One	<b>标准挑战。</b>小镇的处境和学士的精神状态都需要时刻留意，但还不必采取非常手段。
 UI.DifficultyWindow.DifficultyNormalDescription.Three	<b>心绪不宁。</b>淡漠持续增长，躁狂则会损害身体。
 UI.DifficultyWindow.DifficultyNormalDescription.Two	<b>管理小镇需要时刻留心。</b>传染程度和动乱概率适中。控制疫情或平息动乱的部分成果会延续到次日。
 UI.DlcTitle.PolyhedralRoom	多面体之室 DLC
 UI.DlcTitle.SupporterPack	支持者礼包 DLC
-UI.EndDay.NotAvailableEndDay	一天结束时\n无法使用
+UI.EndDay.NotAvailableEndDay	当天结束时\n无法使用
 UI.Euthanasia.JustDeathFinal.Description	我没能减轻病人的疼痛，但也没让病人多受罪。
 UI.Euthanasia.JustDeathFinal.Name	死亡
 UI.Euthanasia.PainFinal.Description	因为我，病人在痛苦中死去了。
@@ -6948,11 +6948,11 @@ UI.LootWindow.Buttons.TakeAll	<InputActions/UI/TakeAll> 全部拿取
 UI.LootWindow.Headers.Inventory	背包
 UI.LootWindow.Headers.QuestInventory	遗物
 UI.MapWindow.DemoMapNotifications.RestrictedQuarters	试玩版限制了区域间的移动。完整版可探索整张地图。
-UI.MapWindow.Notifications.Twirin	还有值得一探的地点没去过。
+UI.MapWindow.Notifications.Twirin	还有值得一探的地点尚未发现。
 UI.MapWindow.Tooltips.MapNavigationTitle	正在规划路线
 UI.MapWindow.Tooltips.RegionNameTitle	目的地：<location>
 UI.MapWindow.Tooltips.RegionStatusTitle	街区状态：<status>
-UI.MapWindow.Tooltips.TimeTravel	路程用时：<time_hours> 小时 <time_minutes> 分钟
+UI.MapWindow.Tooltips.TimeTravel	路上耗时：<time_hours> 小时 <time_minutes> 分钟
 UI.MapWindow.Tooltips.Traveling	正在赶路
 UI.Menu.BottomButtons.Analyser	检验
 UI.Menu.BottomButtons.Apply	应用
@@ -7207,17 +7207,17 @@ UI.MindWindow.Buttons.LeftDay	前一天
 UI.MindWindow.Buttons.RightDay	后一天
 UI.MindWindow.Buttons.StartDayWithHint	<InputActions/UI/MindWindowStartDay> 开始这一天
 UI.MindWindow.Buttons.StartDay	开始这一天
-UI.MindWindow.KeyNodeHint.CantResetQuest	无法重置任务
-UI.MindWindow.KeyNodeHint.ComebackResourcesTitle	将返还的资源：
+UI.MindWindow.KeyNodeHint.CantResetQuest	此任务无法重置
+UI.MindWindow.KeyNodeHint.ComebackResourcesTitle	重置后返还：
 UI.MindWindow.KeyNodeHint.HasMapLinkHint	<Key> 在地图上查看
-UI.MindWindow.KeyNodeHint.KeyNodeHint	<Key> 可改写此事的时间：
-UI.MindWindow.KeyNodeHint.NotEnoughtResourcesTitle	资源不足：
-UI.MindWindow.KeyNodeHint.RemovedResourcesTitle	将失去的资源：
-UI.MindWindow.MindTooltip.Description	\t过去可以改变，未来也会随之改写。只要还有时间，你就能反复回到先前的日子，撤销自己的决定。找到边缘带角标的末端节点，将光标移上去，按界面提示改写事件。
+UI.MindWindow.KeyNodeHint.KeyNodeHint	<Key> 改写此事须回到：
+UI.MindWindow.KeyNodeHint.NotEnoughtResourcesTitle	重置还缺：
+UI.MindWindow.KeyNodeHint.RemovedResourcesTitle	重置后失去：
+UI.MindWindow.MindTooltip.Description	\t过去一改，未来也会改变。只要还有时间，你就能反复回到过去。开始这一天前，用鼠标左键点击思绪链末端带角标的节点，或按手柄右侧四键中最下方的键。节点变红，表示当天开始时将重置这串事件。再选一次即可取消重置。
 UI.MindWindow.MindTooltip.Name	重过这一天
-UI.MindWindow.ResetPlace.ResetQuest	<Key> 改变事态走向
-UI.MindWindow.ResetPlace.RevertQuest	<Key> 撤销改动
-UI.MindWindow.StartDayHint.Title	当天开始时
+UI.MindWindow.ResetPlace.ResetQuest	<Key> 标记重置
+UI.MindWindow.ResetPlace.RevertQuest	<Key> 取消重置
+UI.MindWindow.StartDayHint.Title	这一天开始时
 UI.Notifications.Groups.Days	天数
 UI.Notifications.Groups.DossierGamepad	已添加档案
 UI.Notifications.Groups.Dossier	打开档案 <InputActions/UI/CharacterScreen>
@@ -7243,7 +7243,7 @@ UI.Notifications.Groups.Staff	应急指挥部
 UI.Notifications.Groups.StorySaved	故事已保存
 UI.Notifications.Groups.TimeLife	已获得汞齐
 UI.Notifications.Orders.Title	有了新的法令构想
-UI.Notifications.TimeLife.Title	容器已修复
+UI.Notifications.TimeLife.Title	汞齐容器已修复
 UI.Photomode.Camera.Fov	视野范围
 UI.Photomode.Camera.FrameAlpha	边框不透明度
 UI.Photomode.Camera.FrameSize	边框大小
@@ -7486,7 +7486,7 @@ UI.Tablet.VaccineTooltip.StatusNotAvailable	未研制
 UI.Tablet.VaccineTooltip.StatusTitle	状态
 UI.Tablet.VaccineTooltip.Title	疫苗
 UI.Time.Day	天
-UI.Time.TimeName	距结束还有：
+UI.Time.TimeName	距结束还剩：
 UI.TimeOver.TimeOver	时间已到
 UI.TimeSkip.Buttons.TimeSkip	<InputActions/UI/TimeSkip> 跳过时间
 UI.TradeWindow.Buttons.Change	<InputActions/Inventory/Trade> 交易
