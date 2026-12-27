@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	a0b646136cd62a18896cbea0cd958edca7efa7f92372a3529daa49e84bc70e18
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	ecc097a606a0db40771c126a20ca59591060f39415931c087e902fa274627457
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -989,43 +989,43 @@ Minds2.Days.Day0.Day0_Q8_BadTrip.Day0_Q8_MM_Curiosity.Description	中庭有条�
 Minds2.Days.Day0.Day0_Q8_BadTrip.Day0_Q8_MM_Curiosity.Name	好奇心
 Minds2.Days.Day0.Day0_Q8_BadTrip.Day0_Q8_MM_Hallucinations.Description	我看见塔纳提卡被关停，自己所有的研究都遭到禁止。那正是我最害怕的事。
 Minds2.Days.Day0.Day0_Q8_BadTrip.Day0_Q8_MM_Hallucinations.Name	噩梦
-Minds2.Days.Day1.Day1_Q0.1_FalseInterrogation.Day1_Q0.1_MM_NoPoint.Description	行李出了点岔子，逛了逛小镇，见了几位有头有脸的居民。第一天与这场瘟疫的故事毫不相干。
+Minds2.Days.Day1.Day1_Q0.1_FalseInterrogation.Day1_Q0.1_MM_NoPoint.Description	行李出了点岔子，在镇上转了一圈，结识了几位名人。第一天的这些琐事，跟瘟疫有什么相干？
 Minds2.Days.Day1.Day1_Q0.1_FalseInterrogation.Day1_Q0.1_MM_NoPoint.Name	过去无关紧要
 Minds2.Days.Day1.Day1_Q0.1_FalseInterrogation.Day1_Q0.1_MM_NotInterested.Description	督察感兴趣的事，我已经全告诉他了，甚至还多说了几句。
 Minds2.Days.Day1.Day1_Q0.1_FalseInterrogation.Day1_Q0.1_MM_NotInterested.Name	不感兴趣
-Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Burning.Description	审判官想看看多面体图纸。可惜彼得第三天就把它们烧了。不过我知道，在付之一炬以前，图纸埋在什么地方。
+Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Burning.Description	审判官想看多面体的图纸。可惜彼得第三天就把图纸烧了。不过，烧掉之前他把图纸埋在哪儿，我倒是知道。
 Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Burning.Name	从灰烬中重生
 Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Burnt.Description	没人拦住彼得。第三天，他烧掉了多面体图纸。
 Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Burnt.Name	手稿会烧毁
-Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Saved.Description	多面体图纸在我手里。交给卡尔明斯基，就能救彼得。还是说，这只会让他的下场更惨？
+Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Saved.Description	多面体的图纸到手了。把它们交给卡尔明斯基，就能救彼得。还是说，我反倒会害了他？
 Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_Blueprints_Saved.Name	手稿是烧不掉的
-Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_NeedShovel.Description	彼得徒手挖掘藏东西的坑，伤了自己，流的血淹了半座镇子。我可不想重蹈覆辙。得找把铁锹。
+Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_NeedShovel.Description	彼得徒手去刨埋东西的地方，刨破了手，流的血淹了半座镇子。我可不想步他的后尘。得找把铁锹。
 Minds2.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_MM_NeedShovel.Name	干净的双手
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Celebration.Description	部族的人感觉敏锐，想把灾祸驱走。可空气里已满是灾祸的先兆。那时候我还不明白他们为什么要庆祝。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Celebration.Description	部族的人早就嗅到了灾祸的气息，想用仪式把它赶走。可祸兆已无处不在。当时我还纳闷，他们在庆祝什么？
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Celebration.Name	庆典原是仪式
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Changelling.Description	就在灵魂离开西蒙肉身的一刹那，大地生下了一个能行神迹的怪物。还是说，有个圣愚小乞丐掉进了坟坑？
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Changelling.Name	冒名女
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Desecration.Description	西蒙死后不久，遗体就失踪了。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Desecration.Name	亵渎
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Eva2.Description	西蒙在等我来。待客的静水居已经为我备好了住处。好像是这样……
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Eva2.Description	西蒙盼着我来。静水居是招待客人的地方，那里早就给我备好了房间。好像是这样……
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Eva2.Name	伊娃
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Impossible.Description	玛丽亚亲眼看见我在第一天和西蒙交谈。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Impossible.Name	绝无可能
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Inevitability.Description	为了老人的遗体徒劳奔走。东西早已从指缝间溜走，还妄想把它攥回手里。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Inevitability.Description	我徒劳地追寻老人的遗体。徒劳地伸手，想抓住早已从指缝间溜走的东西。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Inevitability.Name	在劫难逃
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Innocent.Description	今天，她们中有一个人注定要死。\n从一开始，她们所有人就都注定要死。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Innocent.Description	她们当中，有一个注定要在今天死去。\n其实从一开始，她们就注定了谁也活不成。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Innocent.Name	无辜者
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Kain.Description	凯恩正等着见我。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Kain.Name	族长
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Map.Description	在那据说安葬西蒙的地方，他们正埋葬绘图师。埋葬他的地图。埋葬小镇。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Map.Description	据说西蒙就葬在这儿。可他们埋的是绘图师。埋的是他的地图。埋的是整座小镇。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Map.Name	疆域
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Meaninglessness.Description	有人偷偷摸摸地把一堆破烂当作西蒙下葬。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Meaninglessness.Description	有人拿一堆破烂冒充西蒙的遗体，偷偷下了葬。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Meaninglessness.Name	毫无意义
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Meeting.Description	难怪当时我会觉得，我打一开始就认识伊娃。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Meeting.Description	难怪当时我一见伊娃，就觉得已经认识她一辈子了。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Meeting.Name	又一次相遇
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Nightmare.Description	我可以跳回过去救她，可惨遭杀害的镇民有成千上万，我救不了每一个人。可我必须救。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Nightmare.Description	我可以回到过去救她。可惨死的镇民有成千上万，我哪能把每一个人都救回来？可我必须救。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Nightmare.Name	理性沉睡
-Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Shards.Description	圆环闭合了。那场出于对西蒙的爱而犯下的、荒唐可怖的屠杀，又一次把我的理智击得粉碎。
+Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Shards.Description	圆环合拢了。人们出于对西蒙的爱，犯下那场荒唐而可怕的屠杀。我的理智再度碎成千片。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Shards.Name	碎片
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Start.Description	今天，我第一次踏上小镇的石板路。西蒙已经死了。他的死讯四处传开，把小镇撕得四分五裂。
 Minds2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_MM_Start.Name	我一开始就输了
@@ -4144,8 +4144,8 @@ Notifications.Tutorial.Notification_CraftStationTutorial.Description	药店都�
 Notifications.Tutorial.Notification_CraftStationTutorial.Name	新配方
 Notifications.Tutorial.Notification_DeviateFromThePath.Description	我也可以走别的拱门。不过一旦偏离路线，就得按 <InputActions/Map/RemoveAllPoints> 清空路线，重新规划。遇上危险街区，还得再走一遍。
 Notifications.Tutorial.Notification_DeviateFromThePath.Name	不安的小镇
-Notifications.Tutorial.Notification_DialogMetabolismTutorial.Description	过于淡漠或躁狂时，我很难与人交谈。得先稳住心神。
-Notifications.Tutorial.Notification_DialogMetabolismTutorial.Name	可怕的极端
+Notifications.Tutorial.Notification_DialogMetabolismTutorial.Description	太过淡漠或陷入躁狂时，我很难开口跟人说话。得先让心绪平复下来。
+Notifications.Tutorial.Notification_DialogMetabolismTutorial.Name	心境走向极端
 Notifications.Tutorial.Notification_EuthanasiaAmalgamTutorial.Description	沙疫病人受的苦，常人难以忍受。只要用药分毫不差，我就能让他们安然离去。而他们余下的时间，便归我了。
 Notifications.Tutorial.Notification_EuthanasiaAmalgamTutorial.Name	取走他们的时间
 Notifications.Tutorial.Notification_EuthanasiaBarTutorial.Description	让人陷入淡漠的药，用多了，病人会在痛苦中死去。用少了，又缓解不了痛苦。我得拿捏好分寸。
@@ -4987,7 +4987,7 @@ Prologue.Notifications.Hints.Notification_Hint_Concentration.Description	按 <In
 Prologue.Notifications.Hints.Notification_Hint_Matches.Description	选中快捷栏里的火柴，按 <InputActions/Inventory/UseSelectedSlot> 划燃并扔出。
 Prologue.Notifications.Hints.Notification_Hint_PlagueQuarter.Description	这个街区已经染疫。疫雾很危险，但能用原型机驱散。最好尽快离开。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Diagnosis.Description	得先确认诊断，再把病历交给助手。
-Prologue.Notifications.Hints.Notification_Hint_Prologue_DialogsConcentration.Description	按 <InputActions/Weapon/Tags> 查看哪些人值得一谈。
+Prologue.Notifications.Hints.Notification_Hint_Prologue_DialogsConcentration.Description	按住 <InputActions/Weapon/Tags> 进入专注模式，看看谁值得一谈。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Evidences.Description	得先找齐线索。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Gates.Description	时间不多了。要离开街区，去找挂钟的拱门。
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Map.Description	按 <InputActions/UI/Map> 查看地图。
@@ -6869,8 +6869,8 @@ UI.Interact.Break	打碎
 UI.Interact.BrewTheVaccine	研制疫苗
 UI.Interact.Cloud	思绪
 UI.Interact.Complete	完成
-UI.Interact.DialogUnavailableApat	还有什么好说的呢……一片淡漠……
-UI.Interact.DialogUnavailablePsycho	我没法说话！整个世界都在躁狂中嗡鸣！
+UI.Interact.DialogUnavailableApat	说了又有什么用……什么都无所谓了……
+UI.Interact.DialogUnavailablePsycho	我没法跟人说话！整个世界都在我耳边嗡嗡作响！
 UI.Interact.Dialog	交谈
 UI.Interact.Digging	挖掘
 UI.Interact.Disable	关闭

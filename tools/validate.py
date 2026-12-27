@@ -57,9 +57,31 @@ def check_speakers(key, source, text, speakers):
         require(speakers.setdefault(canonical, name) == name, 'Inconsistent speaker: ' + key)
     return len(translated)
 
-# Build 26404273 uses two different concepts, sometimes in a single line.
-# Match whole words, not names like Notkin or generic lowercase kin.
+def check_observer_echoes(dialogues):
+    # The opening and the return to day one repeat six lines. The two longer
+    # speeches continue past the shared line; don't overwrite their endings.
+    intro = 'Dialogs2.Days.Intro.Intro_Maw.Intro_Maw_Worm_Watcher.'
+    day = 'Dialogs2.Days.Day1.Day1_Q6_BurnBrideSaving.Day1_Q6_Worm_Watcher.'
+    for a, b in [('16848', '11414'), ('59019', '12095'), ('23249', '12500'),
+                 ('37203', '18981'), ('26996', '19071'), ('50884', '41839')]:
+        first, repeat = dialogues[intro + a], dialogues[day + b]
+        if a == '16848':
+            first = '。'.join(first.split('。', 2)[:2]) + '。'
+        elif a == '23249':
+            first = first.split(r'\n\n', 1)[0]
+        require(first == repeat, 'Worm echo mismatch: ' + day + b)
+
+
 def check_story_terms(key, source, text, counts):
+    # A single Russian title is rendered three ways in the English script.
+    if re.search(r'\b(?:Beholders?|Observers?|Watchers?)\b', source):
+        counts['observer'] += 1
+        require('观察者' in text, 'Observer title mismatch: ' + key)
+    if key.endswith(('Day10_Q11_Caretaker_NoEva.29331', 'Day10_Q11_Caretaker_NoEva.37417')):
+        require('美在观者眼中' in text, 'Beholder idiom mismatch: ' + key)
+    if key.endswith(('Day12_Q16_Simon_Simon.18986', 'Day12_Q16_Simon_Simon.39802')):
+        require('观察雨滴' in text, 'Rain echo mismatch: ' + key)
+    # Match whole words, not names like Notkin or generic lowercase kin.
     if 'Kin' in source:
         if re.search(r'\bKin\b', source):
             counts['Kin'] += 1
@@ -772,7 +794,7 @@ def check_coverage(table, key, value, delta):
     # dialogue-table rows (including weather projections) require a delta.
     require(key in delta, 'Missing dialogue or observation: ' + key)
 
-story_counts = {'Kin': 0, 'Kindred': 0, 'shelter': 0}
+story_counts = {'Kin': 0, 'Kindred': 0, 'shelter': 0, 'observer': 0}
 pending = []
 for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     file = Path(__file__).resolve().parents[1] / 'translations' / (table + '.tsv')
@@ -788,6 +810,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     if table == 'English':
         check_recipe_names(delta)
     if table == 'English_Dialogs':
+        dialogue_labels = delta.copy()
         # Parallel archive branches share speaker and line IDs. Check both
         # sets for omissions below; flag one-sided edits here before merging.
         for key, text in delta.items():
@@ -876,6 +899,10 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     if table == 'English':
         check_dossiers(dossiers, base_labels)
         check_action_labels(base_labels)
+        for key, value in [('UI.ControlsInfo.SelectDialog', '确认回答'),
+                           ('UI.ControlsInfo.DialogNavigation', '选择回答'),
+                           ('UI.Menu.BottomButtons.CloseTutorial', '继续')]:
+            require(base_labels[key] == value, 'Conversation hint mismatch: ' + key)
         for key, phrase in [('UI.ControlsInfo.SettingsSetBindingsToDefault', '恢复全部默认按键'),
                             ('UI.Menu.Settings.OtherHint.ThoughtButtonsEnabled', '使用手柄时始终显示'),
                             ('Notifications.Tutorial.ConcentrationMode.Notification_EnableVision.Description', '按住 <InputActions/Weapon/Tags>')]:
@@ -889,6 +916,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
         print('Base: 7479 nonempty translations and 18 Russian-backed UI fields')
     if table == 'English_Dialogs':
+        check_observer_echoes(dialogue_labels)
         require(len(rows) == 49704, 'Unexpected translated dialogue count')
         print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))
@@ -906,7 +934,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         require(actual == target_hash, 'Output mismatch: ' + table)
     print(table, len(rows), actual)
 
-require(story_counts == {'Kin': 180, 'Kindred': 15, 'shelter': 33}, 'Unexpected story term coverage')
+require(story_counts == {'Kin': 180, 'Kindred': 15, 'shelter': 33, 'observer': 24}, 'Unexpected story term coverage')
 print('Story terms (keys):', story_counts)
 
 # Do not change any headers if a later table fails validation.

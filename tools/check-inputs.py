@@ -122,6 +122,22 @@ def check_settings(actions):
     return len(expected)
 
 
+def check_conversation(actions):
+    # Dialog replies, modal confirmation and tutorial advancement are distinct.
+    expected = {
+        'UI/GamepadNavigation': {'<Gamepad>/leftStick', '<Gamepad>/dpad'},
+        'UI/Submit': {'<Keyboard>/enter', '<Gamepad>/buttonSouth'},
+        'UI/ConfirmDialog': {'<Keyboard>/space', '<Gamepad>/buttonWest'},
+        'UI/CloseTutorial': {'<Keyboard>/space', '<Gamepad>/buttonSouth'},
+        'UI/PrevTutorial': {'<Keyboard>/a', '<Keyboard>/leftArrow', '<Gamepad>/dpad/left'},
+        'UI/NextTutorial': {'<Keyboard>/d', '<Keyboard>/rightArrow', '<Gamepad>/dpad/right'},
+    }
+    for key, paths in expected.items():
+        if actions.get(key) != paths:
+            raise ValueError('Unexpected dialog or tutorial binding: ' + key)
+    return len(expected)
+
+
 def check_travel(actions):
     # The reset hint uses the same gamepad face button as Submit, not the
     # separate action that starts a day or confirms a dialog.
@@ -162,6 +178,7 @@ def main():
     actions = mapping.read()
     check_casebook(actions, mapping.interactions)
     print('Settings and thought bindings checked:', check_settings(actions))
+    print('Dialog and tutorial bindings checked:', check_conversation(actions))
     print('Travel bindings checked:', check_travel(actions))
     print('Symptom controls: left/right click; controller press/hold')
     unique, total, gamepad, no_default = audit(actions, labels)
