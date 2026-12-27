@@ -77,8 +77,7 @@ def check_coverage(table, key, value, delta):
     if table != 'English_Dialogs':
         return
     if key.startswith(('ArchiveDialogs.Day2.', 'ArchiveDialogs.NewArchive.Day2_Visitors.',
-                       'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_Visitors.',
-                       'ArchiveDialogs.NewArchive.Day3_Q13_VisitorsTutorial.')):
+                       'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_')):
         # These two values name other dialogue nodes, not lines of speech.
         if key in ('ArchiveDialogs.Day2.D2_Saburov.24171', 'ArchiveDialogs.Day2.D2_Saburov.31503'):
             require(key not in delta, 'Modified dialogue identifier: ' + key)
@@ -101,7 +100,13 @@ def check_coverage(table, key, value, delta):
     if key == 'Clouds2.Hospital.old.Aristarh.Cloud_Piano.25618':
         require(key not in delta, 'Modified piano number sequence: ' + key)
         return
-    if key.startswith(('Dialogs2.Citizens.', 'Dialogs2.Technical.', 'Dialogs2.MindPalace.',
+    # The two unfinished speaker prompts are not player dialogue.
+    if key in ('Dialogs2.Days.Day12.Day12_Q16_VisitingPolyhedron.Day12_Q16_Seraphima_Polyhedron.31599',
+               'Dialogs2.Days.Day12.Day12_Q16_VisitingPolyhedron.Day12_Q16_Seraphima_Polyhedron.53599'):
+        require(key not in delta, 'Modified dialogue placeholder: ' + key)
+        return
+    if key.startswith(('Dialogs2.Days.', 'Dialogs2.Hospital.', 'Dialogs2.Eva.', 'Dialogs2.Shadows.',
+                       'Dialogs2.Citizens.', 'Dialogs2.Technical.', 'Dialogs2.MindPalace.',
                        'Dialogs2.Decrees.', 'Clouds2.Decrees.',
                        'Clouds2.FlavorNew.', 'Clouds2.Characters.', 'Clouds2.Days.',
                        'Clouds2.Hospital.', 'Clouds2.Flavor.', 'Clouds2.GateTags.',
