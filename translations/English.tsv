@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	9725e3f9ddab071b3ccc871d214727c8d438063ca577a518d3e33fa00ba0961d
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	26ffa055ccf653252cebdd420724e818c17594c4ed8091063968adefa348b3b0
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -267,7 +267,7 @@ CraftRecipes.PillCraft_Psyco_CraftRecipe.Description	随机消除一种躁狂的
 CraftRecipes.PillCraft_Psyco_CraftRecipe.Name	简易解压片
 CraftRecipes.Relaxant_CraftRecipe.Description	肌肉松弛剂，增加淡漠
 CraftRecipes.Relaxant_CraftRecipe.Name	莫利亚汀
-CraftRecipes.Sedative_CraftRecipe.Description	增加淡漠
+CraftRecipes.Sedative_CraftRecipe.Description	略微增加淡漠
 CraftRecipes.Sedative_CraftRecipe.Name	草药合剂
 CraftRecipes.SteppeBubyldak_CraftRecipe.Description	增加躁狂
 CraftRecipes.SteppeBubyldak_CraftRecipe.Name	草原布布尔达克
@@ -277,7 +277,7 @@ CraftRecipes.Stimulant_CraftRecipe.Description	增加躁狂
 CraftRecipes.Stimulant_CraftRecipe.Name	兴奋剂
 CraftRecipes.Strychnin_CraftRecipe.Description	适度增加躁狂
 CraftRecipes.Strychnin_CraftRecipe.Name	士的宁
-CraftRecipes.Strychnin_Strong_CraftRecipe.Description	极大增加躁狂
+CraftRecipes.Strychnin_Strong_CraftRecipe.Description	大幅增加躁狂
 CraftRecipes.Strychnin_Strong_CraftRecipe.Name	大剂量士的宁
 CraftRecipes.Taurine_CraftRecipe.Description	略微增加躁狂
 CraftRecipes.Taurine_CraftRecipe.Name	牛磺酸
@@ -375,38 +375,38 @@ Diagnoses.Vaskulopatiya.Description	草原土壤中的微生物进入血流所�
 Diagnoses.Vaskulopatiya.Name	贫血性血管病
 Diagnoses.ZarajenieKrovi.Description	病原微生物及毒素经伤口进入血液，引起全身炎症反应。多在卫生条件恶劣处或翻动泥土时感染。\n\n病人起初发热、心跳加快、气短，却依旧精力充沛。随病情加重，出现肌无力、幻觉、眩晕。随后皮肤苍白，出现溃疡性皮疹和组织坏死。若累及胃肠道，还会腹泻。\n\n死亡风险取决于病人的免疫力。
 Diagnoses.ZarajenieKrovi.Name	血流感染
-Items.Ammos.MatchAmmo.Description	火光明亮，却转瞬即逝。多亏氯酸钾，风吹雨打也不灭。\n\n放进衣袋后，可从快捷栏取用，点燃篝火。
+Items.Ammos.MatchAmmo.Description	火光虽亮，却转瞬即逝。多亏有氯酸钾，风吹雨打也不灭。\n\n把火柴放进衣袋，就能从快捷栏取用，点燃篝火。
 Items.Ammos.MatchAmmo.Name	火柴
-Items.Ammos.MicroscopeAmmo.Description	植物染料。供显微镜检验使用。
+Items.Ammos.MicroscopeAmmo.Description	植物染料。在显微镜下检验样本时要用。
 Items.Ammos.MicroscopeAmmo.Name	试剂
-Items.Ammos.RevolverAmmo.Description	分量抵得上一条人命。\n\n我的袖珍手枪“初演者”用不着这种子弹。枪膛里，我总留着最后一发。
+Items.Ammos.RevolverAmmo.Description	分量抵得上一条人命。\n\n我的袖珍手枪“初演者”用不着这种子弹。我总在它的枪膛里留着最后一发。
 Items.Ammos.RevolverAmmo.Name	左轮手枪子弹
 Items.Ammos.RifleAmmo.Description	步枪也能用。
 Items.Ammos.RifleAmmo.Name	步枪弹
 Items.Ammos.SilverAmmo.Name	银弹
-Items.Ammos.SprayAmmo.Description	对付沙疫的仪器所用的电池。好在和仪器本身不同，电池是量产的标准件。要是连它也数量有限，我可就难办了。
+Items.Ammos.SprayAmmo.Description	原型机用的电池。好在这东西跟原型机不同，是量产的标准件。要是连电池也限量供应，我可就难办了。
 Items.Ammos.SprayAmmo.Name	原型机电池
-Items.Ammos.StainedGlassShards.Description	隔着碎片看，世界便碎成万花筒里无数个小世界。平时看不见的东西也就看见了。只有在还有秘密尚未发现时才值得一试（见地图一角的标记）。
+Items.Ammos.StainedGlassShards.Description	隔着碎片望去，世界就像万花筒，碎成了无数个小世界。平日忽略的细节也都显了出来。先看看地图一角的标记：还有秘密没找到，才值得一试。
 Items.Ammos.StainedGlassShards.Name	彩色玻璃碎片
 Items.AnalyserItems.Day0_Q0_TestItem.Description	好一件沉甸甸的测试品。如今再也造不出这样的东西了。用途不明，说明也含糊。得研究一下它的性质。
 Items.AnalyserItems.Day0_Q0_TestItem.Name	测试品
 Items.AnalyserItems.Day0_Q0_TestItem_Analyser.Description	结论：此物造出来只有一个用处，就是放进分析仪里检验。如今它已尽了本分，可以拿去换特维尔酒了。
 Items.AnalyserItems.Day0_Q0_TestItem_Analyser.Name	测试品（已检验）
-Items.AnalyserItems.Day4_Q6_Sample_Analyser.Description2	死去的组织里没有活菌。宿主一死，病原体也随之死去。死样本毫无用处。
+Items.AnalyserItems.Day4_Q6_Sample_Analyser.Description2	死去的组织里没有活菌。宿主一死，病原体也随之死亡。这样的样本已经没用了。
 Items.AnalyserItems.Day4_Q6_Sample_Analyser.Description	有感染迹象的组织。
 Items.AnalyserItems.Day4_Q6_Sample_Analyser.Name	甘珠尔的遗骸（已检验）
 Items.AnalyserItems.Day5_Q7_HeartDead.Description2	没有冷藏，这草原女子的心脏竟能跳这么久，真是奇迹。可奇迹也有尽头。死去的器官毫无用处。
 Items.AnalyserItems.Day5_Q7_HeartDead.Description	安息了。
 Items.AnalyserItems.Day5_Q7_HeartDead.Name	死去的心脏
-Items.AnalyserItems.Day5_Q7_HeartDead_Analyser.Description2	要不是因为白白断送了一条性命，绝望至极，我断不会做这次检验。太迟了。果不其然，死去的器官毫无用处。
+Items.AnalyserItems.Day5_Q7_HeartDead_Analyser.Description2	一条命就这么白白断送了。我实在不甘心，才做了这次检验。太迟了。果然，死去的器官毫无用处。
 Items.AnalyserItems.Day5_Q7_HeartDead_Analyser.Description	悄无声息。
 Items.AnalyserItems.Day5_Q7_HeartDead_Analyser.Name	死去的心脏（已检验）
-Items.AnalyserItems.Day5_Q7_Heart_Analyser.Description2	活组织里捕获了活菌！有了活菌，就能制出疫苗，让别的国家和城市免遭这场瘟疫。
+Items.AnalyserItems.Day5_Q7_Heart_Analyser.Description2	我在活组织里找到了活菌！有了它，就能制出疫苗，保护其他城市和国家免遭这场瘟疫。
 Items.AnalyserItems.Day5_Q7_Heart_Analyser.Description	也许，这是战胜瘟疫的第一步。
 Items.AnalyserItems.Day5_Q7_Heart_Analyser.Name	娜拉的心脏（已检验）
 Items.Barter.Artistic_Clocks.Description	镇上的钟表，要走错就一起走错，要停就一起停。莫非它们本就是同一架机器？
 Items.Barter.Artistic_Clocks.Name	怀表
-Items.Barter.Bachelor_Clocks.Description	我上大学的第一天，妮卡送了我这块表。上面刻着：“Ad Multos Annos”。
+Items.Barter.Bachelor_Clocks.Description	上大学头一天，妮卡送了我这块表。表盖上刻着“Ad Multos Annos”——愿你长命百岁。
 Items.Barter.Bachelor_Clocks.Name	新生的怀表
 Items.Barter.Beetle.Description	有的节肢动物长生不死，有的活不过一天。在孩子眼里，它们倒都一样：亮闪闪的。
 Items.Barter.Beetle.Name	甲虫
@@ -420,7 +420,7 @@ Items.Barter.Collectible_Pen.Description	签情书也好，签死刑令也好，
 Items.Barter.Collectible_Pen.Name	钢笔
 Items.Barter.Lense.Description	想换个眼光看世界，犯不着求助于神秘学。用谢拉菲玛的话说，“奇迹就住在你的指甲盖上”。
 Items.Barter.Lense.Name	透镜
-Items.Barter.LootBox.Description	包着几件有用的小东西。得拆开才能拿出来。
+Items.Barter.LootBox.Description	包着几件有用的小玩意儿。拆开才能拿到手。
 Items.Barter.LootBox.Name	包裹
 Items.Barter.Marbles.Description	孩子们透过珠子看世界，天地就颠倒了，像在拍电影。
 Items.Barter.Marbles.Name	玻璃弹珠
@@ -436,12 +436,12 @@ Items.Barter.Safety_Pin.Description	尖刺只是藏了起来，并没有拔掉�
 Items.Barter.Safety_Pin.Name	别针
 Items.Barter.Silver_Chain.Description	或许也可以叫镣铐。
 Items.Barter.Silver_Chain.Name	链子
-Items.Barter.Tweezers.Description	就像一个问到点子上的问题，再顽固的污垢也能给它剔出来。
+Items.Barter.Tweezers.Description	像个问到点子上的问题，连最顽固的污垢也能剔出来。
 Items.Barter.Tweezers.Name	镊子
 Items.BulletGenerator.Probe.Description2	从疫区取得的神秘样本。是孢子，还是鳞片？能否用它来对付瘟疫？
 Items.BulletGenerator.Probe.Description	它在……呼吸？可气息越来越弱，活不到明天了。
 Items.BulletGenerator.Probe.Name	样本
-Items.BulletGenerator.SilverBullet.Description2	用疫源样本制成的特殊制剂。再浓的疫雾也能一举消灭，但只能用一次。恐怕过了今天就会失效。
+Items.BulletGenerator.SilverBullet.Description2	用疫源样本制成的特殊弹药。再浓的疫雾也能一击驱散，但只有一发。恐怕过了今天就会失效。
 Items.BulletGenerator.SilverBullet.Description	用来与死神决斗。
 Items.BulletGenerator.SilverBullet.Name	弹药
 Items.Craft.Belladonna.Description	一种毒草。从前有人用它让双眼顾盼生辉。毒性极强，未经处理不可服用。
@@ -464,15 +464,15 @@ Items.Craft.Water.Description	平凡无奇的水是用途广泛的溶剂，能�
 Items.Craft.Water.Name	水
 Items.CraftRecipes.Bromide_RecipeItem.Description	镇静剂。略微增加淡漠。
 Items.CraftRecipes.Bromide_RecipeItem.Name	配方：溴化物
-Items.CraftRecipes.Etorphine_RecipeItem.Description	兴奋剂。略微增加躁狂。
+Items.CraftRecipes.Etorphine_RecipeItem.Description	兴奋剂。适度增加躁狂。
 Items.CraftRecipes.Etorphine_RecipeItem.Name	配方：莨菪碱
 Items.CraftRecipes.Health_HealingCream_RecipeItem.Description	汞能包治百病。恢复大量健康。
 Items.CraftRecipes.Health_HealingCream_RecipeItem.Name	配方：汞补剂
-Items.CraftRecipes.Health_Pharmaceutical_RecipeItem.Description	万用药。恢复健康。
+Items.CraftRecipes.Health_Pharmaceutical_RecipeItem.Description	万用药。恢复部分健康。
 Items.CraftRecipes.Health_Pharmaceutical_RecipeItem.Name	配方：甘汞
 Items.CraftRecipes.Meradorm_RecipeItem.Description	镇静剂。增加淡漠。
 Items.CraftRecipes.Meradorm_RecipeItem.Name	配方：美拉多眠
-Items.CraftRecipes.MicroscopeReagentItem_RecipeItem.Description	使用显微镜时的必需品。
+Items.CraftRecipes.MicroscopeReagentItem_RecipeItem.Description	在显微镜下检验样本必不可少的试剂。
 Items.CraftRecipes.MicroscopeReagentItem_RecipeItem.Name	配方：试剂
 Items.CraftRecipes.Morphine_RecipeItem.Description	镇静剂。适度增加淡漠。
 Items.CraftRecipes.Morphine_RecipeItem.Name	配方：吗啡
@@ -482,13 +482,13 @@ Items.CraftRecipes.Sedative_RecipeItem.Description	镇静剂。略微增加淡�
 Items.CraftRecipes.Sedative_RecipeItem.Name	配方：草药合剂
 Items.CraftRecipes.Strychnin_RecipeItem.Description	兴奋剂。适度增加躁狂。
 Items.CraftRecipes.Strychnin_RecipeItem.Name	配方：士的宁
-Items.CraftRecipes.Strychnin_Strong_RecipeItem.Description	兴奋剂。极大增加躁狂。
+Items.CraftRecipes.Strychnin_Strong_RecipeItem.Description	兴奋剂。大幅增加躁狂。
 Items.CraftRecipes.Strychnin_Strong_RecipeItem.Name	配方：大剂量士的宁
 Items.CraftRecipes.Taurine_RecipeItem.Description	兴奋剂。略微增加躁狂。
 Items.CraftRecipes.Taurine_RecipeItem.Name	配方：牛磺酸
 Items.CraftRecipes.Tvirin_RecipeItem.Description	兴奋剂。增加躁狂。
 Items.CraftRecipes.Tvirin_RecipeItem.Name	配方：特维尔酒
-Items.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_Blueprint.Description2	彼得·斯塔马京亲手画的。差一点他就把图纸付之一炬了，入土为安倒是已经试过一回。彼得对自己的造物真是爱恨交加。
+Items.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_Blueprint.Description2	彼得·斯塔马京亲手画的图纸。他已经把它们埋过一回了，差点又付之一炬。彼得对自己的造物真是爱恨交加。
 Items.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_Blueprint.Description	一件能让人从飞鸟的高度俯瞰大地的作品。
 Items.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_Blueprint.Name	多面体图纸
 Items.Days.Day1.Day1_Q1_GetSchemes.Day1_Q1_Shovel.Description2	我在街上听人说，本地有不许破土的忌讳。可我不是本地人，眼下这件事也比草原上的迷信要紧得多。
@@ -518,7 +518,7 @@ Items.Days.Day10.Day10_Q8_SoulAndAHalvesShelter.Day10_Q8_BlackMoldSample_Analyse
 Items.Days.Day11.Day11_Q12_PiedPiperOfHamelin.Day11_Q12_ChildBone.Description2	在荒地上一堆遗失的物件里找到的人骨，大概属于一个孩子。或是几年前、几十年前就遗落在那儿了，或是不久前才被啃干净。
 Items.Days.Day11.Day11_Q12_PiedPiperOfHamelin.Day11_Q12_ChildBone.Description	骨头干干净净，毫无异味。做笛子的好材料。
 Items.Days.Day11.Day11_Q12_PiedPiperOfHamelin.Day11_Q12_ChildBone.Name	失踪者的骨头
-Items.Days.Day11.Day11_Q12_PiedPiperOfHamelin.Day11_Q12_Hooks.Description2	一把骨钩。本地人迷信，这东西很少见。克拉拉说，得靠它们才能左右人心。原理不明。
+Items.Days.Day11.Day11_Q12_PiedPiperOfHamelin.Day11_Q12_Hooks.Description2	一把骨钩。碍于本地的迷信，这东西很少见。克拉拉说，她得靠它们左右人心。原理不明。
 Items.Days.Day11.Day11_Q12_PiedPiperOfHamelin.Day11_Q12_Hooks.Description	要让上钩的鱼重获自由，就得撕开它的喉咙。
 Items.Days.Day11.Day11_Q12_PiedPiperOfHamelin.Day11_Q12_Hooks.Name	鱼钩
 Items.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_FarkhadKey.Description2	一把脆弱的玻璃钥匙。居然没被压碎。仿佛只要一碰锁眼，就会碎成千片。
@@ -534,7 +534,7 @@ Items.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_RottenMeat_Analyser.Descrip
 Items.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_RottenMeat_Analyser.Description	引起士兵骚动的腐肉。
 Items.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_RottenMeat_Analyser.Name	军用罐头（已检验）
 Items.Days.Day12.Day12_Q4_AglayaHasAlreadyWon.Day12_Q4_InvitationToFinals.Description2	看着颇像公文的一张小纸片，阿格拉娅在背面草草写了几行字。凭它，我就能走进大教堂，直面小镇的命运。
-Items.Days.Day12.Day12_Q4_AglayaHasAlreadyWon.Day12_Q4_InvitationToFinals.Description	一张单程票。Alea iacta est.
+Items.Days.Day12.Day12_Q4_AglayaHasAlreadyWon.Day12_Q4_InvitationToFinals.Description	单程票。Alea iacta est. 骰子已掷出。
 Items.Days.Day12.Day12_Q4_AglayaHasAlreadyWon.Day12_Q4_InvitationToFinals.Name	大教堂通行证
 Items.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco.Description2	学生们新近的时髦玩意儿，颠茄浸过的烟草。为了不读书，有些人真是无所不用其极。去年他们还往鸡尾酒里加镭呢。
 Items.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_AllergenicTobacco.Description	用颠茄浸过的烟草，能引发过敏，使人打喷嚏、产生幻觉。
@@ -566,16 +566,16 @@ Items.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_BrideProbe.Name	呼兰的血样
 Items.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Vaccine.Description2	小奥尔吉姆斯基正拿这种所谓的疫苗毒害全镇。奥东格发明的，据说能激发人体对沙疫的免疫力。
 Items.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Vaccine.Description	小奥尔吉姆斯基所谓的疫苗。
 Items.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Vaccine.Name	可疑的药水
-Items.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Vaccine_Analyser.Description2	一团团油脂，染疫的组织，再掺些脏兮兮的草药调味。令人作呕。给草原上的虫子用或许有效，给人用只有害处。
+Items.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Vaccine_Analyser.Description2	大块凝脂、染疫的组织，再掺点脏兮兮的草药添味。真叫人作呕。草原上的虫子用了或许有效，人用了却只有害处。
 Items.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Vaccine_Analyser.Description	小奥尔吉姆斯基要人命的“疫苗”。
 Items.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Vaccine_Analyser.Name	“死人粥”（已检验）
 Items.Days.Day4.Day4_Q1.1_GrifsTip.Day4_Q1.1_AglayaLetter.Description2	原是厚厚一叠往来书信，如今烧得只剩几行字，还有一枚铁心徽记。
 Items.Days.Day4.Day4_Q1.1_GrifsTip.Day4_Q1.1_AglayaLetter.Description	一股烟味，一碰就沾一手黑灰。
 Items.Days.Day4.Day4_Q1.1_GrifsTip.Day4_Q1.1_AglayaLetter.Name	烧焦的文件
-Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PlagueWater_Analyser.Description2	水是生命之源。这水里活着沙疫的病原体，谁喝，谁死。
+Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PlagueWater_Analyser.Description2	水是生命之源。这水里的沙疫病原体还活着，喝下去的人却活不成。
 Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PlagueWater_Analyser.Description	受沙疫污染的水。
 Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PlagueWater_Analyser.Name	水样（已检验）
-Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PureWater_Analyser.Description2	检验结果显示，矿物质含量很高，沙疫却半点踪迹也没有。这水可以放心喝！
+Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PureWater_Analyser.Description2	检验结果：矿物质含量偏高，未发现沙疫的踪迹。这水能喝！
 Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PureWater_Analyser.Description	干净的饮用水。
 Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_PureWater_Analyser.Name	水样（已检验）
 Items.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_WaterChine.Description2	供水系统是小弗拉德办得最漂亮的一件事，却遭人蓄意破坏。如今镇上只剩疫情暴发前存下的水。这一份取自肋骨区的水桶。
@@ -628,28 +628,28 @@ Items.Days.Day6.Day6_Q7_VladAndTheGardenCity.Day6_Q7_VladDrawerKey.Description	�
 Items.Days.Day6.Day6_Q7_VladAndTheGardenCity.Day6_Q7_VladDrawerKey.Name	小弗拉德的箱子钥匙
 Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne.Description2	染疫公牛的血样。感染一天后采集。得查明病原体是否还活着。
 Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne.Description	染疫公牛的血样。
-Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne.Name	公牛第一次血检
+Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne.Name	公牛血样·第一次
 Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne_Analyser.Description2	公牛外表没什么变化，沙疫的病原体却已开始在血液里繁殖。必须继续观察。
 Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne_Analyser.Description	不做检验，牛血和人血根本分不出来。
-Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne_Analyser.Name	公牛第一次血检（已检验）
+Items.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_BullSampleOne_Analyser.Name	公牛血样·第一次（已检验）
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Empty.Description2	拿这种表格，我顶多能开张吗啡处方。药房还不收。
-Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Empty.Description	白纸一张。Tabula rasa.
+Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Empty.Description	Tabula rasa. 白纸一张。
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Empty.Name	空白法令表
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Full.Description2	检疫措施，乱得井井有条。
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Full.Description	仿佛什么都没发生过。
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Full.Name	填好的法令表
-Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Names.Description2	差一点就能颁布的法令。只缺计算结果，少了这些数字，反而弊大于利。
-Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Names.Description	只需还原计算结果。
+Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Names.Description2	法令差一点就能颁布了。只缺计算结果，可少了这些数字，颁下去反倒弊大于利。
+Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Names.Description	还差计算结果就能复原。
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Names.Name	写有标题的法令表
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Numbers.Description2	这么多计算，看一眼就头晕。只要弄明白哪些数字对应哪条法令就行。
-Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Numbers.Description	只需把数字和法令一一对上。
+Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Numbers.Description	还得把数字和法令一一对上。
 Items.Days.Day8.Day8_Q15.1_DecreesSaving.Day8_Q15.1_DecreesDeck_Numbers.Name	写有计算结果的法令表
 Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo.Description2	染疫公牛的血样。感染两天后采集。得查明沙疫是否已开始侵袭血细胞。
 Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo.Description	染疫公牛的血样。
-Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo.Name	公牛第二次血检
+Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo.Name	公牛血样·第二次
 Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo_Analyser.Description2	沙疫正在破坏公牛的免疫系统，进展比在人体内缓慢。看来明天就会出现最初的外在症状。
 Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo_Analyser.Description	外表没有变化。
-Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo_Analyser.Name	公牛第二次血检（已检验）
+Items.Days.Day8.Day8_Q15.2_BullSaving.Day8_Q15_BullSampleTwo_Analyser.Name	公牛血样·第二次（已检验）
 Items.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_KeyToKapellaWing.Description2	她的女仆给我的。但愿这条线索别断了。
 Items.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_KeyToKapellaWing.Description	简朴。厚重。很奥尔吉姆斯基。
 Items.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_KeyToKapellaWing.Name	卡佩拉侧厅的钥匙
@@ -679,24 +679,24 @@ Items.Days.Day9.Day9_Q12_BloodRivers.Day9_Q12_PolyBlood_Analyser.Description	这
 Items.Days.Day9.Day9_Q12_BloodRivers.Day9_Q12_PolyBlood_Analyser.Name	多面体下的血（已检验）
 Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree.Description2	染疫公牛的血样。感染三天后采集。得查明公牛是否已成了带菌者。
 Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree.Description	染疫公牛的血样。
-Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree.Name	公牛第三次血检
+Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree.Name	公牛血样·第三次
 Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree_Analyser.Description2	公牛的免疫系统已经启动，血液对沙疫几乎不再有反应。可这份免疫力能维持多久？
 Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree_Analyser.Description	公牛的免疫系统成功抵御了沙疫！
-Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree_Analyser.Name	公牛第三次血检（已检验）
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesFailed_Analyser.Description2	糟透了！没有一份血样与卡捷琳娜的血相容。亚历山大的最接近，可就连他的血也太危险。输不成了。
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesFailed_Analyser.Description	彻底失败！没有一份血样与卡捷琳娜的血相容。
+Items.Days.Day9.Day9_Q16.1_LastBullAnalysis.Day9_Q16.1_BullSampleThree_Analyser.Name	公牛血样·第三次（已检验）
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesFailed_Analyser.Description2	糟透了！没有一份血样与卡捷琳娜的血相容。亚历山大的最接近，可用他的血也太危险。没法输血了。
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesFailed_Analyser.Description	全不相容！没有一份血样能给卡捷琳娜用。
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesFailed_Analyser.Name	几小瓶血（已检验）
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesNotTested.Description2	几小瓶血。供血者有好几位人选，受血者却只有一人，卡捷琳娜·萨布罗娃。我得做配血试验。
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesNotTested.Description	供血人选越多，配血成功的机会越大。
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesNotTested.Description2	几小瓶血，供血的人选有好几位，受血的却只有卡捷琳娜·萨布罗娃一人。我得做配血试验。
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesNotTested.Description	供血的人选越多，找到相容血样的机会就越大。
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesNotTested.Name	几小瓶血
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesRubin_Analyser.Description2	鲁宾的血能用！幸好他人就在这儿。可他能一边做手术，一边献血吗？
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesRubin_Analyser.Description	鲁宾的血可以用来输血！
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesRubin_Analyser.Description2	鲁宾的血能用！幸好他就在这儿。可他能一边做手术，一边献血吗？
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesRubin_Analyser.Description	配血成功！鲁宾可以献血。
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesRubin_Analyser.Name	几小瓶血（已检验）
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYuliaRubin_Analyser.Description2	柳里切娃和鲁宾的血都能用！当然选尤利娅，鲁宾说不定另有用处。会有人去接她。
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYuliaRubin_Analyser.Description	柳里切娃和鲁宾的血都可以用来输血！
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYuliaRubin_Analyser.Description2	尤利娅·柳里切娃和鲁宾的血都能用！当然选尤利娅，鲁宾说不定另有用处。会有人去接她。
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYuliaRubin_Analyser.Description	配血成功！尤利娅·柳里切娃和鲁宾都可以献血。
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYuliaRubin_Analyser.Name	几小瓶血（已检验）
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYulia_Analyser.Description2	尤利娅的血能用！萨布罗夫的人会去请她来献血。
-Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYulia_Analyser.Description	尤利娅的血可以用来输血！
+Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYulia_Analyser.Description	配血成功！尤利娅可以献血。
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_BloodSamplesYulia_Analyser.Name	几小瓶血（已检验）
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_Death_Anesthesia.Description	不用吗啡，麻醉能做到的最好程度也就如此了。不过，她有过药物成瘾史，还是令人不安……
 Items.Days.Day9.Day9_Q1_Surgery.Day9_Q1_Death_Anesthesia.Name	麻醉成功
@@ -4136,9 +4136,9 @@ Notifications.Tutorial.Notification_ClockItemsInventory.Description	重要的东
 Notifications.Tutorial.Notification_ClockItemsInventory.Name	纷乱的思绪
 Notifications.Tutorial.Notification_ClockItemsTrigger.Description	换到另一天时，消耗品会留在钟里。只有回到找到它们的那一天，才能取回。
 Notifications.Tutorial.Notification_ClockItemsTrigger.Name	记忆
-Notifications.Tutorial.Notification_CraftListTutorial.Description	要紧的是别莽撞。弄错一步，用上的原料就全毁了。最好先按 <InputActions/UI/CraftRecipes> 查看全部配方。
+Notifications.Tutorial.Notification_CraftListTutorial.Description	配错了，放进去的原料就全白费了。最好先按 <InputActions/UI/CraftRecipes> 查看全部配方。
 Notifications.Tutorial.Notification_CraftListTutorial.Name	配制药物
-Notifications.Tutorial.Notification_CraftSlotsTutorial.Description	在这儿，我能用找到的材料配药。太复杂的做不了，两三味原料倒可以凑出点东西。
+Notifications.Tutorial.Notification_CraftSlotsTutorial.Description	我可以用找到的原料在这里配药。太复杂的不行，两三味原料的方子倒是能配。
 Notifications.Tutorial.Notification_CraftSlotsTutorial.Name	配制药物
 Notifications.Tutorial.Notification_CraftStationTutorial.Description	药店都关了门，存药也所剩无几。好在有这套设备，我需要的东西几乎都能自己配。
 Notifications.Tutorial.Notification_CraftStationTutorial.Name	新配方
@@ -4176,10 +4176,10 @@ Notifications.Tutorial.Notification_GunFleeTutorial.Description	千万不能让�
 Notifications.Tutorial.Notification_GunFleeTutorial.Name	战术撤退
 Notifications.Tutorial.Notification_GunPanicTutorial.Description	他们也知道怕。朝天放一枪，或者让他们看见同伙倒下，迟早能把他们吓退。
 Notifications.Tutorial.Notification_GunPanicTutorial.Name	凡人而已
-Notifications.Tutorial.Notification_HowKillShabnak.Description	得去找沙布纳克。找到她后，按 <InputActions/Weapon/Silver> 将原型机切到射弹模式，再按 <InputActions/Weapon/Shoot> 射击。击中瘟疫的化身，就能减轻疫情。我只有一次机会。
-Notifications.Tutorial.Notification_HowKillShabnak.Name	传染源
-Notifications.Tutorial.Notification_HowKillShabnakGamepad.Description	得去找沙布纳克。找到她后，按住 <InputActions/UI/WeaponSelector> 选择原型机的射弹模式，再按 <InputActions/Weapon/Shoot> 射击。击中瘟疫的化身，就能减轻疫情。我只有一次机会。
-Notifications.Tutorial.Notification_HowKillShabnakGamepad.Name	传染源
+Notifications.Tutorial.Notification_HowKillShabnak.Description	找到沙布纳克后，按 <InputActions/Weapon/Silver> 将原型机切到射弹模式，再按 <InputActions/Weapon/Shoot> 开火。击中她就能减轻疫情。我只有一次机会。
+Notifications.Tutorial.Notification_HowKillShabnak.Name	疫源
+Notifications.Tutorial.Notification_HowKillShabnakGamepad.Description	找到沙布纳克后，按住 <InputActions/UI/WeaponSelector> 选择原型机的射弹模式，再按 <InputActions/Weapon/Shoot> 开火。击中她就能减轻疫情。我只有一次机会。
+Notifications.Tutorial.Notification_HowKillShabnakGamepad.Name	疫源
 Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Description	火柴、药瓶这类小东西，放在衣袋（快捷栏）里，比每次都翻背包方便。
 Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_LightBonfiresTutorial.Description	这个街区已被感染，封锁了。只有点起几堆篝火，我才能离开。
@@ -4202,11 +4202,11 @@ Notifications.Tutorial.Notification_MedicalLootTutorial.Description	药物能改
 Notifications.Tutorial.Notification_MedicalLootTutorial.Name	心绪起伏
 Notifications.Tutorial.Notification_MicroscopeFocusTutorial.Description	用 <InputActions/Microscope/Distinctness> 调焦，就能把细菌看得更清楚。
 Notifications.Tutorial.Notification_MicroscopeFocusTutorial.Name	微观世界
-Notifications.Tutorial.Notification_MicroscopeHowToStartTutorial.Description	我可以在显微镜下研究采集到的样本。
+Notifications.Tutorial.Notification_MicroscopeHowToStartTutorial.Description	采来的样本可以放到显微镜下检验。
 Notifications.Tutorial.Notification_MicroscopeHowToStartTutorial.Name	得力的工具
-Notifications.Tutorial.Notification_MicroscopeReagentsTutorial.Description	检验需要试剂。试剂得由医生自己备齐。
+Notifications.Tutorial.Notification_MicroscopeReagentsTutorial.Description	检验样本要用试剂，得靠我自己备足。
 Notifications.Tutorial.Notification_MicroscopeReagentsTutorial.Name	得力的工具
-Notifications.Tutorial.Notification_MicroscopeTimerTutorial.Description	培养物存活的时间有限，我得抓紧。样本一死，就没用了。
+Notifications.Tutorial.Notification_MicroscopeTimerTutorial.Description	培养物活不了多久，我得抓紧检验。样本一死就没用了。
 Notifications.Tutorial.Notification_MicroscopeTimerTutorial.Name	微观世界
 Notifications.Tutorial.Notification_MicroscopeZoomTutorial.Description	用 <InputActions/Microscope/Layers> 调节放大倍数，再用 <InputActions/Microscope/TutorialMicroscopeCamera> 在样本里寻找红色细菌。
 Notifications.Tutorial.Notification_MicroscopeZoomTutorial.Name	微观世界
@@ -4224,14 +4224,14 @@ Notifications.Tutorial.Notification_Permadeath.Description	要是死时连一点
 Notifications.Tutorial.Notification_Permadeath.Name	不容有失
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Description	淡漠会不断加深，人也会越来越无动于衷。要想走快些，就得提高躁狂，抵消淡漠。
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Name	躁狂与淡漠
-Notifications.Tutorial.Notification_ProbeComplete.Description	样本到手了。回静水居去！那里有一台长嘴蒸馏器，可以制备弹药。没时间用分析仪了。
+Notifications.Tutorial.Notification_ProbeComplete.Description	样本到手，赶紧回静水居！用那台长嘴蒸馏器就能制备弹药。没时间再用分析仪了。
 Notifications.Tutorial.Notification_ProbeComplete.Name	采集样本
-Notifications.Tutorial.Notification_ProbeLose.Description	失败了。得再试一次。这回不能把视线移开太久，也不能离疫源太远。
+Notifications.Tutorial.Notification_ProbeLose.Description	失败了。得再试一次。这回不能长时间移开视线，也不能离疫源太远。
 Notifications.Tutorial.Notification_ProbeLose.Name	采集样本
 Notifications.Tutorial.Notification_PropsMetabolismTutorial.Description	按 <InputActions/Interact/DefaultInteract> 与某些物件互动会影响心境。按住 <InputActions/Weapon/Tags> 进入专注模式，就很容易发现它们。
 Notifications.Tutorial.Notification_PropsMetabolismTutorial.Name	物质世界
-Notifications.Tutorial.Notification_PrototypeEmpty.Description	原型机空了，驱不散疫雾。静水居有座黄铜装填台，旁边的箱子里通常有够装填一次的材料。
-Notifications.Tutorial.Notification_PrototypeEmpty.Name	饱和度耗尽
+Notifications.Tutorial.Notification_PrototypeEmpty.Description	原型机的饱和度一归零，就驱不散疫雾了。得回静水居的黄铜装填台重新装填。旁边箱子里的原料通常够装填一次。
+Notifications.Tutorial.Notification_PrototypeEmpty.Name	原型机饱和度归零
 Notifications.Tutorial.Notification_QuestResetAutomaticTutorial.Description	只有讲完的故事才会写进审讯记录。故事若讲到一半就撂下，只能从头再讲。
 Notifications.Tutorial.Notification_QuestResetAutomaticTutorial.Name	笔胜于剑
 Notifications.Tutorial.Notification_QuestResetTutorial.Description	照我的决定走下去，不论如何都免不了坐牢。我得换个做法。找到思绪链的末端，在开始这一天之前按 <InputActions/Hints/MindQuestResetHint> 改写往事。
@@ -4242,11 +4242,11 @@ Notifications.Tutorial.Notification_QuickSlotTutorial.Description	把消耗品�
 Notifications.Tutorial.Notification_QuickSlotTutorial.Name	四个衣袋
 Notifications.Tutorial.Notification_RushTutorial.Description	躁狂高涨，世界便会加速，我的健康也会受损。再过了头，眼前竟会浮现指路的线索。
 Notifications.Tutorial.Notification_RushTutorial.Name	躁狂
-Notifications.Tutorial.Notification_ShabnakBridesMetabolismTutorial.Description	在她们任何一个身边待得太久，我的心脏都会撑不住。可要是认错，走过真正的沙布纳克身边，她就会惩罚我。千万别弄混。
+Notifications.Tutorial.Notification_ShabnakBridesMetabolismTutorial.Description	不管靠近哪一个，待得太久，我的心脏都会撑不住。可要是认错了，从真正的沙布纳克身边走过去，她就会惩罚我。千万别看走眼。
 Notifications.Tutorial.Notification_ShabnakBridesMetabolismTutorial.Name	泥塑的印痕
-Notifications.Tutorial.Notification_ShabnakBridesTutorial.Description	沙布纳克化作了草药新娘。真正的沙布纳克双眼雪白。凭这一点，我就能认出真正的敌人。
+Notifications.Tutorial.Notification_ShabnakBridesTutorial.Description	沙布纳克扮成了草药新娘。看眼睛就能认出她来：双眼雪白的那个才是真身。
 Notifications.Tutorial.Notification_ShabnakBridesTutorial.Name	泥塑的女人
-Notifications.Tutorial.Notification_ShabnakClonesTutorial.Description	荒坯区曾燃起黄色的火焰。如果沙布纳克走入火中，火焰却是别的颜色，那就不是沙疫。我得盯紧篝火。沙布纳克有心智，还会学习。她会想法子骗我。
+Notifications.Tutorial.Notification_ShabnakClonesTutorial.Description	在荒坯区，火焰是黄色的。沙布纳克一踏进篝火，火焰要是变了颜色，那就不是沙疫的真身。我得盯紧火焰。沙布纳克有心智，还会学习。她会想办法骗我。
 Notifications.Tutorial.Notification_ShabnakClonesTutorial.Name	沙疫在变
 Notifications.Tutorial.Notification_ShabnakFirst.Description	原型机能拖慢她。篝火也能拖慢她。可什么都拦不住她。当心。
 Notifications.Tutorial.Notification_ShabnakFirst.Name	草原来物
@@ -4254,13 +4254,13 @@ Notifications.Tutorial.Notification_ShabnakHideTutorial.Description	今天，沙
 Notifications.Tutorial.Notification_ShabnakHideTutorial.Name	捉迷藏
 Notifications.Tutorial.Notification_ShabnakHit.Description	杀不死她。朝目的地跑，别让她抓住。
 Notifications.Tutorial.Notification_ShabnakHit.Name	噩梦的化身
-Notifications.Tutorial.Notification_ShabnakSeekTutorial.Description	我得循声找到她，发射弹药。耽搁太久，她就会另找藏身之处，到时又得从头找起。
+Notifications.Tutorial.Notification_ShabnakSeekTutorial.Description	我得循声找到她，把这发弹药打出去。要是耽搁太久，她就会换个地方躲起来，我又得从头找起。
 Notifications.Tutorial.Notification_ShabnakSeekTutorial.Name	捉迷藏
-Notifications.Tutorial.Notification_SprayWeaponChargeButtonTutorial.Description	先把物品放进槽位，再按“装填”。
+Notifications.Tutorial.Notification_SprayWeaponChargeButtonTutorial.Description	把原料放进槽位，再按“装填”。
 Notifications.Tutorial.Notification_SprayWeaponChargeButtonTutorial.Name	装填原型机
-Notifications.Tutorial.Notification_SprayWeaponChargeSocketsTutorial.Description	消毒液由三味原料配成：兴奋剂、麻醉剂和毒素。
+Notifications.Tutorial.Notification_SprayWeaponChargeSocketsTutorial.Description	配制消毒液需要三种原料：兴奋剂、麻醉剂和毒素。
 Notifications.Tutorial.Notification_SprayWeaponChargeSocketsTutorial.Name	装填原型机
-Notifications.Tutorial.Notification_SprayWeaponChargeTutorial.Description	使用原型机前必须先装填。原料在柜里，装填台在桌上。
+Notifications.Tutorial.Notification_SprayWeaponChargeTutorial.Description	原型机得先装填才能用。原料在柜子里，装填台就在桌上。
 Notifications.Tutorial.Notification_SprayWeaponChargeTutorial.Name	装填原型机
 Notifications.Tutorial.Notification_StaffCostTutorial.Description	法令对小镇的影响各不相同，都得动用应急指挥部的资源。人手可以替换，用掉的物资却收不回来。
 Notifications.Tutorial.Notification_StaffCostTutorial.Name	资源
@@ -4278,8 +4278,8 @@ Notifications.Tutorial.Notification_StaffSlotsTutorial.Description	我获准每�
 Notifications.Tutorial.Notification_StaffSlotsTutorial.Name	法令
 Notifications.Tutorial.Notification_StaffTableTutorial.Description	坐到应急指挥部的办公桌前，就能处理镇上的事务。
 Notifications.Tutorial.Notification_StaffTableTutorial.Name	应急指挥部办公桌
-Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Description	沙布纳克变幻莫测，我却只有一次机会。开火前，最好先用篝火或原型机把她困在原地。
-Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Name	仅此一次
+Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Description	沙布纳克变幻莫测，我却只有一次机会。开火前，最好先用篝火或原型机让她暂时动弹不得。
+Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Name	只有一次机会
 Notifications.Tutorial.Notification_SuicideTimerTutorial.Description	我的手已伸向最后一颗子弹。要是能赶紧理清思绪，我就能住手。<i>得在时间耗尽之前找出能让我释怀的念头，逐一点中。</i>
 Notifications.Tutorial.Notification_SuicideTimerTutorial.Name	终点
 Notifications.Tutorial.Notification_SuicideTutorial.Description	淡漠已到极限，求生的意志渐渐消退。最后的希望，是抓住一个念头……
@@ -4290,7 +4290,7 @@ Notifications.Tutorial.Notification_TakeThings.Description	从钟表机芯下方
 Notifications.Tutorial.Notification_TakeThings.Name	从钟表机芯下方的柜子里取回物品。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	应急指挥部的趋势图上，传染程度或动乱程度一旦越过红线，小镇就没有未来了。想继续往前走，我就得每天设法挽救小镇：颁布有效的法令，或清除疫源。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Name	小镇必须活下去
-Notifications.Tutorial.Notification_UseProbe.Description	这是战胜沙布纳克的关键。我得按 <InputActions/Interact/DefaultInteract> 把地上的孢子收进原型机。沙布纳克可不会高兴。但我不能把头转开太久，更不能逃走。
+Notifications.Tutorial.Notification_UseProbe.Description	这是战胜沙布纳克的关键。按 <InputActions/Interact/DefaultInteract> 把地上的孢子收进原型机。沙布纳克准会来捣乱，可我不能移开视线太久，更不能逃走。
 Notifications.Tutorial.Notification_UseProbe.Name	采集样本
 Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Description	当天所有病人都诊断正确，就能得到疫苗接种令。哪怕只误诊一人，也拿不到这道法令，必须重过这一天，纠正错误。
 Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Name	疫苗接种令
@@ -5149,9 +5149,9 @@ QuestMarkers.Common.QuestMarkers_Hospital.Description	病人们在等我。要�
 QuestMarkers.Common.QuestMarkers_Hospital.Name	医院
 QuestMarkers.Days.Day0.Day0_Q12_HospitalResult.Day0_Q12_Stillwater_Diagnoses.Description	我给病人做过检查了。结果应该会送到静水居。
 QuestMarkers.Days.Day0.Day0_Q12_HospitalResult.Day0_Q12_Stillwater_Diagnoses.Name	静水居
-QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_PlagueQuarter.Description	我制成了一发对付瘟疫的弹药。明天必定失效。得赶在她吞噬我之前，向她开火。
+QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_PlagueQuarter.Description	我制备了一发对付瘟疫的弹药，明天就会失效。得趁她还没吞了我，抢先开火。
 QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_PlagueQuarter.Name	疫区
-QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_Stillwater_FirstProbe.Description	该研究一下从疫源取得的样本了。静水居有专门的仪器。
+QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_Stillwater_FirstProbe.Description	该检验从疫源采来的样本了。静水居有专门的仪器。
 QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_Stillwater_FirstProbe.Name	静水居
 QuestMarkers.Days.Day0.Day0_Q16_ShardsKintsugi.Day0_Q16_Cathedral_Kintsugi.Description	今天，大教堂能让毁坏的东西恢复原状。
 QuestMarkers.Days.Day0.Day0_Q16_ShardsKintsugi.Day0_Q16_Cathedral_Kintsugi.Name	大教堂
@@ -5387,7 +5387,7 @@ QuestMarkers.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Horns_Khan.Description	�
 QuestMarkers.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Horns_Khan.Name	熔炉
 QuestMarkers.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Rod_Dog.Description	得赶在有人受伤之前，让镇长知道这帮孩子有多无法无天。
 QuestMarkers.Days.Day2.Day2_Q11_HoundTreatment.Day2_Q11_Rod_Dog.Name	权杖宅
-QuestMarkers.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_Stillwater.Description	哪怕指挥部还没成立，我也能调配药物，做化学实验。
+QuestMarkers.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_Stillwater.Description	即使指挥部还没成立，我也能在这里配制药物，做化学实验。
 QuestMarkers.Days.Day2.Day2_Q12_1_Incense.Day2_Q12_1_Stillwater.Name	静水居
 QuestMarkers.Days.Day2.Day2_Q12_SmokeOnThePeter.Day2_Q12_BrokenHeart.Description	彼得正在酒馆里消磨时光。
 QuestMarkers.Days.Day2.Day2_Q12_SmokeOnThePeter.Day2_Q12_BrokenHeart.Name	碎心酒馆
@@ -6124,7 +6124,7 @@ UI.AmmoNumNotification.7	七
 UI.AmmoNumNotification.8	八
 UI.AmmoNumNotification.9	九
 UI.Analyser.Buttons.Explore	<InputActions/UI/Analyser> 检验
-UI.Analyser.Labels.MaterialExplore	已检验样本
+UI.Analyser.Labels.MaterialExplore	检验完毕
 UI.Analyser.Labels.Material	材料
 UI.Building.AndrewBar	碎心酒馆
 UI.Building.Anna	柳庄
@@ -6895,7 +6895,7 @@ UI.Interact.NotBreak	打不破
 UI.Interact.Press	按下
 UI.Interact.Probe	采样
 UI.Interact.Push	推
-UI.Interact.PutANutshell	放入果壳
+UI.Interact.PutANutshell	放入坚果壳
 UI.Interact.Release	放走
 UI.Interact.RingTheBell	敲钟
 UI.Interact.Sit	坐下
@@ -6909,9 +6909,9 @@ UI.Interact.Take	拿取
 UI.Interact.TimeSkip	跳过时间
 UI.Interact.Touch	触摸
 UI.Interact.Trade	交易
-UI.InteractObjects.InteractObjectHeaders.Analyser	分析物品
+UI.InteractObjects.InteractObjectHeaders.Analyser	检验物品
 UI.InteractObjects.InteractObjectHeaders.Clock	时钟
-UI.InteractObjects.InteractObjectHeaders.Craft	调配药物
+UI.InteractObjects.InteractObjectHeaders.Craft	配制药物
 UI.InteractObjects.InteractObjectHeaders.DontBreak	打不碎
 UI.InteractObjects.InteractObjectHeaders.SprayWeaponBulletGenerator	制备弹药
 UI.InteractObjects.InteractObjectHeaders.SprayWeaponCharger	装填原型机
@@ -6919,14 +6919,14 @@ UI.InteractObjects.InteractObjectHeaders.StaffTable	查看法令
 UI.InteractObjects.InteractObjectHeaders.TimeTravelClock	回望过去
 UI.Inventories.DividePanel.DivideButton	拆分
 UI.Inventories.DividePanel.Title	拆分物品
-UI.Inventories.ItemTooltips.ItemCostTooltip	花费：
+UI.Inventories.ItemTooltips.ItemCostTooltip	价值：
 UI.Inventories.ItemTooltips.ItemHealthTooltip	健康：<value>
 UI.Inventories.ItemTooltips.ItemNegativeMetabolistTooltip	淡漠：<value>
 UI.Inventories.ItemTooltips.ItemPositiveMetabolismTooltip	躁狂：<value>
-UI.Inventories.ItemTooltips.ItemSilverBulletAmmoTooltip	饱腹度：<value>
+UI.Inventories.ItemTooltips.ItemSilverBulletAmmoTooltip	饱和度：<value>
 UI.Inventories.ItemTooltips.ItemSilverBulletAvailableTooltip	弹药：
-UI.Inventories.ItemTooltips.ItemSilverBulletAvailable	已备妥
-UI.Inventories.ItemTooltips.ItemSilverBulletNotAvailable	未备妥
+UI.Inventories.ItemTooltips.ItemSilverBulletAvailable	已制备
+UI.Inventories.ItemTooltips.ItemSilverBulletNotAvailable	未制备
 UI.Inventories.ItemTooltips.ItemWeaponAmmoTooltip	子弹：<value>
 UI.LootBox.LootBoxHeaders.Backpack	背包
 UI.LootBox.LootBoxHeaders.Bell	钟
@@ -6942,7 +6942,7 @@ UI.LootBox.LootBoxHeaders.Corpse	尸体
 UI.LootBox.LootBoxHeaders.DeskDrawer	书桌抽屉
 UI.LootBox.LootBoxHeaders.Marauder	劫掠者
 UI.LootBox.LootBoxHeaders.Suitcase	手提箱
-UI.LootBox.LootBoxHeaders.Wardrobe	写字台
+UI.LootBox.LootBoxHeaders.Wardrobe	五斗柜
 UI.LootBox.LootBoxHeaders.Watch	时钟
 UI.LootWindow.Buttons.TakeAll	<InputActions/UI/TakeAll> 全部拿取
 UI.LootWindow.Headers.Inventory	背包
@@ -7177,7 +7177,7 @@ UI.MessengersWindow.Titles.Aadministration	行政当局
 UI.MessengersWindow.Titles.Guarantors	担保人
 UI.MessengersWindow.Titles.Quests	任务
 UI.MessengersWindow.Titles.Report	报告
-UI.Metabolism.ItemTooltip.Hint	会成瘾。每次使用，效果都会减弱。
+UI.Metabolism.ItemTooltip.Hint	会成瘾，越用效果越弱。
 UI.Metabolism.MetabolismHints.ApathyCritical	什么都不想要了。连活也不想活了。
 UI.Metabolism.MetabolismHints.Apathy	这座镇子压得我喘不过气，还夺走了我的时间。
 UI.Metabolism.MetabolismHints.Normal	眼下，我还维持得住平衡。
@@ -7185,9 +7185,9 @@ UI.Metabolism.MetabolismHints.PsychosisCritical	神经绷到了极限，心脏�
 UI.Metabolism.MetabolismHints.Psyhcosis	神经紧绷，动作倒快了起来。
 UI.Metabolism.MetabolismTooltip.Description	外圈显示精神状态。指针顺时针移动表示躁狂加剧，逆时针移动表示淡漠加深。两种极端状态都会损害健康、削弱能力。可以使用背包里的消耗品调节。\n\n内圈显示健康状况。
 UI.Metabolism.MetabolismTooltip.Name	精神状态／健康
-UI.Microscope.BacteriaHint	寻找红色细菌
+UI.Microscope.BacteriaHint	找出红色细菌
 UI.Microscope.GetSampleButton	<InputActions/Microscope/GatherSample> 采样
-UI.Microscope.Glasses	剩余载玻片
+UI.Microscope.Glasses	剩余载玻片数
 UI.Microscope.HasSampleButton	已采样
 UI.Microscope.Material	材料
 UI.Microscope.NotEnoughGlassesButton	载玻片已用完
@@ -7196,7 +7196,7 @@ UI.Microscope.ResearchButton	<InputActions/Microscope/StartMicroscope> 检验
 UI.Microscope.TimeHint	检验所需时间
 UI.MicroscopeFinals.Bad.Description	发现病原体
 UI.MicroscopeFinals.Bad.Name	器官有病变
-UI.MicroscopeFinals.Failure.Description	未得出检验结果
+UI.MicroscopeFinals.Failure.Description	未能得出检验结果
 UI.MicroscopeFinals.Failure.Name	检验失败
 UI.MicroscopeFinals.Good.Description	未检出病原体
 UI.MicroscopeFinals.Good.Name	器官健康
@@ -7349,15 +7349,15 @@ UI.ProbeMinigame.Labels.DescriptionLose	得去别的街区找一份新样本。
 UI.ProbeMinigame.Labels.TitleComplete	已取得样本
 UI.ProbeMinigame.Labels.TitleLose	样本已损坏
 UI.SprayWeaponBulletGenerator.Buttons.Generate	<InputActions/UI/ChargeSprayWeapon> 制备弹药
-UI.SprayWeaponBulletGenerator.Labels.HasBeenPrepared	已备妥
+UI.SprayWeaponBulletGenerator.Labels.HasBeenPrepared	已制备
 UI.SprayWeaponBulletGenerator.Labels.Probe	样本
-UI.SprayWeaponBulletGenerator.Labels.TodayNeedToManage	必须趁弹药还有效，在今天消灭疫源。
+UI.SprayWeaponBulletGenerator.Labels.TodayNeedToManage	弹药只在当天有效，必须在今天清除疫源。
 UI.SprayWeaponCharger.Buttons.Charge	<InputActions/UI/ChargeSprayWeapon> 装填
 UI.SprayWeaponCharger.Labels.ItShouldLastLittleLonger	应该还能再用一阵。
-UI.SprayWeaponCharger.Labels.Material	材料
+UI.SprayWeaponCharger.Labels.Material	原料
 UI.SprayWeaponCharger.Labels.NotEnoughIngredients	原料不足
-UI.SprayWeaponCharger.Labels.PrototypeHasAlreadyBeenRefueled	原型机已装填
-UI.SprayWeaponCharger.Labels.PrototypeIsFueled	原型机装填完毕
+UI.SprayWeaponCharger.Labels.PrototypeHasAlreadyBeenRefueled	原型机已装填，无需重复
+UI.SprayWeaponCharger.Labels.PrototypeIsFueled	原型机装填成功
 UI.SprayWeaponCharger.Labels.TimeHint	用于装填
 UI.Staffs.Cards.Button.Accept	批准
 UI.Staffs.Cards.Button.Approved	已批准

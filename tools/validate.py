@@ -398,6 +398,120 @@ def check_place_names(lines, delta):
             require(other.setdefault(title, delta[key]) == delta[key], 'Marker title mismatch: ' + key)
     print('Marker titles:', len(markers), 'including', matched, 'matched to map locations')
 
+def check_inventory(labels):
+    tip = 'UI.Inventories.ItemTooltips.Item'
+    fields = {
+        'HealthTooltip': '健康：<value>', 'WeaponAmmoTooltip': '子弹：<value>',
+        'NegativeMetabolistTooltip': '淡漠：<value>', 'PositiveMetabolismTooltip': '躁狂：<value>',
+        'SilverBulletAmmoTooltip': '饱和度：<value>', 'SilverBulletAvailableTooltip': '弹药：',
+        'SilverBulletAvailable': '已制备', 'SilverBulletNotAvailable': '未制备', 'CostTooltip': '价值：',
+    }
+    for suffix, expected in fields.items():
+        key = tip + suffix
+        require(labels[key] == expected, 'Inventory field mismatch: ' + key)
+
+    # Both stations use UI/ChargeSprayWeapon. One refills the Prototype and
+    # the other prepares the single-use projectile; their labels must differ.
+    headers = 'UI.InteractObjects.InteractObjectHeaders.'
+    generator = 'UI.SprayWeaponBulletGenerator.'
+    charge = 'UI.SprayWeaponCharger.'
+    tutorial = 'Notifications.Tutorial.Notification_'
+    for key, expected in [
+        (headers + 'Craft', labels['UI.Menu.BottomButtons.StartCraft']),
+        (headers + 'Analyser', labels['UI.Menu.BottomButtons.Analyser'] + '物品'),
+        (headers + 'SprayWeaponCharger', '装填原型机'),
+        (headers + 'SprayWeaponBulletGenerator', '制备' + labels['Items.BulletGenerator.SilverBullet.Name']),
+        (charge + 'Buttons.Charge', '装填'), (generator + 'Buttons.Generate', '制备弹药'),
+        (generator + 'Labels.HasBeenPrepared', labels[tip + 'SilverBulletAvailable']),
+        (generator + 'Labels.Probe', labels['Items.BulletGenerator.Probe.Name']),
+        (charge + 'Labels.Material', labels['UI.CraftWindow.Labels.Ingredients']),
+    ]:
+        require(re.sub(r'^<InputActions/[^>]+> *', '', labels[key]) == expected,
+                'Station label mismatch: ' + key)
+    for suffix in ('Charge', 'ChargeSockets', 'ChargeButton'):
+        key = tutorial + 'SprayWeapon' + suffix + 'Tutorial.Name'
+        require(labels[key] == labels[headers + 'SprayWeaponCharger'], 'Charger tutorial mismatch: ' + key)
+    for suffix in ('Name', 'Description'):
+        key = tutorial + 'PrototypeEmpty.' + suffix
+        require('饱和度' in labels[key] and '归零' in labels[key], 'Prototype gauge mismatch: ' + key)
+    for device in ('', 'Gamepad'):
+        key = tutorial + 'HowKillShabnak' + device
+        require(labels[key + '.Name'] == labels[tutorial + 'FindProbe.Name'],
+                'Projectile tutorial mismatch: ' + key + '.Name')
+        require('只有一次机会' in labels[key + '.Description'],
+                'Projectile tutorial mismatch: ' + key + '.Description')
+
+
+def check_samples(labels):
+    # Test status independently of the result. Some products change name
+    # after analysis; the four possible surgery outcomes share one title.
+    items = {key.split('.')[-2]: key for key in labels if key.startswith('Items.') and key.endswith('.Name')}
+    require(len(items) == 185, 'Unexpected or ambiguous inventory names')
+    examined = 0
+    for name, key in items.items():
+        original = re.sub(r'_(Analyser|Analysed)$', '', name)
+        changed = original != name
+        require(('已检验' in labels[key]) == changed, 'Sample status mismatch: ' + key)
+        if not changed:
+            continue
+        examined += 1
+        if original.startswith('Day9_Q1_BloodSamples'):
+            original = 'Day9_Q1_BloodSamplesNotTested'
+        if original in ('Day4_Q16_PlagueWater', 'Day4_Q16_PureWater'):
+            expected = '水样'
+        elif original == 'Day3_Q4_Vaccine':
+            expected = '“死人粥”'
+        else:
+            require(original in items, 'Missing source item: ' + key)
+            expected = labels[items[original]]
+        require(labels[key] == expected + '（已检验）', 'Examined item mismatch: ' + key)
+    require(examined == 24, 'Unexpected examined item count')
+    for name, day in [('Day7_Q13_BullSampleOne', '一'), ('Day8_Q15_BullSampleTwo', '二'),
+                      ('1_BullSampleThree', '三')]:
+        key = items[name]
+        elapsed = '两' if day == '二' else day
+        require('第' + day + '次' in labels[key] and '感染' + elapsed + '天' in labels[key[:-4] + 'Description2'],
+                'Bull sample order mismatch: ' + key)
+    for branch, donors in [('Failed', ()), ('Yulia', ('尤利娅',)), ('Rubin', ('鲁宾',)),
+                           ('YuliaRubin', ('尤利娅', '鲁宾'))]:
+        key = items['Day9_Q1_BloodSamples' + branch + '_Analyser'][:-4] + 'Description'
+        found = tuple(name for name in ('尤利娅', '鲁宾') if name in labels[key])
+        require(found == donors and labels[key].startswith('配血成功！' if donors else '全不相容！'),
+                'Blood sample result mismatch: ' + key)
+    print('Examined items:', examined, 'including 3 sequential samples and 4 blood test outcomes')
+
+
+def check_recipe_effects(labels):
+    # A recipe note and its unlocked recipe must describe the same effect.
+    # These are UI descriptions, not guarantees of exact in-game multipliers.
+    notes = 0
+    for key, text in labels.items():
+        if not key.startswith('Items.CraftRecipes.') or not key.endswith('_RecipeItem.Description'):
+            continue
+        name = key.split('.')[2][:-len('_RecipeItem')]
+        recipe = 'CraftRecipes.' + name + '_CraftRecipe.Description'
+        if name == 'MicroscopeReagentItem':
+            valid = all('显微镜' in t and '检验样本' in t for t in (text, labels[recipe]))
+        else:
+            valid = text.endswith('。' + labels[recipe] + '。')
+            if '躁狂' in labels[recipe]:
+                valid = valid and text.startswith('兴奋剂。')
+            if '淡漠' in labels[recipe]:
+                valid = valid and text.startswith('镇静剂。')
+        require(valid, 'Recipe effect mismatch: ' + key)
+        notes += 1
+    require(notes == 13, 'Unexpected recipe note count')
+    for state, products in [
+        ('淡漠', 'Bromide Katver Meradorm Morphine Morphine_Strong Relaxant Sedative'),
+        ('躁狂', 'BachelorBrew Etorphine KhatangherHeart OdongMixture SteppeBubyldak Stimulant '
+                 'Strychnin Strychnin_Strong Taurine Tvirin'),
+    ]:
+        for product in products.split():
+            key = 'CraftRecipes.' + product + '_CraftRecipe.Description'
+            require(labels[key].endswith('增加' + state), 'Crafting polarity mismatch: ' + key)
+    print('Recipe effects:', notes, 'notes and 17 mood directions')
+
+
 def check_recipe_names(delta):
     # These names were paired using the output item in the game's recipe data.
     # Do not guess the product from a similarly named file or an ingredient.
@@ -644,6 +758,9 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_dossiers(dossiers, base_labels)
         check_action_labels(base_labels)
         check_command_labels(base_labels)
+        check_inventory(base_labels)
+        check_samples(base_labels)
+        check_recipe_effects(base_labels)
         require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
         print('Base: 7479 nonempty translations and 18 Russian-backed UI fields')
     if table == 'English_Dialogs':
