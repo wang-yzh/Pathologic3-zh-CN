@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.44.0.0")]
+[assembly:AssemblyVersion("0.45.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.44.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.45.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -98,7 +98,8 @@ class Patch {
             "e9bb29cb15bf0b9b23b131128e0cce7ed04eccd04136d8adfb9624ebed87c00e",
             "f188af596df4e19936d980b154c7715a1588ab1a750c09eaceaf428ba8376392",
             "240d61151509744309b6fd76796211ef07514761a0d0a7acd8069cca74bedee7",
-            "ce534de4f6610ddaac7c36aa9d90ed0790be7e51353dd94ca28d9398b123b73d"}},
+            "ce534de4f6610ddaac7c36aa9d90ed0790be7e51353dd94ca28d9398b123b73d",
+            "3c18e5b2c06dbd7e0db5cc4422a3edca5846bc3bca3c9afbb899af946c332f7e"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -137,7 +138,8 @@ class Patch {
             "5f3618b75901d1c497ecc57d3ea6c115cb4a5453a593007a4734386542993305",
             "73e93d66da7236f7a98f4702731907ef4e508bcaff58445a946dfa5207dde9b4",
             "2b6515c207f727c0bd36f8eb03c73ad72c570d77c4fe28f69c10e03fda780b4a",
-            "4ba2a8fed3c24f5c13b78445f1cf553db2794caae3c5df55c025698231580213"}},
+            "4ba2a8fed3c24f5c13b78445f1cf553db2794caae3c5df55c025698231580213",
+            "bc78140400d8b90e59739368012db923519e0e94b755da7fd93999e56ba57743"}},
         {"English_Subtitles",new[]{"9ccf47d84ea7c95258618bbfcf531d69c23e7b914f9276ae824cf560aa7d93f4",
             "18eb40dd2e8b2d17525cbec2ee0d2c9204d41e6661eeb3f9307a152564fe31d6",
             "d29e526140f8c0adb6b75bdc9b331856d00aee660efd9db14ba4e45db2171f86",

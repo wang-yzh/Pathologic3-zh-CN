@@ -67,8 +67,12 @@ def check_coverage(table, key, value, delta):
         return
     if table == 'English' and key.startswith('UI.Credits.'):
         check_credits(key, value, delta)
-    if table == 'English' and key.startswith('UI.ControlsInfo.'):
+    if table == 'English' and '<InputActions/' in value:
+        require(re.search('[一-龥]', delta.get(key, '')), 'Missing Chinese input prompt: ' + key)
+    if table == 'English' and key.startswith(('UI.ControlsInfo.', 'UI.WeaponSelectorTooltip.')):
         require(re.search('[一-龥]', delta.get(key, '')), 'Missing Chinese control: ' + key)
+    if table == 'English' and key.startswith('Notifications.'):
+        require(key in delta, 'Missing notification: ' + key)
     if table == 'English' and key.startswith(('Minds2.', 'QuestMarkers.', 'Note.',
                                                'ArchiveMinds.', 'ArchiveMarkers.', 'ArchiveDialogs.')):
         require(key in delta, 'Missing task, marker or note: ' + key)
@@ -77,7 +81,11 @@ def check_coverage(table, key, value, delta):
     if table != 'English_Dialogs':
         return
     if key.startswith(('ArchiveDialogs.Day2.', 'ArchiveDialogs.NewArchive.Day2_Visitors.',
-                       'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_')):
+                       'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_',
+                       'ArchiveDialogs.Day4.Day4_Analysis', 'ArchiveDialogs.Day4.Day4_Eva_',
+                       'ArchiveDialogs.Day4.Day4_Q7_MicroscopeTutorial.', 'ArchiveDialogs.Day4.Shadows_',
+                       'ArchiveDialogs.Day4.Day4_Streetscenes.', 'ArchiveDialogs.Day4.Day4_Visitors.',
+                       'ArchiveDialogs.NewArchive.Day4_')):
         # These two values name other dialogue nodes, not lines of speech.
         if key in ('ArchiveDialogs.Day2.D2_Saburov.24171', 'ArchiveDialogs.Day2.D2_Saburov.31503'):
             require(key not in delta, 'Modified dialogue identifier: ' + key)

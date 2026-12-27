@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	3c18e5b2c06dbd7e0db5cc4422a3edca5846bc3bca3c9afbb899af946c332f7e
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	68c4a93c2f18db6c418bb1b7c343047ceed104518b97ecac67c7223ee9595895
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -6519,7 +6519,7 @@ UI.ControlsInfo.LoadSave	读取存档
 UI.ControlsInfo.Loot	拿取
 UI.ControlsInfo.MapAddOrRemovePoint	添加／移除途经点
 UI.ControlsInfo.MapRemoveAllPoints	清空路线
-UI.ControlsInfo.MapRemoveLastPoint	移除上个途经点
+UI.ControlsInfo.MapRemoveLastPoint	移除最后一个途经点
 UI.ControlsInfo.MapStartNavigation	出发
 UI.ControlsInfo.Map	地图
 UI.ControlsInfo.MicroscopeMoveCamera	移动视野
@@ -6535,7 +6535,7 @@ UI.ControlsInfo.Notes	笔记
 UI.ControlsInfo.Pause	暂停
 UI.ControlsInfo.PrevItem	上一个快捷栏位
 UI.ControlsInfo.PrevNote	上一篇笔记
-UI.ControlsInfo.PrototypeProjectile	原型机：发射弹药
+UI.ControlsInfo.PrototypeProjectile	原型机：射弹模式
 UI.ControlsInfo.Prototype	取出／收起原型机
 UI.ControlsInfo.Quickslots	快捷栏
 UI.ControlsInfo.Reload	重新装填
@@ -7476,5 +7476,5 @@ UI.WeaponSelectorTooltip.BareHand	徒手
 UI.WeaponSelectorTooltip.Debutant	初演者
 UI.WeaponSelectorTooltip.EmptyWeapon	空
 UI.WeaponSelectorTooltip.Revolver	左轮手枪
-UI.WeaponSelectorTooltip.Silver	原型机（发射弹药）
+UI.WeaponSelectorTooltip.Silver	原型机（射弹模式）
 UI.WeaponSelectorTooltip.Spray	原型机（常规模式）
