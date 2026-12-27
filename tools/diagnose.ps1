@@ -47,6 +47,17 @@ try {
             $controls = @($rows -cmatch '^\{UI\.ControlsInfo\.[^}]+\} .*?[一-龥]').Count
             $hints = @($rows -cmatch '<InputActions/[^>]+>').Count
             $keys = @($rows -cmatch '<Key>').Count
+            $map = Get-Content -LiteralPath (Join-Path $translations 'lookups.map') -Encoding UTF8
+            $values = [Collections.Generic.Dictionary[string,string]]::new([StringComparer]::Ordinal)
+            foreach ($row in $rows) {
+                if ($row -cmatch '^\{([^}]+)\} (.*)$') { $values.Add($Matches[1], $Matches[2]) }
+            }
+            $found = 0
+            foreach ($pair in $map) {
+                $dst,$src = $pair.Split("`t")
+                if ($values[$dst] -cmatch '[一-龥]' -and $values[$dst] -ceq $values[$src]) { $found++ }
+            }
+            "补充文本引用：$found/$($map.Count)"
             "操作说明：$controls/63；动态提示：$hints/102；通用键位提示：$keys/7"
         }
     }

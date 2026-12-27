@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.66.0.0")]
+[assembly:AssemblyVersion("0.67.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.66.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.67.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -91,7 +91,7 @@ class Patch {
                 extra.Append("{").Append(pair[0]).Append("} ").Append(value).Append("\r\n");
             }
         }
-        Require(added.Count==25,"补充键数量不符");
+        Require(added.Count==66,"补充键数量不符");
         return utf.GetBytes(text+extra.ToString());
     }
     // VideoWindow selects text by UI language, not by voice language. Only
@@ -178,7 +178,8 @@ class Patch {
             "77840f46c5322959122b42387a1ff7fde286a8578d126910e4d0382cbbf5c64c",
             "cb3eb7370dab4d407f232a31896d915e6e2f2026581501febe785bbef4ba71d6",
             "a0b646136cd62a18896cbea0cd958edca7efa7f92372a3529daa49e84bc70e18",
-            "ecc097a606a0db40771c126a20ca59591060f39415931c087e902fa274627457"}},
+            "ecc097a606a0db40771c126a20ca59591060f39415931c087e902fa274627457",
+            "06e53d498f45a4e4197727749e5b8d5dc6a1502ce54f23edce611a8d9e7b3fd3"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -234,7 +235,8 @@ class Patch {
             "7eb4e23cff4973a705050494bcccf2197b586c7fd6214797cfc500ccdef229be",
             "cb53550ef722d9570e9cb74685c83535e864835949aaa6329837ade894f0a310",
             "f138ef72b568d9a28f3a9e5ab941f7f437de5d2ace61155c02f0f4672ae2306a",
-            "92e4672080a273064d89edaef70bdae23edb11dccd0378ead75771fa71ac3f72"}},
+            "92e4672080a273064d89edaef70bdae23edb11dccd0378ead75771fa71ac3f72",
+            "ccccf83ec30b8b584c4b929c730981422c4f922774c0ebc11a20b1f71568a493"}},
         {"English_Subtitles",new[]{"9ccf47d84ea7c95258618bbfcf531d69c23e7b914f9276ae824cf560aa7d93f4",
             "18eb40dd2e8b2d17525cbec2ee0d2c9204d41e6661eeb3f9307a152564fe31d6",
             "d29e526140f8c0adb6b75bdc9b331856d00aee660efd9db14ba4e45db2171f86",
@@ -319,7 +321,7 @@ class Patch {
                             using(var map=new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("Lookups"))){
                                 string[] rows=map.ReadToEnd().Split(new[]{'\r','\n'},StringSplitOptions.RemoveEmptyEntries);
                                 int found=rows.Count(row=>text.Contains("\r\n{"+row.Split('\t')[0]+"} "));
-                                report.AppendLine("补充文本引用："+found+"/"+rows.Length+"（开场、信件和思维导图）。");
+                                report.AppendLine("补充文本引用："+found+"/"+rows.Length+"（开场、信件、思维导图、地图和人物）。");
                             }
                             report.AppendLine("操作说明："+actions+"/63；动态提示："+hints+"/102；通用键位提示："+keys+"/7");
                         }

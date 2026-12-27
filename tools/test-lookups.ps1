@@ -19,7 +19,7 @@ foreach ($row in $map) {
     [void]$original.Append("{$src} $($translations[$src])`r`n")
     [void]$extra.Append("{$dst} $($translations[$src])`r`n")
 }
-if ($map.Count -ne 25) { throw 'Unexpected mapping count' }
+if ($map.Count -ne 66) { throw 'Unexpected mapping count' }
 function Test-Lookup([string]$Sample, [bool]$Valid) {
     $params = [object[]]::new(1)
     $params[0] = $utf.GetBytes($Sample)
@@ -42,4 +42,4 @@ foreach ($row in $map) {
     Test-Lookup $sample.Replace("{$src}","{$src.missing}") $false
     Test-Lookup $sample.Replace("{$src} $($translations[$src])", "{$src} TEST") $false
 }
-'PASS: 25 exact lookups; rejected missing BOM, bad ending, collisions and missing or untranslated sources'
+'PASS: 66 exact lookups; rejected missing BOM, bad ending, collisions and missing or untranslated sources'

@@ -309,11 +309,52 @@ for subject in ('HUDApathy', 'HUDBalance', 'HUDMania', 'HUDPolarity', 'PlayerSta
     extra_base.update('Prologue.Notifications.Tutorial.Notification_' + subject + 'Tutorial_Prologue.' + part
                       for part in ('Name', 'Description'))
 
+# Only these fields have a same-key Russian source and a confirmed lookup.
+lookup_sources = {'QuestMarkers.Old.Intro_Maw_QuestMarker_Center.Description'}
+for node in ('Day8_Q5_MM_LooseBlood', 'Day10_Q1_LeapOfFaith.Day10_Q1_MM_EvaDied',
+             'Day10_Q1_LeapOfFaith.Day10_Q1_MM_NoDeathStart', 'Day10_Q1_LeapOfFaith.Day10_Q1_MM_NoDeathFinal'):
+    lookup_sources.update('ArchiveMinds.Old_New.' + node + '.' + field for field in ('Name', 'Description'))
+patient_fields = {}
+for person, name in [('Vasiliy', '菲拉特'), ('Tolkoviy', '尖锋'), ('Zhitochnik', '硬汉')]:
+    node = 'MM_' + ('' if person == 'Vasiliy' else 'Sick') + person
+    for field, phrase in [('Start.Name', name + '病了'), ('End.Name', name + '康复了'), ('Dead.Name', name + '死了'),
+                          ('End.Description', '事实证明，诊断正确。'), ('Dead.Description', '事实证明，我误诊了。')]:
+        patient_fields['Minds2.Hospital.Old.' + person + '.' + node + '_' + field] = phrase
+lookup_sources.update(patient_fields)
+
+
+def check_lookup_labels(labels):
+    expected = {
+        'UI.Menu.Main.PlayerProfiler': '玩家档案',
+        'UI.Menu.Profiles.Profiles': '玩家档案',
+        'UI.ControlsInfo.CharacterScreenOpenDossier': '打开人物档案',
+        'UI.Notifications.Groups.Dossier': '打开人物档案 <InputActions/UI/CharacterScreen>',
+        'UI.Notifications.Groups.DossierGamepad': '已添加人物档案',
+        'UI.Menu.BottomButtons.ReadNote': '阅读笔记',
+        'UI.ControlsInfo.PrevNote': '上一日',
+        'UI.ControlsInfo.NextNote': '下一日',
+        'Npcs.Maid.Name': '卡佩拉的女仆',
+        'Npcs.Quests.Diseased.Name': '染疫者',
+    }
+    for key, value in {**expected, **patient_fields}.items():
+        require(labels[key] == value, 'Lookup label mismatch: ' + key)
+    for suffix, phrase in [('Doors_Tags_root_Locked.Description', '菲拉特'),
+                           ('Neighbour_Tags_root_KnowsVasiliy.Description', '菲拉特'),
+                           ('Neighbour_Tags_Neighbour.Description', '菲拉特'),
+                           ('Day5_Q3_MM_MariaWaiting.Description', '岬角区'),
+                           ('Day5_Q2_GrifBase.Description', '格里夫'),
+                           ('Day8_Q5_MM_LooseBlood.Description', '牛血'),
+                           ('Day10_Q1_MM_EvaDied.Description', '伊娃自尽'),
+                           ('Intro_Maw_QuestMarker_Center.Description', '孩子们')]:
+        key, = [k for k in labels if k.startswith(('ArchiveMinds.', 'QuestMarkers.Old.')) and k.endswith('.' + suffix)]
+        require(phrase in labels[key], 'Lookup context mismatch: ' + key)
+
+
 def add_lookups(lines, labels, path):
-    # Only 13 definitions have been matched here. Never infer another name
+    # Only the listed build-specific references are verified. Never infer another name
     # from a similar suffix (in particular, don't swap the two letter variants).
     raw = path.read_text('ascii')
-    require(sha(raw.encode('ascii')) == '45e09b960cfb7e27dd01a1203473c4852ada293d1946af5b3ff9ea72970cb816',
+    require(sha(raw.encode('ascii')) == '7bbedd264f7456c6dcb24667daad143a84d9f4d809506071bbe98b1c0605dc03',
             'Unexpected lookup map for build 26404273')
     require(lines[-1] == '', 'Missing base line ending')
     existing = {row[1:].split('} ', 1)[0] for row in lines if row}
@@ -324,9 +365,9 @@ def add_lookups(lines, labels, path):
         require(source in labels and re.search('[一-龥]', labels[source]), 'Missing lookup donor: ' + source)
         existing.add(target)
         added.append('{' + target + '} ' + labels[source])
-    require(len(added) == 25, 'Unexpected lookup count')
+    require(len(added) == 66, 'Unexpected lookup count')
     lines[-1:-1] = added
-    print('Additional lookups: 9 intro, 4 letters, 12 mind map fields')
+    print('Additional lookups: 9 intro, 4 letters, 43 mind map fields, 8 map markers, 2 NPCs')
 
 
 def check_decrees(labels):
@@ -730,6 +771,9 @@ def check_coverage(table, key, value, delta):
         return
     # Reject omissions even under --update: recalculating a hash must not
     # legitimize accidentally dropping a completed group from a TSV.
+    if table == 'English' and key in lookup_sources:
+        require(value == '' and re.search('[一-龥]', delta.get(key, '')), 'Missing supplemental lookup: ' + key)
+        return
     if table == 'English' and key in extra_base:
         require(value == '' and re.search('[一-龥]', delta.get(key, '')), 'Missing supplemental UI: ' + key)
         if key == balance_key:
@@ -954,9 +998,10 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_inventory(base_labels)
         check_samples(base_labels)
         check_recipe_effects(base_labels)
-        require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
+        check_lookup_labels(base_labels)
+        require(len(rows) == 7521 and len(extra_base) == 18 and len(lookup_sources) == 24, 'Unexpected base count')
         add_lookups(lines, base_labels, file.with_name('lookups.map'))
-        print('Base: 7479 nonempty translations and 18 Russian-backed UI fields')
+        print('Base: 7479 nonempty translations, 18 Russian-backed UI fields and 24 Russian-backed lookup sources')
     if table == 'English_Dialogs':
         check_observer_echoes(dialogue_labels)
         require(len(rows) == 49704, 'Unexpected translated dialogue count')

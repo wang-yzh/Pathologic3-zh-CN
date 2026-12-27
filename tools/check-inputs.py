@@ -138,6 +138,22 @@ def check_conversation(actions):
     return len(expected)
 
 
+def check_notes(actions):
+    # P opens the character list. Opening an available dossier is a separate hint.
+    expected = {
+        'UI/CharacterScreen': {'<Keyboard>/p'},
+        'Inventory/LootHint': {'<Mouse>/leftButton', '<Gamepad>/buttonSouth'},
+        'UI/Notes': {'<Keyboard>/l', '<Gamepad>/rightStickPress'},
+        'UI/ReadNote': {'<Keyboard>/x', '<Gamepad>/buttonSouth'},
+        'UI/SelectorLeft': {'<Keyboard>/z', '<Gamepad>/leftShoulder'},
+        'UI/SelectorRIght': {'<Keyboard>/c', '<Gamepad>/rightShoulder'},
+    }
+    for key, paths in expected.items():
+        if actions.get(key) != paths:
+            raise ValueError('Unexpected notes or dossier binding: ' + key)
+    return len(expected)
+
+
 def check_headquarters(actions):
     expected = {
         'Interact/DefaultInteract': {'<Keyboard>/e', '<Gamepad>/buttonWest'},
@@ -193,6 +209,7 @@ def main():
     check_casebook(actions, mapping.interactions)
     print('Settings and thought bindings checked:', check_settings(actions))
     print('Dialog and tutorial bindings checked:', check_conversation(actions))
+    print('Notes and dossier bindings checked:', check_notes(actions))
     print('Command desk bindings checked:', check_headquarters(actions))
     print('Travel bindings checked:', check_travel(actions))
     print('Symptom controls: left/right click; controller press/hold')
