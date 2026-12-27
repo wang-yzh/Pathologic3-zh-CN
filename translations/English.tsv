@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	084c0ab78a481632125af1cf23bbe28704062427ab6c7c2e546589468d17eab9
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	aec5e4952a304ccfef069b2b4b0e91795223819f16251f957dc8a35a2a636169
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -5286,7 +5286,7 @@ QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Crucible_Polyhedron.Nam
 QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Lump.Description	屠宰场是弗拉德的。他对自己的地盘了如指掌。
 QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Lump.Name	巨厦
 QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Shekhen.Description	草原人帮过法尔哈德，让他下到地底。
-QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Shekhen.Name	舍亨
+QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Shekhen.Name	草原村落舍亨
 QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Stillwater.Description	静水居守着建造者的秘密。
 QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Stillwater.Name	静水居
 QuestMarkers.Days.Day11.Day11_Q15_MapOfFarkhad.Day11_Q15_Trammel_First.Description	全镇的街道都在尤利娅家交汇。
@@ -5302,13 +5302,13 @@ QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Lump_Meat.Name	巨�
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Prison.Description	卡佩拉蒙冤入狱了。
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Prison.Name	市政厅：牢房
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Cannons.Description	铁路上架着几门巨炮。今天开火了。
-QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Cannons.Name	车站
+QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Cannons.Name	火车站
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Cannons2.Description	炮组的士兵现在也许肯配合些了。
-QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Cannons2.Name	车站
+QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Cannons2.Name	火车站
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Kitchen.Description	这里发生了一场屠杀。
-QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Kitchen.Name	车站
+QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Kitchen.Name	火车站
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Search.Description	那几声致命的炮响，起因也许就在附近。
-QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Search.Name	车站
+QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Station_Search.Name	火车站
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Stillwater_Analyser.Description	血验够了，该验肉了。
 QuestMarkers.Days.Day11.Day11_Q4_ShotFromPotyomkin.Day11_Q4_Stillwater_Analyser.Name	静水居
 QuestMarkers.Days.Day11.Day11_Q5_CathedralPerformance.Day11_Q5_Cathedral.Description	丧钟响了。大教堂里出了惨事。
@@ -5333,7 +5333,7 @@ QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Administration_Fate
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Administration_Fates.Name	市政厅
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_BridgeSquare_Fates.Description	桥头广场上还有人的命运尚未揭晓
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_BridgeSquare_Fates.Name	桥头广场
-QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_BrockenHeart_Fates.Description	酒馆里还有人的命运尚未揭晓
+QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_BrockenHeart_Fates.Description	碎心酒馆里还有人的命运尚未揭晓
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_BrockenHeart_Fates.Name	碎心酒馆
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Castle_Fates.Description	半魂帮堡垒里还有人的命运尚未揭晓
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Castle_Fates.Name	半魂帮堡垒
@@ -5351,12 +5351,12 @@ QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Rod_Fates.Descripti
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Rod_Fates.Name	权杖宅
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_RubinApartment_Fates.Description	鲁宾的公寓里还有人的命运尚未揭晓
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_RubinApartment_Fates.Name	鲁宾的公寓
-QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Shekhen_Fates.Description	草原村落里还有人的命运尚未揭晓
-QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Shekhen_Fates.Name	舍亨
+QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Shekhen_Fates.Description	草原村落舍亨还有人的命运尚未揭晓
+QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Shekhen_Fates.Name	草原村落舍亨
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Shelter_Fates.Description	收容所里还有人的命运尚未揭晓
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Shelter_Fates.Name	收容所
-QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Station_Fates.Description	车站还有人的命运尚未揭晓
-QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Station_Fates.Name	车站
+QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Station_Fates.Description	火车站还有人的命运尚未揭晓
+QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Station_Fates.Name	火车站
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Stillwater_Fates.Description	静水居里还有人的命运尚未揭晓
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Stillwater_Fates.Name	静水居
 QuestMarkers.Days.Day12.Day12_Q15_MyBranchIsCalled.Day12_Q15_Trammel_Fates.Description	围网宅里还有人的命运尚未揭晓
@@ -5482,7 +5482,7 @@ QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Morning.Name	�
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Water.Description	化验水样费时间，却非做不可。
 QuestMarkers.Days.Day4.Day4_Q16_PoisonedWater.Day4_Q16_Stillwater_Water.Name	静水居
 QuestMarkers.Days.Day4.Day4_Q1_RescueGrif.Day4_Q1_GrifBase.Description	有人想要格里夫死，可我得让他活着！
-QuestMarkers.Days.Day4.Day4_Q1_RescueGrif.Day4_Q1_GrifBase.Name	恶棍格里夫的老巢
+QuestMarkers.Days.Day4.Day4_Q1_RescueGrif.Day4_Q1_GrifBase.Name	格里夫的老巢
 QuestMarkers.Days.Day4.Day4_Q2_Tracks.Day4_Q2_Tracks.Description	恶棍格里夫给想逃出镇的人安排了车。
 QuestMarkers.Days.Day4.Day4_Q2_Tracks.Day4_Q2_Tracks.Name	火车站
 QuestMarkers.Days.Day4.Day4_Q3_OdongRevenge.Day4_Q3_Graveyard.Description	墓园里有人被活埋了。得赶在他闷死之前去救他。
@@ -5614,7 +5614,7 @@ QuestMarkers.Days.Day7.Day7_Q13_BullAnalysis.Day7_Q13_StillwaterBull.Name	静水
 QuestMarkers.Days.Day7.Day7_Q14_InvitationToABeheading.Day7_Q14_BridgeSq.Description	正义曾在这里伸张。
 QuestMarkers.Days.Day7.Day7_Q14_InvitationToABeheading.Day7_Q14_BridgeSq.Name	桥头广场
 QuestMarkers.Days.Day7.Day7_Q2_BrokenStreet.Day7_Q2_Atrium.Description	有意思。我得亲自看看这条街是怎么起作用的。
-QuestMarkers.Days.Day7.Day7_Q2_BrokenStreet.Day7_Q2_Atrium.Name	柳里切娃的街道
+QuestMarkers.Days.Day7.Day7_Q2_BrokenStreet.Day7_Q2_Atrium.Name	柳里切娃的街
 QuestMarkers.Days.Day7.Day7_Q2_BrokenStreet.Day7_Q2_Cathedral.Description	只有维克托的案子，卡尔明斯基没叫我查。真有这么严重？
 QuestMarkers.Days.Day7.Day7_Q2_BrokenStreet.Day7_Q2_Cathedral.Name	大教堂
 QuestMarkers.Days.Day7.Day7_Q2_BrokenStreet.Day7_Q2_CrucibleGeorgiy.Description	维克托被剥夺了理智，可格奥尔吉一定知道那条神秘街道的内情。
@@ -5646,7 +5646,7 @@ QuestMarkers.Days.Day8.Day8_Q10_FalseExecution.Day8_Q10_BridgeSq.Name	桥头广�
 QuestMarkers.Days.Day8.Day8_Q11_ChoiceOfKhan.Day8_Q11_Castle.Description	可汗已经在这儿的狗笼里坐了好几天。
 QuestMarkers.Days.Day8.Day8_Q11_ChoiceOfKhan.Day8_Q11_Castle.Name	半魂帮堡垒
 QuestMarkers.Days.Day8.Day8_Q12_AskTheMountains.Day8_Q12_Shekhen_Boulder.Description	石头不来找我，我就穿过整片草原去找他。
-QuestMarkers.Days.Day8.Day8_Q12_AskTheMountains.Day8_Q12_Shekhen_Boulder.Name	舍亨
+QuestMarkers.Days.Day8.Day8_Q12_AskTheMountains.Day8_Q12_Shekhen_Boulder.Name	草原村落舍亨
 QuestMarkers.Days.Day8.Day8_Q13_BetrayalOfAndrey.Day8_Q13_Cathedral_Warn.Description	有人在谋划刺杀审判官。不过，他应该已经知道了吧？
 QuestMarkers.Days.Day8.Day8_Q13_BetrayalOfAndrey.Day8_Q13_Cathedral_Warn.Name	大教堂
 QuestMarkers.Days.Day8.Day8_Q14_JudgingTheJudge.Day8_Q14_Horns_Georgiy.Description	格奥尔吉约我再见一面。
@@ -5678,7 +5678,7 @@ QuestMarkers.Days.Day8.Day8_Q16_PlagueDevouring.Day8_Q16_Hospital.Name	医院
 QuestMarkers.Days.Day8.Day8_Q17_SecretaryReplacementKuron.Day8_Q17_Cathedral_NeedSecretary.Description	审判官这会儿应该正在讯问苍鹭。
 QuestMarkers.Days.Day8.Day8_Q17_SecretaryReplacementKuron.Day8_Q17_Cathedral_NeedSecretary.Name	大教堂
 QuestMarkers.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_KapellaWing.Description	听说那里有值得一看的东西。
-QuestMarkers.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_KapellaWing.Name	卡佩拉的侧厅
+QuestMarkers.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_KapellaWing.Name	巨厦：卡佩拉的侧厅
 QuestMarkers.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Lump.Description	但愿首次疫情档案还在原处。
 QuestMarkers.Days.Day8.Day8_Q18_ArchivesInvestigation.Day8_Q18_Lump.Name	巨厦
 QuestMarkers.Days.Day8.Day8_Q2_ChangelingArrest.Day8_Q2_Cathedral.Description	克拉拉很危险。让卡尔明斯基把她关起来吧。
@@ -5700,7 +5700,7 @@ QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Hospital.Name	医院
 QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Lump.Description	得让胖弗拉德知道继承人已死的消息。
 QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Lump.Name	巨厦
 QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Shekhen.Description	草原村落里找得到精通本地文化的人。
-QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Shekhen.Name	舍亨
+QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Shekhen.Name	草原村落舍亨
 QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Stillwater_Analyser.Description	分析仪能帮我查明血液中是否留有死去的沙疫病原体的痕迹。
 QuestMarkers.Days.Day8.Day8_Q5_VladSacrifice.Day8_Q5_Stillwater_Analyser.Name	静水居
 QuestMarkers.Days.Day8.Day8_Q6_PolyhedronRadio.Day8_Q6_BridgeSquare.Description	哀鸣声在镇上回荡。源头就在这附近。
@@ -5802,7 +5802,7 @@ QuestMarkers.Days.Intro.Intro_Maw.Intro_Maw_QuestMarker_Ladder.Name	通天梯
 QuestMarkers.Days.Intro.Intro_Spleen.Intro_Spleen_QuestMarker_Stillwater.Description	我暂时的家。放下行李，立刻去拜访西蒙！
 QuestMarkers.Days.Intro.Intro_Spleen.Intro_Spleen_QuestMarker_Stillwater.Name	静水居
 QuestMarkers.Days.Intro.Intro_Station.Intro_Station_QuestMarker_Anyway.Description	这时候路上没几个人。兴许有谁能告诉我，剩下那几个孩子去哪儿了。
-QuestMarkers.Days.Intro.Intro_Station.Intro_Station_QuestMarker_Anyway.Name	车站
+QuestMarkers.Days.Intro.Intro_Station.Intro_Station_QuestMarker_Anyway.Name	火车站
 QuestMarkers.Days.Intro.Intro_Station.Intro_Station_QuestMarker_Gate.Description	小镇的门户。据说我的显微镜被带到了这里。
 QuestMarkers.Days.Intro.Intro_Station.Intro_Station_QuestMarker_Gate.Name	巨口区
 QuestMarkers.Eva.Eva_EveningStillwater.Description	天快黑了。我得赶到静水居，去找伊娃！
@@ -5814,7 +5814,7 @@ QuestMarkers.Hospital.Day10.Hospital_Kira.Hospital_Kira_Hospital.Name	医院
 QuestMarkers.Hospital.Day10.Hospital_Kira.Hospital_Kira_House.Description	基拉请我查明她的学生们是否有危险。
 QuestMarkers.Hospital.Day10.Hospital_Kira.Hospital_Kira_House.Name	斯塔霍维亚克的家
 QuestMarkers.Hospital.Day4.Hospital_Vasliliy_House.Description	有时要下诊断，非得亲眼看看病人的住处不可。
-QuestMarkers.Hospital.Day4.Hospital_Vasliliy_House.Name	菲拉特家
+QuestMarkers.Hospital.Day4.Hospital_Vasliliy_House.Name	菲拉特的家
 QuestMarkers.Hospital.Day5.Hospital_GodsFool.Hospital_GodsFool_Dump.Description	镇上流浪汉的栖身之地。今天的一位病人博博克也住在这里。
 QuestMarkers.Hospital.Day5.Hospital_GodsFool.Hospital_GodsFool_Dump.Name	垃圾场
 QuestMarkers.Hospital.Day6.Hospital_Burduk.Hospital_Burduk_TsipukhHouse.Description	布尔杜克曾想抢劫他。会不会就是在那里染上的病？
@@ -5830,7 +5830,7 @@ QuestMarkers.Hospital.Day8.Hospital_Mirosya.Hospital_Mirosya_Village.Name	草原
 QuestMarkers.Hospital.Day9.Hospital_Aristarkh.Hospital_Aristarkh_BrokenHeart.Description	阿里斯塔赫是碎心酒馆的常客。在那里也许能打听到他的事。
 QuestMarkers.Hospital.Day9.Hospital_Aristarkh.Hospital_Aristarkh_BrokenHeart.Name	碎心酒馆
 QuestMarkers.Hospital.Day9.Hospital_Aristarkh.Hospital_Aristarkh_House.Description	去他住的地方看看，或许对诊断有帮助。
-QuestMarkers.Hospital.Day9.Hospital_Aristarkh.Hospital_Aristarkh_House.Name	阿里斯塔赫的住处
+QuestMarkers.Hospital.Day9.Hospital_Aristarkh.Hospital_Aristarkh_House.Name	阿里斯塔赫的家
 QuestMarkers.Old.Day3_Q4_Slough.Description	得用实验室的仪器仔细查查小弗拉德的“药”。
 QuestMarkers.Old.Day3_Q4_Slough.Name	静水居
 QuestMarkers.Old.Day3_Q8_Cathedral.Description	可用作医院的地点之一。
@@ -5840,7 +5840,7 @@ QuestMarkers.Old.Day3_Q8_Polyhedron.Name	多面体
 QuestMarkers.Old.Day4_Theatre.Description	不知他们都演些什么？
 QuestMarkers.Old.Day4_Theatre.Name	剧院
 QuestMarkers.Old.Day5_Q2_GrifDeath.Day5_Q2_GrifBase.Description	听说恶棍格里夫知道鲁宾是怎么死的。
-QuestMarkers.Old.Day5_Q2_GrifDeath.Day5_Q2_GrifBase.Name	恶棍格里夫的老巢
+QuestMarkers.Old.Day5_Q2_GrifDeath.Day5_Q2_GrifBase.Name	格里夫的老巢
 QuestMarkers.Old.Day5_Q4_AndreyDeath.Day5_Q4_Pub.Description	得去看看安德烈·斯塔马京是否安好。
 QuestMarkers.Old.Day5_Q4_AndreyDeath.Day5_Q4_Pub.Name	碎心酒馆
 QuestMarkers.Old.MPDecrees.DecreesMPFireworks_Final.Description	在这儿能找到答案

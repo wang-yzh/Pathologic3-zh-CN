@@ -135,6 +135,45 @@ for subject in ('HUDApathy', 'HUDBalance', 'HUDMania', 'HUDPolarity', 'PlayerSta
     extra_base.update('Prologue.Notifications.Tutorial.Notification_' + subject + 'Tutorial_Prologue.' + part
                       for part in ('Name', 'Description'))
 
+def check_place_names(lines, delta):
+    # Match only location and marker *titles*, never words in running text.
+    # For example, a capitalized Rod in dialogue may refer to a metal rod.
+    def normalize(title):
+        title = title.strip().casefold().replace('’', "'").replace('"', '')
+        return title[4:] if title.startswith('the ') else title
+
+    places, markers = {}, []
+    for line in lines:
+        if not line.startswith(('{Locations.', '{QuestMarkers.', '{Prologue.QuestMarkers.')):
+            continue
+        key, source = line[1:].split('} ', 1)
+        if not key.endswith('.Name') or not source.strip() or key not in delta:
+            continue  # check_coverage handles omissions
+        title = normalize(source)
+        if key.startswith('Locations.'):
+            description = key[:-4] + 'Description'
+            require(description not in delta or delta[description] == delta[key], 'Location description mismatch: ' + description)
+            require(places.setdefault(title, delta[key]) == delta[key], 'Location title mismatch: ' + key)
+        else:
+            markers.append((key, title))
+
+    aliases = {
+        'station': 'train station', 'broken heart pub': 'broken heart',
+        'shekhen': 'shekhen, steppe village', 'steppe village': 'shekhen, steppe village',
+        "bad grief's nest": "grief's lair", "stamatin's attic": "stamatin's loft",
+        "capella's wing": "lump, capella's wing", 'spleen district': 'spleen',
+    }
+    other = {}
+    matched = 0
+    for key, title in markers:
+        title = aliases.get(title, title)
+        if title in places:
+            require(delta[key] == places[title], 'Marker destination mismatch: ' + key)
+            matched += 1
+        else:
+            require(other.setdefault(title, delta[key]) == delta[key], 'Marker title mismatch: ' + key)
+    print('Marker titles:', len(markers), 'including', matched, 'matched to map locations')
+
 def check_recipe_names(delta):
     # These names were paired using the output item in the game's recipe data.
     # Do not guess the product from a similarly named file or an ingredient.
@@ -302,6 +341,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     n_cues = n_parts = 0
     subtitle_keys = set()
     lines = raw.decode('utf-8-sig').split('\r\n')
+    if table == 'English':
+        check_place_names(lines, delta)
     for i, line in enumerate(lines):
         if not line:
             continue
