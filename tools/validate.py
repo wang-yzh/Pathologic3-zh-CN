@@ -111,7 +111,11 @@ def check_coverage(table, key, value, delta):
         return
     if key.startswith(('ArchiveDialogs.Day2.', 'ArchiveDialogs.NewArchive.Day2_Visitors.',
                        'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_',
-                       'ArchiveDialogs.Day4.', 'ArchiveDialogs.NewArchive.Day4_')):
+                       'ArchiveDialogs.Day4.', 'ArchiveDialogs.NewArchive.Day4_',
+                       'ArchiveDialogs.Day5.', 'ArchiveDialogs.NewArchive.Day5_')):
+        if key.startswith('ArchiveDialogs.Day5.Day5_Q1_BridesResearch.Q_T.'):
+            require(key not in delta, 'Modified archive test node: ' + key)
+            return
         # These two values name other dialogue nodes, not lines of speech.
         if key in ('ArchiveDialogs.Day2.D2_Saburov.24171', 'ArchiveDialogs.Day2.D2_Saburov.31503'):
             require(key not in delta, 'Modified dialogue identifier: ' + key)
@@ -158,6 +162,14 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         key, value = row.split('\t')
         require(key not in delta and value.strip(), 'Duplicate or empty: ' + key)
         delta[key] = value
+    if table == 'English_Dialogs':
+        # Same speakers and IDs in two archive branches; the only source
+        # difference is a spelling variant in one of the 383 pairs.
+        for key, text in delta.items():
+            if key.startswith('ArchiveDialogs.Day5.Day5_Visitors.'):
+                other = key.replace('.Day5.', '.NewArchive.', 1)
+                if other in delta:
+                    require(text == delta[other], 'Inconsistent visitor dialogue: ' + key)
     subtitle_keys = set()
     lines = raw.decode('utf-8-sig').split('\r\n')
     for i, line in enumerate(lines):
