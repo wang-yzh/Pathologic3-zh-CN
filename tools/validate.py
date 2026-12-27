@@ -32,6 +32,30 @@ def cues(text):
         result.append((number, timecode, [controls.findall(line) for line in body]))
     return result
 
+def check_coverage(table, key, value, delta):
+    # Reject omissions even under --update: recalculating a hash must not
+    # legitimize accidentally dropping a completed group from a TSV.
+    if not value.strip():
+        require(key not in delta, 'Modified blank: ' + key)
+        return
+    if table == 'English' and key.startswith('UI.ControlsInfo.'):
+        require(re.search('[一-龥]', delta.get(key, '')), 'Missing Chinese control: ' + key)
+    if table in ('English', 'English_Dialogs') and key.startswith('Prologue.'):
+        require(key in delta, 'Missing prologue text: ' + key)
+    if table != 'English_Dialogs':
+        return
+    if key.startswith('Dialogs2.MindPalace.') and re.fullmatch(r'\d+(?:\.\d+)*', value):
+        require(key not in delta, 'Modified numeric node: ' + key)
+        return
+    if key == 'Clouds2.Hospital.old.Aristarh.Cloud_Piano.25618':
+        require(key not in delta, 'Modified piano number sequence: ' + key)
+        return
+    if key.startswith(('Dialogs2.Citizens.', 'Dialogs2.Technical.', 'Dialogs2.MindPalace.',
+                       'Clouds2.FlavorNew.', 'Clouds2.Characters.', 'Clouds2.Days.',
+                       'Clouds2.Hospital.', 'Clouds2.Flavor.', 'Clouds2.GateTags.',
+                       'Clouds2.Technical.', 'Clouds2.Tags_Note_Default.')):
+        require(key in delta, 'Missing dialogue or observation: ' + key)
+
 for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     file = Path(__file__).resolve().parents[1] / 'translations' / (table + '.tsv')
     header, *rows = file.read_text(encoding='utf-8').splitlines()
@@ -49,6 +73,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         if not line:
             continue
         key, value = line[1:].split('} ', 1)
+        check_coverage(table, key, value, delta)
         if table == 'English_Subtitles':
             if value.strip() in ('', '<empty>'):
                 require(key not in delta, 'Modified subtitle placeholder: ' + key)
