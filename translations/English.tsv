@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	ce534de4f6610ddaac7c36aa9d90ed0790be7e51353dd94ca28d9398b123b73d
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	3c18e5b2c06dbd7e0db5cc4422a3edca5846bc3bca3c9afbb899af946c332f7e
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -6575,6 +6575,179 @@ UI.CraftWindow.Labels.Sheet1	第 1 页
 UI.CraftWindow.Labels.Sheet2	第 2 页
 UI.CraftWindow.Labels.Sheet3	第 3 页
 UI.CraftWindow.Labels.Title	名称
+UI.Credits.AllCredits.Art	Elena Alt <> 美术总监\nAnastasiya Pavliy <> 美术总监\nPeter Potapov <> 3D 美术师\nIlya Makarov <> 动画组长\nArthur Nizamutdinov <> 3D 场景美术师\nAlexandra Drozd <> 概念美术师\nAlexandra Kononenko <> 概念美术师\nAleksandr Mitin <> 宣传美术师\nAleksandr Nasupkin <> 3D 角色美术师\nArtem Kagarmanov <> 视觉特效师\nAnton Savotkin <> 动画师\nVictoria Tereshonok <> 3D 道具美术师\nDaniel Lempert <> 概念美术师\nDmitrii Kostromin <> 3D 道具美术师\nEkaterina Shiriaeva <> 3D 角色美术师\nLina Buss <> 界面美术师\nIvan Lozinskiy <> 3D 场景美术师\nIvan Treshchalin <> 3D 道具美术师\nIgor Pokrovsky <> 动画师\nKristina Sergeeva <> 3D 角色美术师\nMaria Pushkova <> 概念美术师\nMichel Dvinskikh <> 概念美术师\nMaria Shikalova <> 界面与用户体验设计师\nNikita Belotserkovsky <> 3D 道具美术师\nPavel Ighnatiev <> 概念美术师\nPavel „GoldenGrifon” Fedorchuk <> 3D 道具美术师\nRoman Grishin <> 概念美术师\nRoman Gunger <> 概念美术师\nSvetlana Chibichik <> 概念美术师\nSemion Bolshakov <> 3D 角色美术师\nSofia Skvortsova <> 概念美术师\nStepan Matrosov <> 3D 场景美术师\nYana Maltseva <> 3D 道具美术师\nAnna Eckes <> 插画师\n\nMeethos <> 美术总监、《Pathologic》与《Pathologic 2》视觉风格创作者\nAnna "SpaceLaika" Orlova <> 概念美术师、《Pathologic 2》宣传美术师\n\n法令图标大师\nSurDno\nwindshield
+UI.Credits.AllCredits.Audio	Vasily Kashnikov <> 作曲、音效设计师、技术音效设计师\nNikolai Balinov <> 作曲、技术音效设计\n\nGameowdio\nRessa Schwarzwald <> 音效制作人、音效设计师\nNatasha Radina <> 音效设计师、技术音效设计师\nArtur Romanovsky <> 音效设计师\nMartin Turnpuu <> 补充音效设计\nRakip Galiev <> 补充音效设计\nLee Hos <> 补充音效设计\n\nViktor Orlov <> 口弦琴、呼麦\nArseny “Suricata” Pospelov <> 非洲手鼓\nAdrián Cortés <> 大提琴\n\nAkira Yamaoka <> 客座作曲，《Shadow of Reality》\nKsenia Myshko <> 演唱、小提琴、母带制作，《Shadow of Reality》\n\n草原之声\nDarima Zhapova <> 草原之声\nStanislav Chernyshev <> 草原之声\nAlexander Verkhozin <> 草原之声\nVlada Mironova <> 草原之声\nNatalia Malochkina <> 草原之声\nEgor Korshunov <> 草原之声录音统筹
+UI.Credits.AllCredits.GameDesign	Alexander Souslov <> 主策划\nAlexandr Tiurin <> 数值平衡设计、游戏设计\nLiubov Babak <> 游戏设计师\nAlexander Yadrihinsky <> 游戏设计师\nAliaksandr Rasolko <> 关卡设计师\nAyrat Zakirov <> 游戏设计师\nAlexey Suvorov <> 游戏设计师\nDana Kirilenko <> 游戏设计师\nDmitry Efremov <> 数值平衡设计、游戏设计\nIvan Gontar <> 游戏设计师\nKaterina Vreneva <> 游戏设计师
+UI.Credits.AllCredits.HypeTrainDigital	Vova Ilin\nLyuba Weiss\nDaniil Kuznetsov\nSergey Shchepetkov\nAnastasia Zinina\nAlexandr Zinin\nDmitry Viryasov\nAlexey Nihoroshkin\nEugenia Nekrashevich\nIvan Bell\nAlexey Mikhaylov\n\nKakihara MasO\nYuri "Nagryn" Beira\nEnrico "Peats" Pizzolato\nAlexander "Sanja Tomie" Bauer\n\n\n质量保证\nDmitry Viryasov <> 大小调大师\nAlexander Zinin <> 受理解之苦者\nAlexey Nikhoroshkin <> 暴躁的牢骚鬼
+UI.Credits.AllCredits.Localization	Konstantin Kolyada <> 本地化经理\nArden Ripley <> 英语译审\nAysha U. Farah <> 英语译审\nBruno Dias <> 英语译审\nCat Manning <> 英语译审\nEgor Moskalenko <> 译审\nDana Kirilenko <> 译者\nKevin Snow <> 英语译审\nLaura Michet <> 英语译审\nMargot Sirin <> 译者\nNikolay Ershov <> 译者\nOleg Martynov <> 译者\nVasilisa Sherman <> 译者\nTeona Kokoreva <> 译者\nVasily Sonkin <> 译者\nLev Levin <> 译者\n\nThe Most Games\nAnna Shevchenko\nEvgenia Alekseeva\nAnna Avdeeva\nAnna Grigorieva\nAlex Malski\nNathan Klausner
+UI.Credits.AllCredits.Narrative	Nikolay Dybowski <> 游戏世界观原创者\nAlexandra „Alphyna” Golubeva <> 叙事总监\nAlexey Polyarinov <> 主笔\nVasiliy „Anmoris” Krasilnikov <> 叙事设计师\nCornell Laine <> 编辑、编剧\nAlexey Suvorov <> 编剧\nDmitriy Kapin <> 编剧\nVasilisa Sherman <> 编剧\nAlexey Kudasov <> 编剧\nAngelina Belova <> 编剧\nAnna Pimonova <> 编剧\nAnton Utkin <> 编剧\nDana Kirilenko <> 编剧
+UI.Credits.AllCredits.PR	Vitaly Aleksashin <> 公关主管\nAlexandra Golubeva <> 发行商关系经理\nAlexander Suslov <> 发行商关系经理\nAlexander Mitin <> 宣传美术师、宣传素材编辑、公关专员\nVadim Lychagin <> 公关专员\nLiubov Babak <> 助理制片人
+UI.Credits.AllCredits.ProcessSupport	Sofia Enokaeva <> 法律顾问\nAlexander Tyurin <> 邮件事务主管\nAlexey Suvorov <> 邮件事务主管\nVasilisa Sherman <> 创意总监助理\nLiubov Babak <> 办公室主任、创意总监助理\nSofia Skvortsova <> 办公室主任、创意总监助理
+UI.Credits.AllCredits.Programming	Albert Semenov <> 主程序员\nAyrat Zakirov <> 程序员\nSergey Korobko <> 玩法逻辑主程\nGulnara Samigullina <> 程序员、玩法逻辑脚本编写\nBoris Yumatov <> 程序员、玩法逻辑脚本编写\nIvan Smakotin <> 程序员、玩法逻辑脚本编写\nMaksim Kolosov <> 程序员\nMaksim Reingardt <> 程序员、玩法逻辑脚本编写\nNikolai Ponomarev <> 图形程序员、优化工程师
+UI.Credits.AllCredits.QA	Alexandr Tiurin <> 测试组长\nKaterina Vreneva <> 测试员\nLyubov Babak <> 测试员
+UI.Credits.AllCredits.RULERProductions	过场动画制作\nDmitrii Kungurov <> 总制作人兼监制\nEgor Tretiakov <> 过场动画导演兼摄影指导\nEgor Tretiakov <> 创意制片人\nStanislav Onasenko <> 创意制片人\n\nVasilii Galperov <> 技术总监\nStanislav Onasenko <> 剪辑指导\nVladimir Semykin <> 过场动画镜头布局师\nVasilii Rusyaev <> 3D 动画组长\nOlga Rusyaeva <> 3D 动画师\nKarim Zakirov <> 3D 动画师\nEvgenii Galuza <> 动态设计师\nPavel Kondratenko <> 动态设计师\n\n预告片与视频制作\nDmitrii Kungurov <> 监制\n\nDmitrii Kungurov <> 导演\nEgor Tretiakov <> 导演\nStanislav Onasenko <> 导演\n\nLiana Levenets <> 制片人\nMaksim Milyazev <> 制片人\nAleksei Abanin <> 制片人\n\nEgor Tretiakov <> 摄影\nSemyon Okorokov <> 摄影\n\nStanislav Onasenko <> 剪辑\nIvan Kuzmin <> 剪辑\nAndrey Zhilin <> 剪辑\nEgor Tretiakov <> 剪辑\n\nYurii Zakharov <> 音效设计师\n\nEvgenii Galuza <> 动态设计师\nIvan Kuzmin <> 动态设计师\nPavel Kondratenko <> 动态设计师\nAleksei Ivchenko <> 动态设计师
+UI.Credits.AllCredits.VoiceActing	导演\nEvelina Novikova\n\n声音指导\nAlexander Trukhan\nAlexander Akimov\n\n选角助理\nNikita Moiseev\nAlexey Abanin\n\n配音演员\nAndrey Barkhudarov\nGeorgy Martirosyan\nVsevolod Kuznetsov\nAlexander Matrosov\nAnastasia Filimonova\nIrina Ponomareva\nMaria Volkova\nVasilisa Voronina\nAlexander Dzyuba\nMaksim Dakhnenko\nTatyana Ermilova\nIgor Staroseltsev\nMariana Spivak\nMaksim Yakimov\nAnton Savenkov   \nEvgeny Rubtsov\nChristopher Saphire\nKup Goodle\nAbigail Wahl\nMark La Pointe\nJacob Browning\nBodhi Crowe\nBodhi Crowe\nJennifer Beau\nJoshua Jervinsky\nDacey Else\nDacey Else\nRobyn Unger\nSarah Pavelec\nDavid McNeill\nTrent Martin\nTomas Villamizar
+UI.Credits.Art.AlexanderMitin.Description	联系的编织者
+UI.Credits.Art.AlexandraDrozd.Description	概念美术师
+UI.Credits.Art.AlexandraKononenko.Description	概念美术师
+UI.Credits.Art.AnastasiaPavliy.Description	美术总监
+UI.Credits.Art.AntonSavotkin.Description	动画师
+UI.Credits.Art.ArtemKagarmanov.Description	视觉特效师
+UI.Credits.Art.ArthurNizamutdinov.Description	3D 场景美术师
+UI.Credits.Art.DanielLempert.Description	概念美术师
+UI.Credits.Art.DmitriiKostromin.Description	3D 道具美术师
+UI.Credits.Art.EkaterinaShiriaeva.Description	3D 角色美术师
+UI.Credits.Art.ElenaAlt.Description	美术总监
+UI.Credits.Art.IgorPokrovsky.Description	沉睡小组的电工
+UI.Credits.Art.IlyaMakarov.Description	动画组长
+UI.Credits.Art.IvanLozinskiy.Description	3D 场景美术师
+UI.Credits.Art.IvanTreshchalin.Description	3D 道具美术师
+UI.Credits.Art.KristinaSergeeva.Description	3D 角色美术师
+UI.Credits.Art.LinaBusarova.Description	界面美术师
+UI.Credits.Art.MariaPushkova.Description	概念美术师
+UI.Credits.Art.MariaShikalova.Description	界面美术师、用户体验专家
+UI.Credits.Art.MichelDvinskikh.Description	概念美术师
+UI.Credits.Art.NikitaBelotserkovsky.Description	3D 道具美术师
+UI.Credits.Art.PavelFedorchuk.Description	剪影塑造者
+UI.Credits.Art.PavelIghnatiev.Description	概念美术师
+UI.Credits.Art.PeterPotapov.Description	3D 美术师
+UI.Credits.Art.RomanGrishin.Description	概念美术师
+UI.Credits.Art.RomanGunger.Description	概念美术师
+UI.Credits.Art.SemionBolshakov.Description	3D 角色美术师
+UI.Credits.Art.SofiaSkvortsova.Description	概念美术师
+UI.Credits.Art.StepanMatrosov.Description	3D 场景美术师
+UI.Credits.Art.SvetlanaChibichik.Description	概念美术师
+UI.Credits.Art.VictoriaTereshonok.Description	3D 道具美术师
+UI.Credits.Art.YanaMaltseva.Description	3D 道具美术师
+UI.Credits.Audio.AdrianCortes.Description	大提琴
+UI.Credits.Audio.AkiraYamaoka.Description	客座作曲，《Shadow of Reality》
+UI.Credits.Audio.AlexanderVerkhozin.Description	草原之声
+UI.Credits.Audio.ArsenyPospelov.Description	非洲手鼓
+UI.Credits.Audio.ArturRomanovsky.Description	音效设计师
+UI.Credits.Audio.DarimaZhapova.Description	草原之声
+UI.Credits.Audio.EgorKorshunov.Description	草原之声录音统筹
+UI.Credits.Audio.KseniaMyshko.Description	演唱、小提琴、母带制作，《Shadow of Reality》
+UI.Credits.Audio.LeeHos.Description	补充音效设计
+UI.Credits.Audio.MartinTurnpuu.Description	补充音效设计
+UI.Credits.Audio.NataliaMalochkina.Description	草原之声
+UI.Credits.Audio.NatashaRadina.Description	音效设计师、技术音效设计师
+UI.Credits.Audio.NikolaiBalinov.Description	作曲、技术音效设计
+UI.Credits.Audio.RakipGaliev.Description	补充音效设计
+UI.Credits.Audio.RessaSchwarzwald.Description	音效制作人、音效设计师
+UI.Credits.Audio.StanislavChernyshev.Description	草原之声
+UI.Credits.Audio.VasilyKashnikov.Conductor	作曲、音效设计师、技术音效设计师
+UI.Credits.Audio.ViktorOrlov.Description	口弦琴、呼麦
+UI.Credits.Audio.VladaMironova.Description	草原之声
+UI.Credits.DepartmentNames.AdditionalTesting	补充测试
+UI.Credits.DepartmentNames.Art	美术
+UI.Credits.DepartmentNames.Audio	音频
+UI.Credits.DepartmentNames.Backers	众筹支持者
+UI.Credits.DepartmentNames.DatabaseSavior	数据库救星
+UI.Credits.DepartmentNames.DevelopmentBabies	开发期间出生的宝宝们
+UI.Credits.DepartmentNames.GameDesign	游戏设计
+UI.Credits.DepartmentNames.GrafitStudio	Grafit Studio，2D 美术
+UI.Credits.DepartmentNames.HTLocalization	本地化
+UI.Credits.DepartmentNames.HTQA	质量保证
+UI.Credits.DepartmentNames.HypeLocalization	本地化
+UI.Credits.DepartmentNames.HypeQA	质量保证
+UI.Credits.DepartmentNames.KeepersKeys	密钥保管人
+UI.Credits.DepartmentNames.Localization	本地化
+UI.Credits.DepartmentNames.MasterKeyDistribution	密钥分发大师
+UI.Credits.DepartmentNames.Narrative	叙事
+UI.Credits.DepartmentNames.PR	公共关系
+UI.Credits.DepartmentNames.ProcessSupport	后勤支持
+UI.Credits.DepartmentNames.Programming	程序开发
+UI.Credits.DepartmentNames.QA	质量保证
+UI.Credits.DepartmentNames.RullerProductions	RULER Productions，过场动画制作（动画部门或动画团队）
+UI.Credits.DepartmentNames.SpecialThanks	特别鸣谢
+UI.Credits.DepartmentNames.SteppeVoices	草原之声
+UI.Credits.DepartmentNames.VAActors	配音演员
+UI.Credits.DepartmentNames.VACastingAssistants	选角助理
+UI.Credits.DepartmentNames.VADirector	导演
+UI.Credits.DepartmentNames.VASoundDirectors	声音指导
+UI.Credits.DepartmentNames.VoiceActing	配音
+UI.Credits.DepartmentNames.VolunteerCorps	《Pathologic 3》志愿者团队
+UI.Credits.GameDesign.AlexanderSouslov.Description	主策划
+UI.Credits.GameDesign.AlexanderYadrihinsky.Description	游戏设计师
+UI.Credits.GameDesign.AlexandrTiurin.Description	数值平衡设计、游戏设计
+UI.Credits.GameDesign.AlexeySuvorov.Description	游戏设计师
+UI.Credits.GameDesign.AliaksandrRasolko.Description	关卡设计师
+UI.Credits.GameDesign.AyratZakirov.Description	游戏设计师
+UI.Credits.GameDesign.DanaKirilenko.Description	游戏设计师
+UI.Credits.GameDesign.DmitryEfremov.Description	数值平衡设计、游戏设计
+UI.Credits.GameDesign.IvanGontar.Description	游戏设计师
+UI.Credits.GameDesign.LiubovChusovitina.Description	游戏设计师
+UI.Credits.HypeTrain.Localization.AlexanderBauer.OneWhoReads	读懂言外之意的人
+UI.Credits.HypeTrain.Localization.EnricoPizzolato.ApprenticeAbsurdist	荒诞派学徒
+UI.Credits.HypeTrain.Localization.EugeniaNekrashevich.KeeperAlternative	异语世界守望者
+UI.Credits.HypeTrain.Localization.KakiharaMasO.CrawlerInCortex	在脑回地狱中爬行的人
+UI.Credits.HypeTrain.Localization.YuriBeira.InterpreterRodent	鼠辈预言解读者
+UI.Credits.HypeTrain.QA.AlexanderZinin.Cursed	受理解之苦者
+UI.Credits.HypeTrain.QA.AlexeyNikhoroshkin.GrumpyGrumbler	暴躁的牢骚鬼
+UI.Credits.HypeTrain.QA.DmitryViryasov.MasterOfMinors	大小调大师
+UI.Credits.KeyKeepers.AlexanderSouslov.AssessorFun	乐趣与折磨评估师
+UI.Credits.KeyKeepers.NikolayDybowski.CaptainMeanings	意义之舵手
+UI.Credits.Localization.ArdenRipley.Description	英语译审
+UI.Credits.Localization.AyshaFarah.Description	英语译审
+UI.Credits.Localization.BrunoDias.Description	英语译审
+UI.Credits.Localization.CatManning.Description	英语译审
+UI.Credits.Localization.DanaKirilenko.Description	译者
+UI.Credits.Localization.EgorMoskalenko.Description	译审
+UI.Credits.Localization.KevinSnow.Description	英语译审
+UI.Credits.Localization.KonstantinKolyada.Description	本地化经理
+UI.Credits.Localization.LauraMichet.Description	英语译审
+UI.Credits.Localization.MargotSirin.Description	译者
+UI.Credits.Localization.NikolayErshov.Description	译者
+UI.Credits.Localization.OlegMartynov.Description	译者
+UI.Credits.Localization.VasilisaSherman.Description	译者
+UI.Credits.Narrative.AlexandraGolubeva.Description	叙事总监
+UI.Credits.Narrative.AlexeyKudasov.Description	编剧
+UI.Credits.Narrative.AlexeyPolyarinov_.Description	主笔
+UI.Credits.Narrative.AlexeySuvorov.Description	编剧
+UI.Credits.Narrative.AngelinaBelova.Description	编剧
+UI.Credits.Narrative.AnnaPimonova.Description	编剧
+UI.Credits.Narrative.AntonUtkin.Description	编剧
+UI.Credits.Narrative.Cornel.Description	编辑、编剧
+UI.Credits.Narrative.DanaKirilenko.Description	编剧
+UI.Credits.Narrative.DmitriyKapin.Description	编剧
+UI.Credits.Narrative.NikolayDybowski.Description	游戏世界观原创者
+UI.Credits.Narrative.VasilisaSherman.Description	编剧
+UI.Credits.Narrative.VasiliyKrasilnikov_.Description	叙事设计师
+UI.Credits.PR.AlexanderMitin.Description	公关专员、视频剪辑师、演示设计师
+UI.Credits.PR.AlexanderSouslov.Description	发行商关系经理
+UI.Credits.PR.AlexandraGolubeva.Description	发行商关系经理
+UI.Credits.PR.LiubovBabak.Description	助理制片人
+UI.Credits.PR.VadimLychagin.Description	公关专员
+UI.Credits.PR.VitalyAleksashin.Description	公关主管
+UI.Credits.Programming.AlbertSemenov.Description	主程序员
+UI.Credits.Programming.AyratZakirov.Description	程序员
+UI.Credits.Programming.BorisYumatov.Description	程序员、玩法逻辑脚本编写
+UI.Credits.Programming.GulnaraSamigullina.Description	程序员、玩法逻辑脚本编写
+UI.Credits.Programming.IvanSmakotin.Description	程序员、玩法逻辑脚本编写
+UI.Credits.Programming.MaksimKolosov.Description	程序员
+UI.Credits.Programming.MaksimReingardt.Description	程序员、玩法逻辑脚本编写
+UI.Credits.Programming.NikolaiPonomarev.Description	图形程序员、优化工程师
+UI.Credits.Programming.SergeyKorobko.Description	玩法逻辑主程
+UI.Credits.RullerProductions.DmitriiKungurov.Description	总制作人兼创意总监
+UI.Credits.RullerProductions.EgorTretiakov.Description	创意制片人兼摄影指导
+UI.Credits.RullerProductions.StanislavOnasenko.Description	剪辑指导
+UI.Credits.RullerProductions.VasiliiGalperov.Description	技术总监
+UI.Credits.RullerProductions.VasiliiRusyaev.Description	3D 动画师
+UI.Credits.SpecialThanks.SpecialThanks.AudioEngine	音频引擎：Firelight Technologies Pty Ltd. 出品的 FMOD Studio
+UI.Credits.SpecialThanks.SpecialThanks.Community	Ice-Pick Lodge 社区
+UI.Credits.SpecialThanks.SpecialThanks.KeepersCorner	“Keeper’s Corner”订阅者
+UI.Credits.SpecialThanks.SpecialThanks.Lapka	小猫“Lapka”
+UI.Credits.SpecialThanks.SpecialThanks.ProjectTeam	“Path of Logic”项目组过去、现在和未来的成员
+UI.Credits.SpecialThanks.SpecialThanks.Thanks	感谢每一位参与者
+UI.Credits.Support.AlexanderTyurin.Description	邮件事务主管
+UI.Credits.Support.AlexeySuvorov.Description	邮件事务主管
+UI.Credits.Support.LiubovBabak.Description	办公室主任、创意总监助理
+UI.Credits.Support.SofiaEnokaeva.Description	法律顾问
+UI.Credits.Support.SofiaSkvortsova.Description	办公室主任、创意总监助理
+UI.Credits.Support.VasilisaSherman.Description	创意总监助理
+UI.Credits.Testing.AlexandrTiurin.Description	测试组长
+UI.Credits.Testing.KaterinaVreneva.Description	测试员
+UI.Credits.Testing.LiubovChusovitina.Description	测试员
 UI.CurrentTime.Dead	已死亡
 UI.CurrentTime.Today	今天
 UI.DemoWindow.Buttons.Continue	继续游戏

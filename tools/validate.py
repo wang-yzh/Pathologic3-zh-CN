@@ -32,12 +32,41 @@ def cues(text):
         result.append((number, timecode, [controls.findall(line) for line in body]))
     return result
 
+def check_credits(key, value, delta):
+    # Only translate job titles and headings, never contributor names or handles.
+    if key.endswith('.Name'):
+        require(key not in delta, 'Modified credit name: ' + key)
+    if key.endswith('.Description'):
+        require(re.search('[一-龥]', delta.get(key, '')), 'Missing credit role: ' + key)
+    if not key.startswith('UI.Credits.AllCredits.'):
+        return
+    if '<>' not in value and not key.endswith('.VoiceActing'):
+        require(key not in delta, 'Modified credit list: ' + key)
+        return
+    source = value.split(r'\n')
+    target = delta.get(key, '').split(r'\n')
+    require(len(source) == len(target), 'Credit line count mismatch: ' + key)
+    headings = {'Masters of the Decree Icons', 'Steppe Voices', 'QA', 'CUTSCENE PRODUCTION',
+                'TRAILER & VIDEO PRODUCTION', 'Director', 'Sound directors', 'Casting assistants', 'Actors'}
+    for before, after in zip(source, target):
+        name, sep, _ = before.partition('<>')
+        if sep:
+            prefix, _, job = after.partition('<>')
+            require(name == prefix and after.count('<>') == 1 and re.search('[一-龥]', job),
+                    'Credit name or role mismatch: ' + key)
+        elif before in headings:
+            require('<>' not in after and re.search('[一-龥]', after), 'Missing credit heading: ' + key)
+        else:
+            require(before == after, 'Credit sequence mismatch: ' + key)
+
 def check_coverage(table, key, value, delta):
     # Reject omissions even under --update: recalculating a hash must not
     # legitimize accidentally dropping a completed group from a TSV.
     if not value.strip():
         require(key not in delta, 'Modified blank: ' + key)
         return
+    if table == 'English' and key.startswith('UI.Credits.'):
+        check_credits(key, value, delta)
     if table == 'English' and key.startswith('UI.ControlsInfo.'):
         require(re.search('[一-龥]', delta.get(key, '')), 'Missing Chinese control: ' + key)
     if table == 'English' and key.startswith(('Minds2.', 'QuestMarkers.', 'Note.',
@@ -46,6 +75,12 @@ def check_coverage(table, key, value, delta):
     if table in ('English', 'English_Dialogs') and key.startswith('Prologue.'):
         require(key in delta, 'Missing prologue text: ' + key)
     if table != 'English_Dialogs':
+        return
+    if key.startswith(('Clouds.Flavor.', 'Clouds.Metabolism.', 'Clouds.Old.')):
+        if value == 'Не будет в демке':
+            require(key not in delta, 'Modified demo note: ' + key)
+        else:
+            require(key in delta, 'Missing legacy observation: ' + key)
         return
     if key.startswith('Dialogs2.MindPalace.') and re.fullmatch(r'\d+(?:\.\d+)*', value):
         require(key not in delta, 'Modified numeric node: ' + key)
