@@ -43,6 +43,7 @@ class InputMap:
         actions = {}
         self.interactions = {}
         self.ids = {}
+        self.bindings = {}
         for _ in range(10):
             group = self.text()
             self.text()  # map ID
@@ -58,15 +59,17 @@ class InputMap:
                     raise ValueError('Unexpected action layout: ' + key)
                 self.integer()  # flags
                 actions[key] = set()
+                self.bindings[key] = []
             for _ in range(self.integer()):
-                self.text()  # composite part
+                part = self.text()  # composite part
                 self.text()  # ID
                 path = self.text()
                 interaction = self.text()
                 self.text()  # processors
-                self.text()  # control schemes
+                schemes = self.text()  # control schemes
                 key = group + '/' + self.text()
-                self.integer()  # flags
+                flags = self.integer()
+                self.bindings[key].append((part, path, schemes, flags, interaction))
                 if path.startswith('<'):
                     actions[key].add(path)
                     self.interactions[key, path] = interaction
@@ -138,6 +141,73 @@ def check_conversation(actions):
         if actions.get(key) != paths:
             raise ValueError('Unexpected dialog or tutorial binding: ' + key)
     return len(expected)
+
+
+# Label suffix, action, keyboard/mouse default, Xbox default (PS differs for Mind).
+# The four Move labels use the SAME action with different composite indices.
+REBIND = (
+    ('Tags', 'Weapon/Tags', 'q', 'leftShoulder'),
+    ('Sprint', 'Movement/Run', 'shift', 'leftStickPress'),
+    ('Shoot', 'Weapon/Shoot', '<Mouse>/leftButton', 'rightTrigger'),
+    ('Notes', 'UI/Notes', 'l', 'rightStickPress'),
+    ('Inventory', 'UI/Inventory', 'i', 'dpad/down'),
+    ('Map', 'UI/Map', 'm', 'dpad/up'),
+    ('Interact', 'Interact/DefaultInteract', 'e', 'buttonWest'),
+    ('Reload', 'Weapon/Reload', 'r', 'buttonEast'),
+    ('Tablet', 'UI/Tablet', 'n', 'buttonNorth'),
+    ('FastSlot', 'Inventory/UseSelectedSlot', 'f', 'buttonSouth'),
+    ('Mindmap', 'UI/Mind', 'j', 'select'),
+    ('MoveUp', 'Movement/Move', 'w', ''),
+    ('Movedown', 'Movement/Move', 's', ''),
+    ('MoveLeft', 'Movement/Move', 'a', ''),
+    ('MoveRight', 'Movement/Move', 'd', ''),
+    ('Prototype', 'Weapon/Slot1', '1', ''),
+    ('Gun', 'Weapon/Slot2', '2', ''),
+    ('PrototypeProjectile', 'Weapon/Silver', '3', ''),
+    ('Barter', 'Interact/SecondInteract', 'e', 'buttonWest'),
+    ('PrevItem', 'Inventory/PrevSlot', '<Mouse>/scroll/down', 'dpad/left'),
+    ('NextItem', 'Inventory/NextSlot', '<Mouse>/scroll/up', 'dpad/right'),
+    ('WeaponSelector', 'UI/WeaponSelector', '', 'rightShoulder'),
+    ('Pause', 'UI/Pause', 'escape', 'start'),
+    ('HideUI', 'UI/HideUI', 'f11', ''),
+)
+DIRECTIONS = ('up', 'down', 'left', 'right')
+
+
+def check_rebind_defaults(bindings):
+    rows = 0
+    for suffix, name, desktop, pad in REBIND:
+        for scheme, button in [('Keyboard', desktop), ('Gamepad_Xbox', pad), ('Gamepad_PlayStation', pad)]:
+            if not button:
+                continue
+            keyboard = scheme == 'Keyboard'
+            if name == 'UI/Mind' and scheme == 'Gamepad_PlayStation':
+                button = 'touchpadButton'
+            expected = button if button.startswith('<') else ('<Keyboard>/' if keyboard else '<Gamepad>/') + button
+            records = bindings.get(name, [])
+            if name == 'Movement/Move':
+                part = suffix[4:].lower()
+                index = DIRECTIONS.index(part) + 1
+                if len(records) <= index or records[index] != (part, expected, '', 8, ''):
+                    raise ValueError('Unexpected composite part: ' + suffix)
+            elif keyboard and suffix in ('PrevItem', 'NextItem'):
+                # The 1D axis header is not a physical button. Check its signed child.
+                sign = 'negative' if suffix == 'PrevItem' else 'positive'
+                if records[1:] != [('1D Axis', '1DAxis', '', 4, ''), (sign, expected, '', 8, '')]:
+                    raise ValueError('Unexpected scroll direction: ' + suffix)
+            else:
+                # The game takes the first compatible binding, including ungrouped keyboard rows.
+                hit = next((r for r in records if scheme in r[2] or (keyboard and not r[2])), None)
+                if not hit or hit[1] != expected:
+                    raise ValueError('Unexpected ' + scheme + ' default: ' + suffix)
+            rows += 1
+    if rows != 55:
+        raise ValueError('Unexpected device count')
+    for action, expected in [('Weapon/Aim', {'<Mouse>/rightButton', '<Gamepad>/leftTrigger'}),
+                             ('UI/WeaponSelectorNavigation', {'<Gamepad>/rightStick'})]:
+        if {r[1] for r in bindings.get(action, [])} != expected:
+            raise ValueError('Unexpected non-rebindable binding: ' + action)
+    return rows
 
 
 def check_saves(actions, interactions):
@@ -347,22 +417,32 @@ def audit_ui(res, fonts, patched, ids, labels):
     require(string(settings, 28)[0] == 'InputActionsSettings', 'Wrong settings object')
     pos = 100
     rebind = {}
-    for count in (23, 16):
+    for count, column in [(23, 2), (16, 3)]:
         require(struct.unpack_from('<I', settings, pos)[0] == count, 'Wrong rebind list size')
         pos += 4
-        for _ in range(count):
+        group = [row for row in REBIND if row[column]]
+        require(len(group) == count, 'Wrong device row count')
+        for suffix, expected, _, _ in group:
             key, pos = string(settings, pos)
             require(key.startswith('{UI.ControlsInfo.') and key.endswith('}'), 'Wrong action key')
             key = key[1:-1]
             label(key)
             name = action(settings, pos)
-            require(rebind.setdefault(key, name) == name, 'Rebind action disagreement: ' + key)
+            require(key == 'UI.ControlsInfo.' + suffix and name == expected, 'Rebind label mismatch: ' + key)
+            part = DIRECTIONS.index(suffix[4:].lower()) + 1 if name == 'Movement/Move' else 0
+            require(struct.unpack_from('<ii', settings, pos + 12) == (int(bool(part)), part),
+                    'Wrong composite index: ' + key)
+            rebind[key] = name
             pos += 20
     require(len(rebind) == 24, 'Wrong number of distinct settings labels')
     require(pointer(asset(238018), 52) == (0, 244632), 'Unexpected rebind template')
     template = asset(244632)
     for pos in (64, 76, 112):  # action, key icon, rebind overlay
         check_font(template, pos)
+    require(action(asset(238049), 40) == 'UI/Cancel' and action(asset(256940), 88) == 'UI/SetBindingsToDefault',
+            'Wrong rebind footer')
+    require(string(asset(256940), 36)[0] == '{UI.ControlsInfo.SettingsSetBindingsToDefault}',
+            'Wrong reset label')
     fallback = 934 if patched else 933
     require(pointer(asset(930, 3), 460) == (0, fallback), 'Unexpected Chianti fallback')
     require(string(asset(934, 3), 28)[0] == 'NotoSansSC-Regular SDF', 'SC font not found')
@@ -446,6 +526,50 @@ def audit_ui(res, fonts, patched, ids, labels):
             require(pointer(asset(font, 3), offset) == (0, 934), 'Profile dialog font fallback mismatch')
         label(key)
     require(len(used) == 102, 'Unexpected profile dialog coverage')
+
+    # Check the selector center and all four slot transforms under one parent.
+    # Right-stick angles use the vector from center to slot, not the list index.
+    def local(buf, offset):
+        file_id, pid = pointer(buf, offset)
+        require(file_id == 0 and pid > 0, 'Expected a local selector reference')
+        return asset(pid)
+
+    def position(rect):
+        require(pointer(rect, len(rect) - 52) == (0, 218430) and
+                struct.unpack_from('<4f', rect, len(rect) - 40) == (0.5,) * 4, 'Unexpected wheel anchors')
+        return struct.unpack_from('<ff', rect, len(rect) - 24)
+
+    weapons = asset(230569)
+    require(string(weapons, 28)[0] == 'WeaponSystemSettings', 'Wrong weapon settings')
+    for offset, item, command in [(136, 'Silver', 'Silver'), (212, 'Spray', 'Slot1'), (252, 'Revolver', 'Slot2')]:
+        value, end = string(weapons, offset)
+        if item == 'Silver':
+            end += 4  # WeaponSettingsInfo flag; inventory slots have no such field.
+        require(value == item and action(weapons, end) == 'Weapon/' + command, 'Weapon shortcut mismatch: ' + item)
+    wheel = asset(252397)
+    require(string(wheel, 32)[0] == 'WeaponSelector' and struct.unpack_from('<I', wheel, 76)[0] == 4,
+            'Wrong weapon wheel')
+    cx, cy = position(local(wheel, 64))
+    prefix = 'UI.WeaponSelectorTooltip.'
+    require(string(weapons, 280)[0] == 'Revolver' and string(weapons, 292)[0] == '{' + prefix + 'Revolver}',
+            'Unexpected revolver tag')
+    label(prefix + 'Revolver')
+    for i, (suffix, item, offset, dx, dy) in enumerate([
+            ('EmptyWeapon', 'WeaponSlot2', 48, 0, 1), ('Silver', 'Silver', 56, -1, 0),
+            ('Spray', 'Spray', 56, 1, 0), ('BareHand', None, 44, 0, -1)]):
+        slot = local(wheel, 80 + 12 * i)
+        control = local(slot, 92)
+        text = local(slot, 104)
+        require(pointer(slot, 16) == (1, 6190) and pointer(control, 0) == pointer(slot, 0), 'Wrong wheel slot')
+        require(item is None or string(control, 32)[0] == item, 'Unexpected wheel item: ' + suffix)
+        require(string(control, offset)[0] == '{' + prefix + suffix + '}', 'Unexpected wheel key: ' + suffix)
+        require(pointer(text, 16) == (1, 9709) and pointer(text, 104) == (3, 931), 'Unexpected wheel font')
+        x, y = position(local(local(slot, 0), 4))
+        x, y = x - cx, y - cy
+        require(x * dx + y * dy > 100 and abs(x * dy - y * dx) < 1, 'Wrong wheel direction: ' + suffix)
+        label(prefix + suffix)
+    require(len(used) == 107, 'Unexpected wheel label count')
+    print('Wheel: up weapon slot, left projectile, right normal, down bare hands; 5 labels')
     return used
 
 
@@ -461,6 +585,7 @@ def main():
         raise ValueError('Duplicate label')
     mapping = InputMap(args.game)
     actions = mapping.read()
+    print('Rebind defaults (keyboard/mouse + Xbox + PlayStation):', check_rebind_defaults(mapping.bindings))
     if args.ui:
         check_ui(args.game / 'Pathologic3_Data', mapping.ids, labels, header)
     print('Profile, save and photo actions checked:', check_saves(actions, mapping.interactions))

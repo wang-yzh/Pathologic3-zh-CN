@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	ca7cea0094922595dd6ca9f6f701c6f8bf9a9268fa331d90363246d171a943f3
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	d1f94ba6720eb39a15731fd4ba21f9034375c17d324dad3a5d930a4d9af9fbb5
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -387,7 +387,7 @@ Items.Ammos.MatchAmmo.Description	火光虽亮，却转瞬即逝。多亏有氯�
 Items.Ammos.MatchAmmo.Name	火柴
 Items.Ammos.MicroscopeAmmo.Description	植物染料。在显微镜下检验样本时要用。
 Items.Ammos.MicroscopeAmmo.Name	试剂
-Items.Ammos.RevolverAmmo.Description	分量抵得上一条人命。\n\n我的袖珍手枪“初演者”用不着这种子弹。我总在它的枪膛里留着最后一发。
+Items.Ammos.RevolverAmmo.Description	一颗子弹，一条人命。分量相当。\n\n我的袖珍手枪“初演者”用不着这种子弹。那把枪的膛里，我总会留着最后一发。
 Items.Ammos.RevolverAmmo.Name	左轮手枪子弹
 Items.Ammos.RifleAmmo.Description	步枪也能用。
 Items.Ammos.RifleAmmo.Name	步枪弹
@@ -449,7 +449,7 @@ Items.Barter.Tweezers.Name	镊子
 Items.BulletGenerator.Probe.Description2	从疫区取得的神秘样本。是孢子，还是鳞片？能否用它来对付瘟疫？
 Items.BulletGenerator.Probe.Description	它在……呼吸？可气息越来越弱，活不到明天了。
 Items.BulletGenerator.Probe.Name	样本
-Items.BulletGenerator.SilverBullet.Description2	用疫源样本制成的特殊弹药。再浓的疫雾也能一击驱散，但只有一发。恐怕过了今天就会失效。
+Items.BulletGenerator.SilverBullet.Description2	用疫源样本配成的特殊弹药，哪怕瘟疫聚得再浓，也能一击摧毁。只够打一发，恐怕留不到明天。
 Items.BulletGenerator.SilverBullet.Description	用来与死神决斗。
 Items.BulletGenerator.SilverBullet.Name	弹药
 Items.Craft.Belladonna.Description	一种毒草。从前有人用它让双眼顾盼生辉。毒性极强，未经处理不可服用。
@@ -4133,7 +4133,7 @@ Notifications.Tutorial.Notification_AmalgamUsage.Description	回到学士的过�
 Notifications.Tutorial.Notification_AmalgamUsage.Name	汞齐
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Description	有些物件能派上用场。按住 <InputActions/Weapon/Tags> 进入专注模式，就能轻易发现它们。
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Name	凝神细看
-Notifications.Tutorial.Notification_BachelorToolTutorial.Description	按住 <InputActions/Weapon/Shoot> 蓄力。摆锤停下时松开。
+Notifications.Tutorial.Notification_BachelorToolTutorial.Description	按住 <InputActions/Weapon/Shoot> 给原型机蓄力，等摆锤停住再松开。
 Notifications.Tutorial.Notification_BachelorToolTutorial.Name	原型机
 Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Description	想换什么，就把它从对方的背包移到对方的交易栏里。
 Notifications.Tutorial.Notification_BarterHowToBuyTutorial.Name	以物易物
@@ -4185,23 +4185,23 @@ Notifications.Tutorial.Notification_FastTravelDangerTutorial.Description	有些�
 Notifications.Tutorial.Notification_FastTravelDangerTutorial.Name	穿行小镇
 Notifications.Tutorial.Notification_FastTravelTimeTutorial.Description	赶路要花时间。直达最快。
 Notifications.Tutorial.Notification_FastTravelTimeTutorial.Name	穿行小镇
-Notifications.Tutorial.Notification_FindProbe.Description	这里有一处疫源，我得找到它。声音越响，离它就越近。
+Notifications.Tutorial.Notification_FindProbe.Description	这片街区里有一处疫源。听原型机的声音，响声越大，离疫源就越近。
 Notifications.Tutorial.Notification_FindProbe.Name	疫源
 Notifications.Tutorial.Notification_FollowThePath.Description	按 <InputActions/UI/Map> 查看路线。只要照着路线穿过对应的拱门，剩下的路就能平安走完。
 Notifications.Tutorial.Notification_FollowThePath.Name	不安的小镇
-Notifications.Tutorial.Notification_GunBasicsTutorial.Description	最好还是按 <InputActions/Weapon/Reload> 把子弹装上。不过当地人可不知道枪里有没有子弹。只要按 <InputActions/Weapon/Aim> 瞄准，他们眼里就只剩下黑洞洞的枪口。
-Notifications.Tutorial.Notification_GunBasicsTutorial.Name	凶而无胆
-Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Description	这地方危险。我得随时准备自卫。按住 <InputActions/UI/WeaponSelector> 选择武器。
+Notifications.Tutorial.Notification_GunBasicsTutorial.Description	最好先按 <InputActions/Weapon/Reload> 装好子弹。不过，枪里有没有子弹，只有我知道。按住 <InputActions/Weapon/Aim> 瞄准，对方看见的就只有枪口。
+Notifications.Tutorial.Notification_GunBasicsTutorial.Name	色厉内荏
+Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Description	这地方不太平。我得准备好自卫。按住 <InputActions/UI/WeaponSelector> 打开武器轮盘，右摇杆向上选中左轮手枪，松开轮盘键确认。
 Notifications.Tutorial.Notification_GunBluffGamepadTutorial.Name	战斗
-Notifications.Tutorial.Notification_GunBluffTutorial.Description	这地方危险。我得随时准备自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪。
+Notifications.Tutorial.Notification_GunBluffTutorial.Description	这地方不太平。我得准备好自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪。
 Notifications.Tutorial.Notification_GunBluffTutorial.Name	战斗
-Notifications.Tutorial.Notification_GunFleeTutorial.Description	千万不能让他们知道我没子弹了。按 <InputActions/Movement/Run> 撒腿就跑倒也行，可不用兴奋剂，我跑得还不够快。
+Notifications.Tutorial.Notification_GunFleeTutorial.Description	别让他们看出我没子弹了。用 <InputActions/Movement/Run> 冲刺脱身（键盘按住，手柄按一下切换）。不过，要跑得够快，还得靠兴奋剂。
 Notifications.Tutorial.Notification_GunFleeTutorial.Name	战术撤退
-Notifications.Tutorial.Notification_GunPanicTutorial.Description	他们也知道怕。朝天放一枪，或者让他们看见同伙倒下，迟早能把他们吓退。
-Notifications.Tutorial.Notification_GunPanicTutorial.Name	凡人而已
+Notifications.Tutorial.Notification_GunPanicTutorial.Description	他们也知道怕。朝天鸣枪，或是让他们亲眼看着同伙丧命，迟早能把他们吓退。
+Notifications.Tutorial.Notification_GunPanicTutorial.Name	他们也是普通人
 Notifications.Tutorial.Notification_HowKillShabnak.Description	找到沙布纳克后，按 <InputActions/Weapon/Silver> 将原型机切到射弹模式，再按 <InputActions/Weapon/Shoot> 开火。击中她就能减轻疫情。我只有一次机会。
 Notifications.Tutorial.Notification_HowKillShabnak.Name	疫源
-Notifications.Tutorial.Notification_HowKillShabnakGamepad.Description	找到沙布纳克后，按住 <InputActions/UI/WeaponSelector> 选择原型机的射弹模式，再按 <InputActions/Weapon/Shoot> 开火。击中她就能减轻疫情。我只有一次机会。
+Notifications.Tutorial.Notification_HowKillShabnakGamepad.Description	找到沙布纳克后，按住 <InputActions/UI/WeaponSelector>，右摇杆向左选中原型机的射弹模式，松开轮盘键确认。按 <InputActions/Weapon/Shoot> 开火，击中她就能减轻疫情。我只有一次机会。
 Notifications.Tutorial.Notification_HowKillShabnakGamepad.Name	疫源
 Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Description	总不能每用一根火柴、一支药，就翻一遍背包。随手要用的东西，放在衣袋（快捷栏）里最方便。
 Notifications.Tutorial.Notification_InventoryQuickSlotTutorial.Name	四个衣袋
@@ -4247,9 +4247,9 @@ Notifications.Tutorial.Notification_Permadeath.Description	要是死时连一滴
 Notifications.Tutorial.Notification_Permadeath.Name	最后的机会
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Description	淡漠会不断加深，人也会越来越无动于衷。要想走快些，就得提高躁狂，抵消淡漠。
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Name	躁狂与淡漠
-Notifications.Tutorial.Notification_ProbeComplete.Description	样本到手，赶紧回静水居！用那台长嘴蒸馏器就能制备弹药。没时间再用分析仪了。
+Notifications.Tutorial.Notification_ProbeComplete.Description	样本到手了，赶紧回静水居！得用那台长嘴蒸馏器制备弹药，没时间再用分析仪了。
 Notifications.Tutorial.Notification_ProbeComplete.Name	采集样本
-Notifications.Tutorial.Notification_ProbeLose.Description	失败了。得再试一次。这回不能长时间移开视线，也不能离疫源太远。
+Notifications.Tutorial.Notification_ProbeLose.Description	取样失败，得重来。这次别移开视线太久，也别离疫源太远。
 Notifications.Tutorial.Notification_ProbeLose.Name	采集样本
 Notifications.Tutorial.Notification_PropsMetabolismTutorial.Description	按 <InputActions/Interact/DefaultInteract> 与某些物件互动会影响心境。按住 <InputActions/Weapon/Tags> 进入专注模式，就很容易发现它们。
 Notifications.Tutorial.Notification_PropsMetabolismTutorial.Name	物质世界
@@ -4313,7 +4313,7 @@ Notifications.Tutorial.Notification_TakeThings.Description	从时钟机芯下方
 Notifications.Tutorial.Notification_TakeThings.Name	从时钟机芯下方的柜子里取回物品。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	看应急指挥部的趋势图。传染程度或动乱程度只要有一项越过红线，小镇就没有未来了。要想继续往后走，我就得设法保住每一天：颁布有效的法令，或是清除疫源。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Name	小镇必须活下去
-Notifications.Tutorial.Notification_UseProbe.Description	这是战胜沙布纳克的关键。按 <InputActions/Interact/DefaultInteract> 把地上的孢子收进原型机。沙布纳克准会来捣乱，可我不能移开视线太久，更不能逃走。
+Notifications.Tutorial.Notification_UseProbe.Description	要对付沙布纳克，就得靠这个。按 <InputActions/Interact/DefaultInteract> 把花旁地缝里的孢子吸进原型机。她可不会坐视不管。取样时别移开视线太久，也别跑远。
 Notifications.Tutorial.Notification_UseProbe.Name	采集样本
 Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Description	当天的病人全部诊断正确，才能解锁相应的疫苗接种令。哪怕只误诊一人，也得重过这一天，纠正误诊。
 Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Name	疫苗接种令
@@ -5005,7 +5005,7 @@ Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_TimeFo
 Prologue.Minds.Prologue_PartTwo_Hospital.Prologue_Vasil.Prologue_Vasil_MM_TimeForDiagnose.Name	病史采集完毕
 Prologue.Notifications.Hints.Notification_Hint_Apat.Description	越是淡漠，瞄得越准。可淡漠的尽头是死亡。
 Prologue.Notifications.Hints.Notification_Hint_Apat.Name	淡漠
-Prologue.Notifications.Hints.Notification_Hint_Bluff.Description	按 <InputActions/Weapon/Aim> 举起左轮手枪瞄准，威慑对方。
+Prologue.Notifications.Hints.Notification_Hint_Bluff.Description	按住 <InputActions/Weapon/Aim> 用左轮手枪瞄准，吓住对方。
 Prologue.Notifications.Hints.Notification_Hint_Concentration.Description	按 <InputActions/Weapon/Tags> 查看值得留意的事物。
 Prologue.Notifications.Hints.Notification_Hint_Matches.Description	选中快捷栏里的火柴，按 <InputActions/Inventory/UseSelectedSlot> 划燃并扔出。
 Prologue.Notifications.Hints.Notification_Hint_PlagueQuarter.Description	这个街区已经染疫。疫雾很危险，但能用原型机驱散。最好尽快离开。
@@ -5016,9 +5016,9 @@ Prologue.Notifications.Hints.Notification_Hint_Prologue_Gates.Description	时间
 Prologue.Notifications.Hints.Notification_Hint_Prologue_Map.Description	按 <InputActions/UI/Map> 查看地图。
 Prologue.Notifications.Hints.Notification_Hint_Psyho.Description	越是躁狂，脚步越快。可躁狂到了极点，也会致命。
 Prologue.Notifications.Hints.Notification_Hint_Psyho.Name	躁狂
-Prologue.Notifications.Hints.Notification_Hint_RevolverEquip.Description	没人威胁我，我何必拔枪？
+Prologue.Notifications.Hints.Notification_Hint_RevolverEquip.Description	又没人威胁我，我拔什么枪？
 Prologue.Notifications.Hints.Notification_Hint_RevolverEquipAgain.Description	只有到了危险的街区，我才会拔枪。
-Prologue.Notifications.Hints.Notification_Hint_RiotQuarter.Description	这里正在闹暴乱。左轮手枪能吓住暴民，万不得已才开枪。最好尽快离开。
+Prologue.Notifications.Hints.Notification_Hint_RiotQuarter.Description	这片街区暴动了。可以用左轮手枪吓住暴民，不到万不得已别开枪。尽快离开这里。
 Prologue.Notifications.Hints.Notification_Hint_TableStaff.Description	应急指挥部的办公桌就在楼上，去二楼找。
 Prologue.Notifications.Hints.Notification_Hint_TableStaff.Name	应急指挥部办公桌
 Prologue.Notifications.Hints.Notification_Prologue_Craft.Description	试玩版中\n无法使用
@@ -5060,11 +5060,11 @@ Prologue.Notifications.Tutorial.Notification_AskAgainTutorial_Prologue.Descripti
 Prologue.Notifications.Tutorial.Notification_AskAgainTutorial_Prologue.Name	还有症状未勾选
 Prologue.Notifications.Tutorial.Notification_AskPatientTutorial_Prologue.Description	已勾选一项症状。现在可以向病人追问了。
 Prologue.Notifications.Tutorial.Notification_AskPatientTutorial_Prologue.Name	再次问诊
-Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Description	光是看见有人举起武器，暴民就会迟疑片刻。按 <InputActions/Weapon/Aim> 用左轮手枪瞄准。
-Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Name	武器能震慑人心
-Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Description	反抗隔离的暴民想要我的命。我得自卫。按住 <InputActions/UI/WeaponSelector> 选择左轮手枪，按 <InputActions/Weapon/Reload> 装填。
+Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Description	按住 <InputActions/Weapon/Aim> 用左轮手枪瞄准。哪怕不开枪，光是枪口对着他们，也能让暴民停下片刻。
+Prologue.Notifications.Tutorial.Notification_BanditsSurrenderTutorial_Prologue.Name	举枪威慑
+Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Description	反抗隔离的暴民要杀我。按住 <InputActions/UI/WeaponSelector> 打开武器轮盘，右摇杆向上选中左轮手枪，松开轮盘键确认。按 <InputActions/Weapon/Reload> 装弹。
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Gamepad_Prologue.Name	左轮手枪
-Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Description	反抗隔离的暴民想要我的命。我得自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪，按 <InputActions/Weapon/Reload> 装填。
+Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Description	反抗隔离的暴民要杀我。我得自卫。按 <InputActions/Weapon/Slot2> 拔出左轮手枪，按 <InputActions/Weapon/Reload> 装弹。
 Prologue.Notifications.Tutorial.Notification_BanditsTutorial_Prologue.Name	左轮手枪
 Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Description	不能靠地图直接穿过危险街区。得自己走过去，找一座挂着时钟、没有封锁的拱门。
 Prologue.Notifications.Tutorial.Notification_DropoutTutorial_Prologue.Name	危险街区
@@ -5106,11 +5106,11 @@ Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue
 Prologue.Notifications.Tutorial.Notification_PlayerStatsAmalgamTutorial_Prologue.Name	汞齐
 Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Description	受到伤害时，健康会下降。涂抹疗伤药膏可以恢复健康。
 Prologue.Notifications.Tutorial.Notification_PlayerStatsHPTutorial_Prologue.Name	健康
-Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Description	按住 <InputActions/Weapon/Shoot> 为原型机蓄力。摆锤停下后松开。
+Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Description	按住 <InputActions/Weapon/Shoot> 给原型机蓄力，等摆锤停住再松开。
 Prologue.Notifications.Tutorial.Notification_PrototypeChargeTutorial_Prologue.Name	长按蓄力
-Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description	疫雾里暗藏危险。按住 <InputActions/UI/WeaponSelector>，拨动 <InputActions/UI/WeaponSelectorNavigation> 选择原型机。
+Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Description	疫雾里暗藏危险。按住 <InputActions/UI/WeaponSelector> 打开武器轮盘，将 <InputActions/UI/WeaponSelectorNavigation> 向右拨，选中原型机的常规模式，松开轮盘键确认。
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Gamepad_Prologue.Name	学士的原型机
-Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Description	疫雾里暗藏危险。按 <InputActions/Weapon/Slot1> 取出原型机。
+Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Description	疫雾里暗藏危险。按 <InputActions/Weapon/Slot1> 取出原型机，使用常规模式。
 Prologue.Notifications.Tutorial.Notification_PrototypeFogTutorial_Prologue.Name	学士的原型机
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Gamepad_Prologue.Description	衣袋就是快捷栏。按 <InputActions/UI/PrevItem>／<InputActions/UI/NextItem> 选择其中的消耗品，按 <InputActions/UI/Submit> 快速使用。
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Gamepad_Prologue.Name	四个衣袋
@@ -5172,9 +5172,9 @@ QuestMarkers.Common.QuestMarkers_Hospital.Description	病人们在等我。要�
 QuestMarkers.Common.QuestMarkers_Hospital.Name	医院
 QuestMarkers.Days.Day0.Day0_Q12_HospitalResult.Day0_Q12_Stillwater_Diagnoses.Description	我给病人做过检查了。结果应该会送到静水居。
 QuestMarkers.Days.Day0.Day0_Q12_HospitalResult.Day0_Q12_Stillwater_Diagnoses.Name	静水居
-QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_PlagueQuarter.Description	我制备了一发对付瘟疫的弹药，明天就会失效。得趁她还没吞了我，抢先开火。
+QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_PlagueQuarter.Description	用来对付瘟疫的弹药制备好了，只有一发，明天就会失效。得赶在沙布纳克吞掉我之前击中她。
 QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_PlagueQuarter.Name	疫区
-QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_Stillwater_FirstProbe.Description	该检验从疫源采来的样本了。静水居有专门的仪器。
+QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_Stillwater_FirstProbe.Description	得把疫源样本带回静水居研究。那里有台长嘴蒸馏器，能用样本制备弹药。
 QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_Stillwater_FirstProbe.Name	静水居
 QuestMarkers.Days.Day0.Day0_Q16_ShardsKintsugi.Day0_Q16_Cathedral_Kintsugi.Description	今天，大教堂能让毁坏的东西恢复原状。
 QuestMarkers.Days.Day0.Day0_Q16_ShardsKintsugi.Day0_Q16_Cathedral_Kintsugi.Name	大教堂
@@ -6537,7 +6537,7 @@ UI.ContextMenu.Items.Use	使用物品
 UI.ControlsInfo.AddToCraft	添加原料
 UI.ControlsInfo.AddToSlot	放入快捷栏
 UI.ControlsInfo.Add	添加
-UI.ControlsInfo.Aim	瞄准
+UI.ControlsInfo.Aim	按住瞄准
 UI.ControlsInfo.Barter	长按以物易物
 UI.ControlsInfo.Camera	镜头
 UI.ControlsInfo.CharacterScreenOpenDossier	打开人物档案
@@ -6575,7 +6575,7 @@ UI.ControlsInfo.PrevNote	上一日
 UI.ControlsInfo.PrototypeProjectile	原型机：射弹模式
 UI.ControlsInfo.Prototype	取出／收起原型机
 UI.ControlsInfo.Quickslots	快捷栏
-UI.ControlsInfo.Reload	重新装填
+UI.ControlsInfo.Reload	左轮手枪装弹
 UI.ControlsInfo.RemoveSave	删除此存档
 UI.ControlsInfo.SamplesGather	采样
 UI.ControlsInfo.SamplesLeft	上一个样本
@@ -6588,14 +6588,14 @@ UI.ControlsInfo.SelectDialog	确认回答
 UI.ControlsInfo.SelectSave	选择存档
 UI.ControlsInfo.SettingsSetBindingsToDefault	恢复全部默认按键
 UI.ControlsInfo.Shoot	使用装置／开枪
-UI.ControlsInfo.Sprint	冲刺
+UI.ControlsInfo.Sprint	冲刺（键盘按住）
 UI.ControlsInfo.StaffCarouselFilters	切换筛选条件
 UI.ControlsInfo.TabletChoseSymptom	勾选症状
 UI.ControlsInfo.TabletDiscardSymptom	划去症状
 UI.ControlsInfo.Tablet	病历簿
 UI.ControlsInfo.Tags	长按进入专注模式
 UI.ControlsInfo.UseItem	使用物品
-UI.ControlsInfo.WeaponSelector	长按选择武器
+UI.ControlsInfo.WeaponSelector	按住打开武器轮盘
 UI.ControlsInfo.Zoom	缩放
 UI.CraftWindow.Buttons.ClearCells	清空槽位
 UI.CraftWindow.Buttons.ListOfRecipes	全部配方
@@ -7133,7 +7133,7 @@ UI.Menu.Settings.OtherHint.Replicas	选择角色说话时使用的语言，不�
 UI.Menu.Settings.OtherHint.ShowSubtitles	为过场动画和游戏中的语音显示字幕。
 UI.Menu.Settings.OtherHint.StreamerMode	隐藏裸露画面。
 UI.Menu.Settings.OtherHint.ThoughtButtonsEnabled	使用键鼠时，在思绪旁显示按键提示。使用手柄时始终显示。
-UI.Menu.Settings.OtherHint.WeaponSlotsHUD	在游戏界面显示可用武器的图标和剩余弹药。
+UI.Menu.Settings.OtherHint.WeaponSlotsHUD	在武器栏显示可用武器的图标和剩余弹药。
 UI.Menu.Settings.OtherName.CameraSensitivity	镜头灵敏度
 UI.Menu.Settings.OtherName.Fov	视野范围
 UI.Menu.Settings.OtherName.GamepadSensitivity	手柄灵敏度
@@ -7516,7 +7516,7 @@ UI.TimeSkip.Buttons.TimeSkip	<InputActions/UI/TimeSkip> 跳过时间
 UI.TradeWindow.Buttons.Change	<InputActions/Inventory/Trade> 确认交易
 UI.WeaponSelectorTooltip.BareHand	徒手
 UI.WeaponSelectorTooltip.Debutant	初演者
-UI.WeaponSelectorTooltip.EmptyWeapon	空
+UI.WeaponSelectorTooltip.EmptyWeapon	空武器槽
 UI.WeaponSelectorTooltip.Revolver	左轮手枪
 UI.WeaponSelectorTooltip.Silver	原型机（射弹模式）
 UI.WeaponSelectorTooltip.Spray	原型机（常规模式）

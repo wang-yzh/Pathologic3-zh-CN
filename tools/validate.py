@@ -622,6 +622,69 @@ def check_place_names(lines, delta):
             require(other.setdefault(title, delta[key]) == delta[key], 'Marker title mismatch: ' + key)
     print('Marker titles:', len(markers), 'including', matched, 'matched to map locations')
 
+def check_wheel(labels):
+    controls = {'Aim': '按住瞄准', 'Sprint': '冲刺（键盘按住）', 'Reload': '左轮手枪装弹',
+                'WeaponSelector': '按住打开武器轮盘', 'PrototypeProjectile': '原型机：射弹模式'}
+    wheel = {'BareHand': '徒手', 'EmptyWeapon': '空武器槽', 'Revolver': '左轮手枪',
+             'Spray': '原型机（常规模式）', 'Silver': '原型机（射弹模式）'}
+    for prefix, table in [('UI.ControlsInfo.', controls), ('UI.WeaponSelectorTooltip.', wheel)]:
+        for suffix, value in table.items():
+            require(labels[prefix + suffix] == value, 'Weapon label mismatch: ' + prefix + suffix)
+    tutorial = 'Notifications.Tutorial.Notification_'
+    prologue = 'Prologue.' + tutorial
+    for key in [tutorial + 'GunBasicsTutorial.Description', prologue + 'BanditsSurrenderTutorial_Prologue.Description',
+                'Prologue.Notifications.Hints.Notification_Hint_Bluff.Description']:
+        require('按住 <InputActions/Weapon/Aim>' in labels[key], 'Aim hold mismatch: ' + key)
+    for stem, direction, target in [(tutorial + 'GunBluffGamepadTutorial', '向上', '左轮手枪'),
+                                    (prologue + 'BanditsTutorial_Gamepad_Prologue', '向上', '左轮手枪'),
+                                    (prologue + 'PrototypeFogTutorial_Gamepad_Prologue', '向右', '常规模式'),
+                                    (tutorial + 'HowKillShabnakGamepad', '向左', '射弹模式')]:
+        key = stem + '.Description'
+        text = labels[key]
+        require(0 <= text.find(direction) < text.find(target) < text.find('松开轮盘键确认'),
+                'Wheel selection mismatch: ' + key)
+    for stem, terms in [('GunFleeTutorial', ('键盘按住', '手柄按一下切换')),
+                        ('FindProbe', ('原型机', '响声越大', '离疫源就越近')),
+                        ('UseProbe', ('花旁', '孢子', '原型机', '别跑远')),
+                        ('ProbeLose', ('移开视线', '离疫源太远')),
+                        ('ProbeComplete', ('静水居', '长嘴蒸馏器', '制备弹药'))]:
+        key = tutorial + stem + '.Description'
+        require(all(t in labels[key] for t in terms), 'Field tutorial mismatch: ' + key)
+    markers = 'QuestMarkers.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_'
+    for stem, terms in [('Stillwater_FirstProbe', ('静水居', '长嘴蒸馏器', '制备弹药')),
+                        ('PlagueQuarter', ('只有一发', '明天就会失效', '沙布纳克'))]:
+        key = markers + stem + '.Description'
+        require(all(t in labels[key] for t in terms), 'Projectile marker mismatch: ' + key)
+
+
+def check_patrol(labels):
+    patrol = 'Dialogs2.Days.Day0.Day0_Q13_RevolverTutorial.Day0_Q13_Patrolman_Rebel.'
+    # Two things followed by a list of three is an intentional joke.
+    for n, terms in [('45749', ('两样', '脸面、性命，还有子弹')), ('49612', ('三样',)),
+                     ('53364', ('初演者', '左轮手枪'))]:
+        key = patrol + n
+        require(all(t in labels[key] for t in terms), 'Patrol dialogue mismatch: ' + key)
+    for first, second in [('13643', '41105'), ('27750', '31862')]:
+        key = patrol + first
+        require(labels[key].split(r'\n\n')[-1] == labels[patrol + second].split(r'\n\n')[-1],
+                'Patrol echo mismatch: ' + key)
+    stem = 'Dialogs2.Days.Day0.Day0_Q14_SilverBulletTutorial.Day0_Q14_Changeling_KillShabnak.'
+    require(labels[stem + '18124'].endswith(labels[stem + '7910'].split(r'\n\n')[-1]),
+            'Flower echo mismatch: ' + stem + '18124')
+
+
+def check_blok_voice(key, text):
+    # Different divisions, military sayings and orders in the two performances.
+    if '.Characters.Alexander_Blok.All.' not in key:
+        return
+    terms = {'Eng_Blok_07': '挥霍', '11006': '喝酒', 'Eng_Blok_08': '烈火', '11007': '战争之神',
+             'Eng_Blok_10': '第四师', '11009': '第二师', 'Eng_Blok_11': '三个蠢货', '11010': '五个蠢货',
+             'Eng_Blok_12': '传令兵', '11011': '联络断了', 'Eng_Blok_15': '悬崖', '11014': '绞索',
+             'Eng_Blok_18': '谋划', '11017': '四份', 'Eng_Blok_19': '雪', '11018': '山雀'}
+    term = terms.get(key.split('.')[-2])
+    require(not term or term in text, 'Blok voice mismatch: ' + key)
+
+
 def check_profiles(labels):
     expected = {
         'UI.Menu.BottomButtons.ProfileStart': '进入玩家档案',
@@ -1099,6 +1162,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                 if key.startswith('Voiceover.Russian.Player.Mind_Reactions.'):
                     player_lines[key] = zh
                 check_grief_voice(key, zh)
+                check_blok_voice(key, zh)
                 timed, bounded = check_readability(key, zh)
                 n_cues += timed
                 n_parts += bounded
@@ -1136,6 +1200,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_inventory(base_labels)
         check_barter(base_labels)
         check_profiles(base_labels)
+        check_wheel(base_labels)
         check_samples(base_labels)
         check_recipe_effects(base_labels)
         check_lookup_labels(base_labels)
@@ -1146,6 +1211,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_observer_echoes(dialogue_labels)
         check_trade_dialogue(dialogue_labels)
         check_clock_dialogue(dialogue_labels)
+        check_patrol(dialogue_labels)
         require(len(rows) == 49704, 'Unexpected translated dialogue count')
         print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))

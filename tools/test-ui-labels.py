@@ -41,5 +41,54 @@ class UIAuditTests(unittest.TestCase):
             inputs.check_installed_ui(self.raw, 'old\tnew', {}, set())
 
 
+class RebindTests(unittest.TestCase):
+    def setUp(self):
+        self.rows = {}
+        for suffix, name, desktop, pad in inputs.REBIND:
+            records = self.rows.setdefault(name, [])
+            if name == 'Movement/Move':
+                if not records:
+                    records.append(('2D Vector', '2DVector', '', 4, ''))
+                records.append((suffix[4:].lower(), '<Keyboard>/' + desktop, '', 8, ''))
+                continue
+            if pad:
+                group = 'Gamepad_Xbox;Gamepad_PlayStation' if name != 'UI/Mind' else 'Gamepad_Xbox'
+                records.append(('', '<Gamepad>/' + pad, group, 0, ''))
+                if name == 'UI/Mind':
+                    records.append(('', '<Gamepad>/touchpadButton', 'Gamepad_PlayStation', 0, ''))
+            if desktop.startswith('<Mouse>/scroll/'):
+                part = 'negative' if desktop.endswith('/down') else 'positive'
+                records.extend([('1D Axis', '1DAxis', '', 4, ''), (part, desktop, '', 8, '')])
+            elif desktop:
+                path = desktop if desktop.startswith('<') else '<Keyboard>/' + desktop
+                records.append(('', path, '', 0, ''))
+        self.rows['Weapon/Aim'] = [('', path, '', 0, '') for path in ('<Mouse>/rightButton', '<Gamepad>/leftTrigger')]
+        self.rows['UI/WeaponSelectorNavigation'] = [('', '<Gamepad>/rightStick', 'Gamepad_Xbox;Gamepad_PlayStation', 0, '')]
+
+    def test_defaults(self):
+        self.assertEqual(inputs.check_rebind_defaults(self.rows), 55)
+
+    def test_swapped_parts(self):
+        records = self.rows['Movement/Move']
+        records[1], records[2] = records[2], records[1]
+        with self.assertRaisesRegex(ValueError, 'MoveUp'):
+            inputs.check_rebind_defaults(self.rows)
+
+    def test_wrong_scheme(self):
+        self.rows['UI/Mind'][1] = ('', '<Gamepad>/touchpadButton', 'Gamepad_Xbox', 0, '')
+        with self.assertRaisesRegex(ValueError, 'PlayStation default: Mindmap'):
+            inputs.check_rebind_defaults(self.rows)
+
+    def test_scroll_sign(self):
+        self.rows['Inventory/NextSlot'][-1] = ('negative', '<Mouse>/scroll/up', '', 8, '')
+        with self.assertRaisesRegex(ValueError, 'NextItem'):
+            inputs.check_rebind_defaults(self.rows)
+
+    def test_wheel_stick(self):
+        self.rows['UI/WeaponSelectorNavigation'] = [('', '<Gamepad>/leftStick', '', 0, '')]
+        with self.assertRaisesRegex(ValueError, 'WeaponSelectorNavigation'):
+            inputs.check_rebind_defaults(self.rows)
+
+
 if __name__ == '__main__':
     unittest.main()
