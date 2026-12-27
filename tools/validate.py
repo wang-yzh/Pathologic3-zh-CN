@@ -112,7 +112,8 @@ def check_coverage(table, key, value, delta):
     if key.startswith(('ArchiveDialogs.Day2.', 'ArchiveDialogs.NewArchive.Day2_Visitors.',
                        'ArchiveDialogs.Day3.', 'ArchiveDialogs.NewArchive.Day3_',
                        'ArchiveDialogs.Day4.', 'ArchiveDialogs.NewArchive.Day4_',
-                       'ArchiveDialogs.Day5.', 'ArchiveDialogs.NewArchive.Day5_')):
+                       'ArchiveDialogs.Day5.', 'ArchiveDialogs.NewArchive.Day5_',
+                       'ArchiveDialogs.Day6.', 'ArchiveDialogs.NewArchive.Day6_')):
         if key.startswith('ArchiveDialogs.Day5.Day5_Q1_BridesResearch.Q_T.'):
             require(key not in delta, 'Modified archive test node: ' + key)
             return
@@ -163,11 +164,12 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         require(key not in delta and value.strip(), 'Duplicate or empty: ' + key)
         delta[key] = value
     if table == 'English_Dialogs':
-        # Same speakers and IDs in two archive branches; the only source
-        # difference is a spelling variant in one of the 383 pairs.
+        # Parallel archive branches share speaker and line IDs. Check both
+        # sets for omissions below; flag one-sided edits here before merging.
         for key, text in delta.items():
-            if key.startswith('ArchiveDialogs.Day5.Day5_Visitors.'):
-                other = key.replace('.Day5.', '.NewArchive.', 1)
+            if key.startswith(('ArchiveDialogs.Day5.Day5_Visitors.',
+                               'ArchiveDialogs.Day6.Day6_Visitors.')):
+                other = 'ArchiveDialogs.NewArchive.' + key.split('.', 2)[2]
                 if other in delta:
                     require(text == delta[other], 'Inconsistent visitor dialogue: ' + key)
     subtitle_keys = set()
