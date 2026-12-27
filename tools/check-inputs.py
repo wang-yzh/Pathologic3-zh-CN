@@ -140,6 +140,33 @@ def check_conversation(actions):
     return len(expected)
 
 
+def check_saves(actions, interactions):
+    # Profile deletion and single-save deletion are different commands.
+    rows = {
+        'UI/ProfileStart': ('space', 'buttonSouth'),
+        'UI/ProfileDelete': ('delete', 'buttonNorth'),
+        'UI/ConfirmDialog': ('space', 'buttonWest'),
+        'UI/Cancel': ('escape', 'buttonEast'),
+        'UI/RemoveSave': ('', 'buttonNorth'),
+        'UI/SelectSaveHint': ('<Mouse>/leftButton',),
+        'UI/Submit': ('enter', 'buttonSouth'),
+        'Photomode/Cells': ('c', 'buttonNorth'),
+        'Photomode/PrintScreen': ('p', 'buttonWest'),
+        'Photomode/BigPrintScreen': ('b', 'select', 'touchpadButton'),
+        'Photomode/HideUI': ('h', 'rightStickPress'),
+        'Photomode/Save': ('f5',),
+        'Photomode/Load': ('f8',),
+        'Photomode/Reset': ('f2',),
+    }
+    for key, (desktop, *buttons) in rows.items():
+        expected = {'<Gamepad>/' + b: 'Press(behavior=1)' if b == 'buttonSouth' else '' for b in buttons}
+        if desktop:
+            expected[desktop if desktop.startswith('<') else '<Keyboard>/' + desktop] = ''
+        if actions.get(key) != set(expected) or any(interactions.get((key, k)) != v for k, v in expected.items()):
+            raise ValueError('Profile, save or photo binding mismatch: ' + key)
+    return len(rows)
+
+
 def check_bags(actions, interactions):
     # The world and the exchange panel use different actions on the same keys.
     rows = {
@@ -350,8 +377,19 @@ def audit_ui(res, fonts, patched, ids, labels):
     counts = Counter()
     tooltip_targets = set()
     tooltip_buttons = set()
+    photo_bars = set()
+    photo_buttons = set()
+    photo_names = ('Cells', 'PrintScreen', 'BigPrintScreen', 'HideUI', 'Save', 'Load', 'Reset')
     for pid in range(229307, 260099):
         buf = asset(pid)
+        if pointer(buf, 16) == (1, 9329):
+            photo_bars.add(pointer(buf, 0))
+            for index, suffix in enumerate(photo_names):
+                file_id, target = pointer(buf, 32 + 12 * index)
+                button = asset(target, file_id)
+                require(file_id == 0 and pointer(button, 16) == (1, 7868) and string(button, 36)[0] == ''
+                        and action(button, 40) == 'Photomode/' + suffix, 'Photo button mismatch: ' + suffix)
+                photo_buttons.add(target)
         if pointer(buf, 16) == (1, 6220):
             tooltip_targets.add(pointer(buf, 32))
         if pointer(buf, 16) != (1, 7868):
@@ -373,6 +411,16 @@ def audit_ui(res, fonts, patched, ids, labels):
         else:
             label('UI.Menu.BottomButtons.' + name.split('/')[-1])
             counts['derived'] += 1
+    require(len(photo_bars) == 7 and len(photo_buttons) == 49, 'Unexpected photo control count')
+    print('Photo bars: 7, buttons: 49 (included in context buttons)')
+    require(action(asset(232178), 64) == 'UI/ConfirmDialog', 'Profile confirmation mismatch')
+    for offset, suffix in [(100, 'ProfileStart'), (112, 'ProfileDelete')]:
+        file_id, target = pointer(asset(232178), offset)
+        require(action(asset(target, file_id), 40) == 'UI/' + suffix, 'Profile button mismatch: ' + suffix)
+    for pid, suffix in [(241787, 'RemoveSave'), (242449, 'Submit'), (252083, 'SelectSaveHint')]:
+        require(action(asset(pid), 68) == 'UI/' + suffix, 'Save button mismatch: ' + suffix)
+    require(pointer(asset(241787), 108) == (0, 240073) and b'OnDeleteClick' in asset(241787),
+            'Unexpected save deletion handler')
     require(tooltip_buttons == tooltip_targets and len(tooltip_targets) == 5,
             'Tooltip control mismatch')
     require(pointer(asset(244088), 56) == (0, 240872) and pointer(asset(257988), 104) == (0, 257583),
@@ -383,6 +431,21 @@ def audit_ui(res, fonts, patched, ids, labels):
     print('Context buttons: 46 explicit, 155 by action, 7 toggles; Chianti fallback:',
           'Noto Sans SC' if patched else 'original (not patched)')
     require(len(used) == 98, 'Unexpected number of distinct controls and button labels')
+    for pid, suffix, font in [(238889, 'DeleteButton', 931), (247411, 'NotDeleteButton', 931),
+                              (248157, 'DeleteDescription', 930), (255224, 'DeleteProfile', 937)]:
+        key = 'UI.Menu.Profiles.' + suffix
+        buf = asset(pid)
+        text, end = string(buf, 32)
+        file_id, target = pointer(buf, end + 16)
+        tmp = asset(target, file_id)
+        _, end = string(tmp, 88)
+        require(text == '{' + key + '}' and pointer(tmp, 16) == (1, 9709)
+                and pointer(tmp, end + 4) == (3, font), 'Profile dialog mismatch: ' + key)
+        if patched:
+            offset = {930: 460, 931: 456, 937: 536}[font]
+            require(pointer(asset(font, 3), offset) == (0, 934), 'Profile dialog font fallback mismatch')
+        label(key)
+    require(len(used) == 102, 'Unexpected profile dialog coverage')
     return used
 
 
@@ -400,6 +463,7 @@ def main():
     actions = mapping.read()
     if args.ui:
         check_ui(args.game / 'Pathologic3_Data', mapping.ids, labels, header)
+    print('Profile, save and photo actions checked:', check_saves(actions, mapping.interactions))
     check_casebook(actions, mapping.interactions)
     print('Inventory and barter bindings checked:', check_bags(actions, mapping.interactions))
     print('Settings and thought bindings checked:', check_settings(actions))

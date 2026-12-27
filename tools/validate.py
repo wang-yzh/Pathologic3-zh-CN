@@ -424,7 +424,10 @@ def check_action_labels(delta):
         'CraftUseRecipes': 'CraftWindow.Buttons.UseRecipe',
         'EuthanasiaInject': 'Euthanasia.Titles.Button',
         'HideUI': 'ControlsInfo.HideUI',
-        'Load': 'Menu.LoadGame.Load',
+        # These three action names come from the photo bar, not game saves.
+        'Load': 'Photomode.Save.Load',
+        'Save': 'Photomode.Save.Save',
+        'Reset': 'Photomode.Save.Reset',
         'StartCraft': 'CraftWindow.Buttons.Making',
         'StartMicroscope': 'Microscope.ResearchButton',
         'TabletAllDays': 'Tablet.Titles.AllPatientsTab',
@@ -618,6 +621,75 @@ def check_place_names(lines, delta):
         else:
             require(other.setdefault(title, delta[key]) == delta[key], 'Marker title mismatch: ' + key)
     print('Marker titles:', len(markers), 'including', matched, 'matched to map locations')
+
+def check_profiles(labels):
+    expected = {
+        'UI.Menu.BottomButtons.ProfileStart': '进入玩家档案',
+        'UI.Menu.Profiles.DeleteButton': '<InputActions/UI/ConfirmDialog> 确认删除',
+        'UI.Menu.Profiles.NotDeleteButton': '<InputActions/UI/Cancel> 取消',
+        'UI.Menu.LoadGame.Load': '读取存档',
+        'UI.Menu.LoadGame.Delete': '删除此存档',
+        'UI.Photomode.Save.Load': '读取拍照预设',
+        'UI.Photomode.Save.Save': '保存拍照预设',
+        'UI.Photomode.Save.Reset': '重置拍照预设',
+        'UI.Photomode.Camera.LoadCameraPosition': '读取机位',
+        'UI.Photomode.Camera.SaveCameraPosition': '保存机位',
+        'UI.Photomode.Camera.ResetCameraPosition': '重置机位',
+        'UI.Photomode.Lights.CameraToLight': '将相机移至光源',
+        'UI.Photomode.Lights.LightToCamera': '将光源移至相机',
+    }
+    for key, value in expected.items():
+        require(labels[key] == value, 'Save or photo action mismatch: ' + key)
+    key = 'UI.Menu.Profiles.DeleteDescription'
+    require(all(x in labels[key] for x in ('玩家档案', '全部存档', '无法恢复')), 'Profile warning mismatch: ' + key)
+    for level, title in [('Easy', '兵（简单）'), ('Normal', '棋子（标准）'), ('Hard', '王后（困难）')]:
+        key = 'UI.DifficultyWindow.Difficulty.' + level
+        require(labels[key] == title, 'Difficulty mismatch: ' + key)
+    for suffix, term in [('EasyDescription.Three', '躁狂不会造成伤害'), ('EasyDescription.Five', '只有自尽'),
+                         ('NormalDescription.Two', '部分保留'), ('NormalDescription.Three', '躁狂会损害健康'),
+                         ('HardDescription.TwoTwo', '很难奔跑'), ('HardDescription.Four', '汞齐容器极易破碎')]:
+        key = 'UI.DifficultyWindow.Difficulty' + suffix
+        require(term in labels[key], 'Difficulty effect mismatch: ' + key)
+    key = 'Notifications.Tutorial.Notification_AmalgamUsage.Description'
+    require('死后读取存档' in labels[key], 'Death cost mismatch: ' + key)
+
+
+def check_clock_dialogue(labels):
+    tutorial = 'Dialogs2.Days.Day0.Day0_Q0_TimeManagementTutorial.Day0_Q0_Shadows_TimeManagementTutorial.'
+    for intro, tail in [('14249', '44032'), ('34083', '44032'), ('55479', '20628'), ('62010', '56546')]:
+        key = tutorial + intro
+        require(labels[key].endswith(r'\n\n' + labels[tutorial + tail]), 'Amalgam echo mismatch: ' + key)
+    clock = 'Dialogs2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_Shadows_TimeTravel.'
+    for number, term in [('13089', '镜花水月'), ('19861', '镜子打碎'), ('21212', '光室'),
+                         ('25805', '换一天过'), ('51488', '换一天过')]:
+        key = clock + number
+        require(term in labels[key], 'Clock dialogue mismatch: ' + key)
+    for number in ('25368', '26962', '62375', '6289'):
+        key = clock + number
+        require(labels[key].endswith('您是那具倒在地上、血流不止的躯体？还是说，您仍在静水居，凝视着一座钟？'),
+                'Clock echo mismatch: ' + key)
+    for number in ('49072', '57499'):
+        key = 'Dialogs2.Shadows.Shadows_OneLastWarning.' + number
+        require(all(t in labels[key] for t in ('最后的机会', '死时没有汞齐', '记忆', '抹去')),
+                'Last warning mismatch: ' + key)
+
+
+def check_player_takes(lines):
+    groups = {}
+    count = 0
+    for key, text in lines.items():
+        match = re.fullmatch(r'Voiceover\.Russian\.Player\.Mind_Reactions\.(.+)\.RU_Bakalavr_(\d+)-(\d+)\.Name', key)
+        if not match:
+            continue
+        section, number, take = match.groups()
+        # 180-2 contains the line from 181, not the question in 180-1 and 180-3.
+        if (section, number, take) == ('Shabnak_Stun', '180', '2'):
+            number = '181'
+        require(groups.setdefault((section, number), text) == text, 'Player take mismatch: ' + key)
+        count += 1
+    require((count, len(groups)) == (532, 176), 'Unexpected Russian player reactions')
+    print('Russian player reactions:', count, 'takes in', len(groups), 'groups')
+
 
 def check_barter(labels):
     # Entering barter and completing a trade use different actions. Discard
@@ -974,6 +1046,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                     require(text == delta[other], 'Inconsistent tavern dialogue: ' + key)
     n_cues = n_parts = 0
     subtitle_keys = set()
+    player_lines = {}
     speakers = {}
     monologues = []
     inspector = {}
@@ -1023,6 +1096,8 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
                     inspector[key] = zh
                 if '.Theater.' in key:
                     speaker_count += check_speakers(key, value, zh, speakers)
+                if key.startswith('Voiceover.Russian.Player.Mind_Reactions.'):
+                    player_lines[key] = zh
                 check_grief_voice(key, zh)
                 timed, bounded = check_readability(key, zh)
                 n_cues += timed
@@ -1035,6 +1110,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     if table == 'English_Subtitles':
         check_inspector(inspector)
         check_monologues(monologues)
+        check_player_takes(player_lines)
         require((speaker_count, len(speakers)) == (195, 38), 'Unexpected theatre labels')
         print('Theatre speaker labels:', speaker_count, 'distinct:', len(speakers))
         require((n_cues, n_parts) == (494, 129), 'Unexpected timed subtitle count')
@@ -1059,6 +1135,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_decrees(base_labels)
         check_inventory(base_labels)
         check_barter(base_labels)
+        check_profiles(base_labels)
         check_samples(base_labels)
         check_recipe_effects(base_labels)
         check_lookup_labels(base_labels)
@@ -1068,6 +1145,7 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     if table == 'English_Dialogs':
         check_observer_echoes(dialogue_labels)
         check_trade_dialogue(dialogue_labels)
+        check_clock_dialogue(dialogue_labels)
         require(len(rows) == 49704, 'Unexpected translated dialogue count')
         print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))

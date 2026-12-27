@@ -9,7 +9,7 @@ import mmap
 import re
 import struct
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -132,6 +132,33 @@ def density(text, duration):
     return width / (duration - start) if duration > start else float('inf')
 
 
+def player_durations(language, translations, clips):
+    # No lip annotation: require a unique name in both the language's
+    # subtitle table and its bank. Do not infer matches from numeric IDs.
+    prefix = 'Voiceover.' + language + '.'
+    keys = [k for k in translations if k.startswith(prefix)]
+    suffixes = Counter()
+    for key in keys:
+        parts = key.casefold().split('.')
+        for i in range(2, len(parts) - 1):
+            suffixes['.'.join(parts[i:])] += 1
+    durations = {}
+    for key in keys:
+        if not key.startswith(prefix + 'Player.'):
+            continue
+        path = key[len(prefix + 'Player.'):]
+        if re.fullmatch(r'Suicide\.[A-Za-z0-9_-]+(?:\.\d+)*\.Name', path):
+            name = path[len('Suicide.'):-5].casefold()
+        elif re.fullmatch(r'Mind_Reactions\.(?:[^.]+\.)+[A-Za-z0-9_-]+\.Name', path):
+            name = path.split('.')[-2].casefold()
+        else:
+            raise ValueError('Unexpected player path: ' + key)
+        if suffixes[name + '.name'] != 1 or name not in clips:
+            raise ValueError('Missing or ambiguous player clip: ' + key)
+        durations[key] = clips[name]
+    return durations
+
+
 def check(data, translations):
     paths = annotations(data)
     over = []
@@ -154,6 +181,14 @@ def check(data, translations):
         if (matched, len(names)) != expected:
             raise ValueError('Unexpected match count for ' + language)
         print(language, 'matched keys:', matched, 'distinct clips:', len(names))
+        player = player_durations(language, translations, clips)
+        if len(player) != {'English': 183, 'Russian': 534}[language]:
+            raise ValueError('Unexpected player count for ' + language)
+        print(language, 'player keys (unique name only, no lip annotation):', len(player))
+        for key, duration in player.items():
+            speed = density(translations[key], duration)
+            if speed > 8 + 1e-6:
+                over.append((key, speed))
     for key, speed in over:
         print(f'{speed:.2f} units/s: {key}')
     print('Over 8 units/s:', len(over), '(estimate only; not runtime timing)')

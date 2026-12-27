@@ -33,6 +33,19 @@ class VoiceSpeedTests(unittest.TestCase):
         self.assertIsNone(speed.match(key, {key.casefold(): ('123.1', 451)}, clips))
         self.assertIsNone(speed.match(key, {}, clips))
 
+    def test_player_takes(self):
+        dotted = 'Voiceover.Russian.Player.Suicide.Suicide_1.1.Name'
+        mind = 'Voiceover.Russian.Player.Mind_Reactions.Scene.RU_003-2.Name'
+        clips = {'1': 6, 'suicide_1.1': 1.2, 'ru_003-2': .8}
+        keys = [mind, dotted, mind.replace('Russian', 'English')]
+        self.assertEqual(speed.player_durations('Russian', keys, clips), {mind: .8, dotted: 1.2})
+        with self.assertRaises(ValueError):
+            speed.player_durations('Russian', [dotted], {'1': 6, 'suicide_1': 2})
+        with self.assertRaises(ValueError):
+            speed.player_durations('Russian', keys + ['Voiceover.Russian.Characters.X.ru_003-2.Name'], clips)
+        with self.assertRaises(ValueError):
+            speed.player_durations('Russian', [mind.replace('Mind_Reactions', 'Other')], clips)
+
     def test_reject_unknown_file_without_changing_it(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / 'globalgamemanagers'

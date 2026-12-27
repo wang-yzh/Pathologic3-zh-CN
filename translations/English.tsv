@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	db791847f1c990dfbd22d92be471363a62a3ec1ca4459d28cb76ee2d06d0d9cf
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	ca7cea0094922595dd6ca9f6f701c6f8bf9a9268fa331d90363246d171a943f3
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -2379,13 +2379,13 @@ Minds2.Days.Day5.Day5_Q3_TownDeath.Day5_Q3_MM_MariaWaiting.Description	西蒙的
 Minds2.Days.Day5.Day5_Q3_TownDeath.Day5_Q3_MM_MariaWaiting.Name	古怪的征兆
 Minds2.Days.Day5.Day5_Q3_TownDeath.Day5_Q3_MM_Site.Description	玛丽亚断言小镇明天就会灭亡。我想她说得对。
 Minds2.Days.Day5.Day5_Q3_TownDeath.Day5_Q3_MM_Site.Name	看见末日的双眼
-Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_1_MM_DeadEnd.Description	很清楚了。大势已去。我救不了小镇。救不了塔纳提卡。找不到西蒙。只剩一条出路……
+Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_1_MM_DeadEnd.Description	再明白不过了。大势已去。我救不了小镇，救不了塔纳提卡，也找不到西蒙。只剩一条出路……
 Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_1_MM_DeadEnd.Name	死胡同
-Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_1_MM_TheWay.Description	要是当初我能换个做法……\n\n……那我又会变成什么样的人？
+Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_1_MM_TheWay.Description	要是当时我换个做法就好了……\n\n……可那样一来，我又会变成什么人？
 Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_1_MM_TheWay.Name	另一条路
-Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_2_MM_Clock.Description	我得找一座机械钟，让时间重新走动。听着很容易。就跟我在这镇上做过的每一件事一样容易。
-Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_2_MM_Clock.Name	过去给未来投下阴影
-Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_2_MM_Past.Description	“现在，督察，咱们往回退几步。事情的经过跟您记录的完全不同……”
+Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_2_MM_Clock.Description	得找一座机械钟，让时间重新走起来。听着倒容易。跟我在这镇上办过的每一件事一样容易。
+Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_2_MM_Clock.Name	过去的影子落在未来
+Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_2_MM_Past.Description	“督察，现在让我们往回退几步。事情的经过，跟您记下来的可完全不同……”
 Minds2.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_2_MM_Past.Name	从头再来
 Minds2.Days.Day5.Day5_Q5_Stillwater.Day5_Q5_MM_IForgot.Description	几天前我答应了尤利娅·柳里切娃一件事，后来却食言了。我可以做得更好。
 Minds2.Days.Day5.Day5_Q5_Stillwater.Day5_Q5_MM_IForgot.Name	辜负期望
@@ -4125,11 +4125,11 @@ Notifications.Tutorial.Matches.Notification_LightAFire.Description	按 <InputAct
 Notifications.Tutorial.Matches.Notification_PlaceTheMatch.Description	要生火，得把火柴放在手边。按 <InputActions/UI/Inventory> 打开背包，把火柴移到衣袋（快捷栏）里。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Description	按 <InputActions/UI/Mind> 查看思维导图。
 Notifications.Tutorial.MindMap.Notification_OpenMMWindow.Name	按 <InputActions/UI/Mind> 查看思维导图。
-Notifications.Tutorial.Notification_AmalgamMeter.Description	要回忆过去，就得消耗汞齐。
+Notifications.Tutorial.Notification_AmalgamMeter.Description	想回到记忆中的某一天，就得消耗汞齐。
 Notifications.Tutorial.Notification_AmalgamMeter.Name	汞齐
-Notifications.Tutorial.Notification_AmalgamSources.Description	打碎镜子就能得到汞齐……另外还有一两种办法。
+Notifications.Tutorial.Notification_AmalgamSources.Description	打碎镜子可以取得汞齐……当然，还有一两种别的办法。
 Notifications.Tutorial.Notification_AmalgamSources.Name	汞齐
-Notifications.Tutorial.Notification_AmalgamUsage.Description	回到学士的过去要消耗汞齐，回到玩家自己的过去也一样。就连读取存档，也得用汞齐来换。
+Notifications.Tutorial.Notification_AmalgamUsage.Description	回到学士的过去要消耗汞齐，回到玩家自己的过去也一样。死亡是有代价的：要在死后读取存档重来，得有汞齐。
 Notifications.Tutorial.Notification_AmalgamUsage.Name	汞齐
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Description	有些物件能派上用场。按住 <InputActions/Weapon/Tags> 进入专注模式，就能轻易发现它们。
 Notifications.Tutorial.Notification_BachelorSenseTutorial.Name	凝神细看
@@ -4243,8 +4243,8 @@ Notifications.Tutorial.Notification_OpenTablet.Description	按 <InputActions/UI/
 Notifications.Tutorial.Notification_OpenTablet.Name	按 <InputActions/UI/Tablet> 查看病历簿。
 Notifications.Tutorial.Notification_PanicLootTutorial.Description	他们也怕死。投降的敌人不再构成威胁，甚至会任你拿走随身物品。
 Notifications.Tutorial.Notification_PanicLootTutorial.Name	人之常情
-Notifications.Tutorial.Notification_Permadeath.Description	要是我死时一点汞齐都不剩，那可就真死了，再也回不来。我得随时留些汞齐在手里。
-Notifications.Tutorial.Notification_Permadeath.Name	不容有失
+Notifications.Tutorial.Notification_Permadeath.Description	要是死时连一滴汞齐都没剩，我可就再也回不来了。无论如何，都得给自己留点汞齐。
+Notifications.Tutorial.Notification_Permadeath.Name	最后的机会
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Description	淡漠会不断加深，人也会越来越无动于衷。要想走快些，就得提高躁狂，抵消淡漠。
 Notifications.Tutorial.Notification_PlayerMetabolismTutorial.Name	躁狂与淡漠
 Notifications.Tutorial.Notification_ProbeComplete.Description	样本到手，赶紧回静水居！用那台长嘴蒸馏器就能制备弹药。没时间再用分析仪了。
@@ -5132,7 +5132,7 @@ Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Des
 Prologue.Notifications.Tutorial.Notification_TabletSymptomsTutorial_Prologue.Name	作出诊断
 Prologue.Notifications.Tutorial.Notification_TabletTutorial_Prologue.Description	先勾选疑似症状，再从诊断列表中选择病名。留神，有些症状可能是假象！
 Prologue.Notifications.Tutorial.Notification_TabletTutorial_Prologue.Name	病历簿
-Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Description	讲故事要花时间。时间化作了汞齐。每当我试着回忆另一天，就会消耗汞齐。
+Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Description	讲故事需要时间。时间在这里化作汞齐。每当我试着回忆另一天，就要耗去一些。
 Prologue.Notifications.Tutorial.Notification_TimetravelAmalgamTutorial_Prologue.Name	另一天
 Prologue.Notifications.Tutorial.Notification_TimetravelChooseTutorial_Prologue.Description	新的一天带来新的记忆。选一天，看看我还记得什么。
 Prologue.Notifications.Tutorial.Notification_TimetravelChooseTutorial_Prologue.Name	另一天
@@ -5552,7 +5552,7 @@ QuestMarkers.Days.Day5.Day5_Q1_RubinDeath.Day5_Q1_Warehouses.Description	知道�
 QuestMarkers.Days.Day5.Day5_Q1_RubinDeath.Day5_Q1_Warehouses.Name	仓库区
 QuestMarkers.Days.Day5.Day5_Q3_TownDeath.Day5_Q3_Isidom.Description	玛丽亚·凯娜和她的随从正在调查后胯区这座阴森的宅子。
 QuestMarkers.Days.Day5.Day5_Q3_TownDeath.Day5_Q3_Isidom.Name	伊西多尔的家
-QuestMarkers.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_Stillwater.Description	我暂时的栖身之处。这里那座钟，我早就觉得古怪。
+QuestMarkers.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_Stillwater.Description	我暂住在静水居。早先我就觉得，那里的钟有点古怪。
 QuestMarkers.Days.Day5.Day5_Q5.1_TimeTravelTutorial.Day5_Q5.1_Stillwater.Name	静水居
 QuestMarkers.Days.Day5.Day5_Q6.1_GodsFoolPatient.Day5_Q6.1_Hospital_GodsFool.Description	冒名女本可以治好一个病人，却没治好。那我就能给他下诊断了。
 QuestMarkers.Days.Day5.Day5_Q6.1_GodsFoolPatient.Day5_Q6.1_Hospital_GodsFool.Name	医院
@@ -6180,15 +6180,15 @@ UI.Building.Theater	剧院
 UI.Building.Victor	熔炉：维克托的住所
 UI.Building.Young_Vlad	空屋
 UI.CauseOfDeath.Apathy	再无坚持的理由
-UI.CauseOfDeath.Army	士兵把你锁进一节废弃车厢，没给你留下食物和水。余下的日子里，你一点点走向死亡。
-UI.CauseOfDeath.Bandit	人们已经丧失理智
+UI.CauseOfDeath.Army	士兵把你锁进一节废弃车厢，没留下水，也没留下食物。小镇余下的日子，你都在慢慢等死。
+UI.CauseOfDeath.Bandit	人都成了野兽
 UI.CauseOfDeath.Creeper	将死之人的拥抱
 UI.CauseOfDeath.Ghost	暗影的触碰
 UI.CauseOfDeath.None	唯有时间
 UI.CauseOfDeath.Other	唯有时间
-UI.CauseOfDeath.Psychosis	再也撑不住了
+UI.CauseOfDeath.Psychosis	再也撑不下去了
 UI.CauseOfDeath.Shabnak	沙布纳克并不存在
-UI.CauseOfDeath.Trap	吸入死亡的孢子，窒息而亡
+UI.CauseOfDeath.Trap	吸入死亡的孢子，窒息而死
 UI.CharacterWindow.Categories.Category2	王后
 UI.CharacterWindow.Categories.Category3	棋子
 UI.CharacterWindow.Categories.Category4	待升变的兵
@@ -6576,7 +6576,7 @@ UI.ControlsInfo.PrototypeProjectile	原型机：射弹模式
 UI.ControlsInfo.Prototype	取出／收起原型机
 UI.ControlsInfo.Quickslots	快捷栏
 UI.ControlsInfo.Reload	重新装填
-UI.ControlsInfo.RemoveSave	删除存档
+UI.ControlsInfo.RemoveSave	删除此存档
 UI.ControlsInfo.SamplesGather	采样
 UI.ControlsInfo.SamplesLeft	上一个样本
 UI.ControlsInfo.SamplesRight	下一个样本
@@ -6795,26 +6795,26 @@ UI.DemoWindow.Labels.ReleaseDate	2026 年 1 月 9 日
 UI.DemoWindow.Labels.WishlistEnd	感谢你陪学士走过这段路。\n这只是开始。
 UI.DemoWindow.Labels.Wishlist	感谢你陪学士走过这段路。\n故事还没结束。
 UI.DemoWindow.Labels.WorkInProgress	界面仍在开发中，不代表最终品质。
-UI.DifficultyWindow.Difficulty.Easy	兵
-UI.DifficultyWindow.Difficulty.Hard	王后
-UI.DifficultyWindow.Difficulty.Normal	棋子
-UI.DifficultyWindow.DifficultyEasyDescription.Five	<b>在不同日子间穿行很容易。</b>只有自尽才会使汞齐容器开裂。汞齐消耗较少，足够用到故事结束。
-UI.DifficultyWindow.DifficultyEasyDescription.Four	<b>外面的世界相对安全。</b>左轮手枪足以震慑歹徒。疫区的危险不难应付。沙布纳克追得很慢。
-UI.DifficultyWindow.DifficultyEasyDescription.One	<b>挑战极少。</b>故事如小说般徐徐展开。
-UI.DifficultyWindow.DifficultyEasyDescription.Three	<b>心绪平稳。</b>淡漠增长较慢，躁狂也不会造成伤害。
-UI.DifficultyWindow.DifficultyEasyDescription.Two	<b>管理小镇较为轻松。</b>传染程度和动乱概率较低，解锁新的一天更容易。控制疫情、平息动乱的成果会延续到次日。
-UI.DifficultyWindow.DifficultyHardDescription.Four	<b>跨越时间须慎重选择。</b>汞齐容器极易破碎，汞齐消耗也快。你很可能被困在某一天，再也无法脱身。
-UI.DifficultyWindow.DifficultyHardDescription.One	<b>挑战严酷。</b>极端精神状态十分危险。你越想拯救小镇，它反抗得越激烈。
-UI.DifficultyWindow.DifficultyHardDescription.Three	<b>外面的世界危机四伏。</b>歹徒肆无忌惮，沙布纳克更是致命。
-UI.DifficultyWindow.DifficultyHardDescription.TwoTwo	<b>心神濒临崩溃。</b>淡漠增长极快。躁狂让你难以奔跑，消耗品的效果减弱，心脏也随时可能停跳。
-UI.DifficultyWindow.DifficultyHardDescription.Two	<b>管理小镇困难重重。</b>你必须研制疫苗、清除疫源、慎选法令，做出艰难的抉择。
+UI.DifficultyWindow.Difficulty.Easy	兵（简单）
+UI.DifficultyWindow.Difficulty.Hard	王后（困难）
+UI.DifficultyWindow.Difficulty.Normal	棋子（标准）
+UI.DifficultyWindow.DifficultyEasyDescription.Five	<b>跨日穿行很容易。</b>只有自尽才会使汞齐容器开裂。汞齐消耗少，足够用到故事结束。
+UI.DifficultyWindow.DifficultyEasyDescription.Four	<b>外出相对安全。</b>歹徒很怕左轮手枪。疫区的危险不难应付，沙布纳克也追得很慢。
+UI.DifficultyWindow.DifficultyEasyDescription.One	<b>挑战很少。</b>你可以像读小说一样，静看故事展开。
+UI.DifficultyWindow.DifficultyEasyDescription.Three	<b>心境平稳。</b>淡漠增长较慢，躁狂不会造成伤害。
+UI.DifficultyWindow.DifficultyEasyDescription.Two	<b>治理小镇比较轻松。</b>疫情较轻，动乱也较少发生，更容易解锁新的一天。控制疫情、平息动乱的成果会保留到次日。
+UI.DifficultyWindow.DifficultyHardDescription.Four	<b>跨日穿行须三思。</b>汞齐容器极易破碎，汞齐消耗也快。你很可能被困在某一天，再也无法脱身。
+UI.DifficultyWindow.DifficultyHardDescription.One	<b>挑战严酷。</b>极端心境十分危险。你越想拯救小镇，小镇就越是反抗。
+UI.DifficultyWindow.DifficultyHardDescription.Three	<b>外出危机四伏。</b>歹徒肆无忌惮，沙布纳克更是致命。
+UI.DifficultyWindow.DifficultyHardDescription.TwoTwo	<b>心神濒临崩溃。</b>淡漠增长极快。陷入躁狂时，你很难奔跑，消耗品的效果也会减弱，心脏随时可能停跳。
+UI.DifficultyWindow.DifficultyHardDescription.Two	<b>治理小镇困难重重。</b>你必须研制疫苗、清除疫源、慎选法令，还得做出艰难的抉择。
 UI.DifficultyWindow.DifficultyMenuItems.CreateProfile	<InputActions/UI/ConfirmDialog> 创建玩家档案
 UI.DifficultyWindow.DifficultyMenuItems.GameProfile	玩家档案
-UI.DifficultyWindow.DifficultyNormalDescription.Five	<b>在不同日子间穿行要付出代价。</b>只有在最绝望的境地，汞齐容器才会受损。
-UI.DifficultyWindow.DifficultyNormalDescription.Four	<b>外面的世界险象环生。</b>左轮手枪可以震慑歹徒。疫区的危险会造成严重伤害。沙布纳克不容小觑。
-UI.DifficultyWindow.DifficultyNormalDescription.One	<b>标准挑战。</b>小镇的处境和学士的精神状态都需要时刻留意，但还不必采取非常手段。
-UI.DifficultyWindow.DifficultyNormalDescription.Three	<b>心绪不宁。</b>淡漠持续增长，躁狂则会损害身体。
-UI.DifficultyWindow.DifficultyNormalDescription.Two	<b>管理小镇需要时刻留心。</b>传染程度和动乱概率适中。控制疫情或平息动乱的部分成果会延续到次日。
+UI.DifficultyWindow.DifficultyNormalDescription.Five	<b>跨日穿行要付出代价。</b>只有在最绝望的关头，汞齐容器才会受损。
+UI.DifficultyWindow.DifficultyNormalDescription.Four	<b>外出有危险。</b>左轮手枪能震慑歹徒。疫区里的危险足以让你身受重伤，沙布纳克也不容小觑。
+UI.DifficultyWindow.DifficultyNormalDescription.One	<b>标准挑战。</b>你需要随时留意镇上的局势和学士的心境，但不必采取非常手段。
+UI.DifficultyWindow.DifficultyNormalDescription.Three	<b>心境不稳。</b>淡漠持续增长，躁狂会损害健康。
+UI.DifficultyWindow.DifficultyNormalDescription.Two	<b>治理小镇需要时刻留心。</b>疫情和动乱风险适中。控制疫情、平息动乱的成果只能部分保留到次日。
 UI.DlcTitle.PolyhedralRoom	多面体之室 DLC
 UI.DlcTitle.SupporterPack	支持者礼包 DLC
 UI.EndDay.NotAvailableEndDay	当天结束时\n无法使用
@@ -6980,9 +6980,9 @@ UI.MapWindow.Tooltips.TimeTravel	路上耗时：<time_hours> 小时 <time_minute
 UI.MapWindow.Tooltips.Traveling	正在赶路
 UI.Menu.BottomButtons.Analyser	检验
 UI.Menu.BottomButtons.Apply	应用
-UI.Menu.BottomButtons.BigPrintScreen	高清截图
+UI.Menu.BottomButtons.BigPrintScreen	高清截图（2 倍）
 UI.Menu.BottomButtons.Cancel	返回
-UI.Menu.BottomButtons.Cells	显示网格
+UI.Menu.BottomButtons.Cells	切换网格
 UI.Menu.BottomButtons.ChargeSprayWeapon	装填
 UI.Menu.BottomButtons.CloseTutorial	继续
 UI.Menu.BottomButtons.ContextMenu	物品菜单
@@ -6993,15 +6993,15 @@ UI.Menu.BottomButtons.DiagnosisDescription	疾病详情
 UI.Menu.BottomButtons.EuthanasiaInject	注射
 UI.Menu.BottomButtons.HideUI	隐藏界面
 UI.Menu.BottomButtons.LeavePatient	放弃病人
-UI.Menu.BottomButtons.Load	读取存档
+UI.Menu.BottomButtons.Load	读取拍照预设
 UI.Menu.BottomButtons.OpenStaffCommands	更换法令
 UI.Menu.BottomButtons.PrintScreen	截图
 UI.Menu.BottomButtons.ProfileDelete	删除玩家档案
-UI.Menu.BottomButtons.ProfileStart	开始游戏
+UI.Menu.BottomButtons.ProfileStart	进入玩家档案
 UI.Menu.BottomButtons.ReadNote	阅读笔记
 UI.Menu.BottomButtons.RemoveStaffCommand	撤销法令
-UI.Menu.BottomButtons.Reset	重置
-UI.Menu.BottomButtons.Save	保存
+UI.Menu.BottomButtons.Reset	重置拍照预设
+UI.Menu.BottomButtons.Save	保存拍照预设
 UI.Menu.BottomButtons.StartCraft	配制药物
 UI.Menu.BottomButtons.StartMicroscope	检验
 UI.Menu.BottomButtons.Submit	确认
@@ -7019,12 +7019,12 @@ UI.Menu.Buttons.Apply	应用
 UI.Menu.Buttons.Back	返回
 UI.Menu.Buttons.Cancel	取消
 UI.Menu.LoadGame.Cancel	取消
-UI.Menu.LoadGame.Delete	删除存档
+UI.Menu.LoadGame.Delete	删除此存档
 UI.Menu.LoadGame.Header	读取存档
-UI.Menu.LoadGame.LastSaveDateTimeFormat	上次保存：<day>.<month>.<year>，<hour>:<minute>
+UI.Menu.LoadGame.LastSaveDateTimeFormat	上次保存：<day>/<month>/<year> <hour>:<minute>
 UI.Menu.LoadGame.Load	读取存档
-UI.Menu.LoadGame.SaveDateTimeFormat	<day>.<month>.<year>，<hour>:<minute>
-UI.Menu.LoadGame.SaveNameFormat	第 <day> 天，<hours>:<minutes>，<building>
+UI.Menu.LoadGame.SaveDateTimeFormat	<day>/<month>/<year> <hour>:<minute>
+UI.Menu.LoadGame.SaveNameFormat	第<day>天 <hours>:<minutes>　<building>
 UI.Menu.Main.ContinueGame	继续游戏
 UI.Menu.Main.Credits	制作人员
 UI.Menu.Main.CustomGame	自定义游戏
@@ -7039,18 +7039,18 @@ UI.Menu.Main.Settings	设置
 UI.Menu.Pause.Back	返回游戏
 UI.Menu.Pause.Exit	退出游戏
 UI.Menu.Pause.Load	读取存档
-UI.Menu.Pause.MainMenu	主菜单
+UI.Menu.Pause.MainMenu	返回主菜单
 UI.Menu.Pause.Photomode	拍照模式
 UI.Menu.Pause.Save	保存游戏
 UI.Menu.Profiles.Aphaty	淡漠
-UI.Menu.Profiles.DeleteButton	<InputActions/UI/ConfirmDialog> 是
-UI.Menu.Profiles.DeleteDescription	确定要删除这份玩家档案吗？
+UI.Menu.Profiles.DeleteButton	<InputActions/UI/ConfirmDialog> 确认删除
+UI.Menu.Profiles.DeleteDescription	确定要删除这份玩家档案及其全部存档吗？删除后无法恢复。
 UI.Menu.Profiles.DeleteProfile	删除玩家档案
 UI.Menu.Profiles.Empty	新建玩家档案
 UI.Menu.Profiles.Mania	躁狂
-UI.Menu.Profiles.NotDeleteButton	<InputActions/UI/Cancel> 否
+UI.Menu.Profiles.NotDeleteButton	<InputActions/UI/Cancel> 取消
 UI.Menu.Profiles.Profiles	玩家档案
-UI.Menu.Profiles.Profile	档案
+UI.Menu.Profiles.Profile	玩家档案
 UI.Menu.Settings.AudioHint.EffectsVolume	调节音效音量。
 UI.Menu.Settings.AudioHint.MasterVolume	调节总体音量。
 UI.Menu.Settings.AudioHint.MusicVolume	调节音乐音量。
@@ -7151,7 +7151,7 @@ UI.Menu.Settings.OtherName.ShowSubtitles	显示字幕
 UI.Menu.Settings.OtherName.StreamerMode	直播模式
 UI.Menu.Settings.OtherName.ThoughtButtonsEnabled	思绪操作提示
 UI.Menu.Settings.OtherName.WeaponSlotsHUD	显示武器栏
-UI.Menu.Settings.SettingsLabel.AutosaveHint	保存图标显示期间，请勿退出游戏或关闭设备。
+UI.Menu.Settings.SettingsLabel.AutosaveHint	显示保存图标时，请勿退出游戏或关闭设备。
 UI.Menu.Settings.SettingsLabel.GammaHint	请调节伽马值，直到最左侧的面具刚好隐约可见。
 UI.Menu.Settings.SettingsLabel.Gamma	调节伽马值
 UI.Menu.Settings.SettingsLabel.StreamerModeDescription	本游戏含有裸露画面。开启直播模式即可隐藏此类内容。
@@ -7268,35 +7268,35 @@ UI.Notifications.Groups.StorySaved	故事已保存
 UI.Notifications.Groups.TimeLife	已获得汞齐
 UI.Notifications.Orders.Title	有了新的法令构想
 UI.Notifications.TimeLife.Title	汞齐容器已修复
-UI.Photomode.Camera.Fov	视野范围
+UI.Photomode.Camera.Fov	视野角度
 UI.Photomode.Camera.FrameAlpha	边框不透明度
 UI.Photomode.Camera.FrameSize	边框大小
 UI.Photomode.Camera.LoadCameraPosition	读取机位
 UI.Photomode.Camera.ResetCameraPosition	重置机位
-UI.Photomode.Camera.Rotate	镜头倾斜
+UI.Photomode.Camera.Rotate	镜头倾斜角
 UI.Photomode.Camera.SaveCameraPosition	保存机位
 UI.Photomode.Dof.Aperture	光圈
-UI.Photomode.Dof.FarBlur	远景模糊
+UI.Photomode.Dof.FarBlur	背景模糊
 UI.Photomode.Dof.FocalLength	焦距
 UI.Photomode.Dof.FocusDistance	对焦距离
-UI.Photomode.Dof.FocusExpand	对焦范围
-UI.Photomode.Dof.NearBlur	近景模糊
+UI.Photomode.Dof.FocusExpand	清晰范围
+UI.Photomode.Dof.NearBlur	前景模糊
 UI.Photomode.Effects.ChromaticAberration	色差
 UI.Photomode.Effects.Contrast	对比度
 UI.Photomode.Effects.Exposure	曝光
 UI.Photomode.Effects.Saturation	饱和度
 UI.Photomode.Effects.Sepia	褐色调
-UI.Photomode.Effects.TapeIntensity	胶片效果
+UI.Photomode.Effects.TapeIntensity	胶片效果强度
 UI.Photomode.Effects.VignetteIntensity	暗角大小
-UI.Photomode.Effects.VignetteSmoothness	暗角柔和度
+UI.Photomode.Effects.VignetteSmoothness	暗角过渡柔和度
 UI.Photomode.LightValues.Index0	灯光 1
 UI.Photomode.LightValues.Index1	灯光 2
 UI.Photomode.LightValues.Index2	灯光 3
 UI.Photomode.Lights.Blue	蓝
-UI.Photomode.Lights.CameraToLight	将镜头移到光源处
+UI.Photomode.Lights.CameraToLight	将相机移至光源
 UI.Photomode.Lights.Green	绿
-UI.Photomode.Lights.Intensity	强度
-UI.Photomode.Lights.LightToCamera	将光源移到镜头处
+UI.Photomode.Lights.Intensity	灯光强度
+UI.Photomode.Lights.LightToCamera	将光源移至相机
 UI.Photomode.Lights.Lights	灯光
 UI.Photomode.Lights.Radius	光照半径
 UI.Photomode.Lights.Red	红
@@ -7342,7 +7342,7 @@ UI.Photomode.Selector.Camera	相机
 UI.Photomode.Selector.Dof	景深
 UI.Photomode.Selector.Effects	效果
 UI.Photomode.Selector.Lights	灯光
-UI.Photomode.Selector.Save	保存
+UI.Photomode.Selector.Save	预设
 UI.Photomode.Selector.Stickers	贴纸
 UI.Photomode.Selector.Weather	天气
 UI.Photomode.StickerValues.Index0	贴纸 1
@@ -7351,18 +7351,18 @@ UI.Photomode.StickerValues.Index2	贴纸 3
 UI.Photomode.StickerValues.Index3	贴纸 4
 UI.Photomode.StickerValues.Index4	贴纸 5
 UI.Photomode.Stickers.Alpha	不透明度
-UI.Photomode.Stickers.Name	图像
+UI.Photomode.Stickers.Name	选择图案
 UI.Photomode.Stickers.Size	大小
 UI.Photomode.Stickers.Stickers	贴纸槽位
 UI.Photomode.Stickers.X	水平偏移
 UI.Photomode.Stickers.Y	垂直偏移
-UI.Photomode.Stickers.Z	旋转
-UI.Photomode.Warning.Description	注意！拍照模式不受边界限制。你可能闯入尚未探索的地点，提前撞见剧情转折或隐藏人物。探索时请当心剧透！
-UI.Photomode.Warning.Title	空隙
+UI.Photomode.Stickers.Z	旋转角度
+UI.Photomode.Warning.Description	拍照模式下，镜头可以自由穿行。你可能会看到尚未到访的地方、提前得知剧情转折，甚至撞见本该保密的人物。请谨慎探索。
+UI.Photomode.Warning.Title	当心剧透
 UI.Photomode.Weather.FogProfiles	雾效预设
 UI.Photomode.Weather.GlobalRainIntensity	降雨强度
 UI.Photomode.Weather.GlobalWetness	整体湿润度
-UI.Photomode.Weather.OriginalPlagueZone	原始瘟疫效果
+UI.Photomode.Weather.OriginalPlagueZone	原有瘟疫效果
 UI.Photomode.Weather.PlagueZoneIntensity	瘟疫效果强度
 UI.Photomode.Weather.PlagueZone	瘟疫效果
 UI.Photomode.Weather.PostProfiles	后期处理预设
