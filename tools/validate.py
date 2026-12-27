@@ -33,6 +33,18 @@ def cues(text):
         result.append((number, timecode, [controls.findall(line) for line in body]))
     return result
 
+def russian_video_hash(lines):
+    # Keep both original branches intact until the normal cue and width checks pass.
+    result = lines.copy()
+    for clip in ('cutscene_intro_station', 'cutscene_simon2'):
+        en, ru = ('{Videos.' + language + '.' + clip + '.Name} ' for language in ('English', 'Russian'))
+        dest, = [i for i, row in enumerate(lines) if row.startswith(en)]
+        source, = [row[len(ru):] for row in lines if row.startswith(ru)]
+        first, second = cues(lines[dest][len(en):]), cues(source)
+        require(len(first) == len(second) == 23 and first != second, 'Video timeline mismatch: ' + clip)
+        result[dest] = en + source
+    return sha('\r\n'.join(result).encode('utf-8-sig'))
+
 def check_speakers(key, source, text, speakers):
     # A single take may contain several captions. Preserve who speaks in
     # each segment, including the two original spellings of Mark's label.
@@ -864,6 +876,10 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
     if table == 'English':
         check_dossiers(dossiers, base_labels)
         check_action_labels(base_labels)
+        for key, phrase in [('UI.ControlsInfo.SettingsSetBindingsToDefault', '恢复全部默认按键'),
+                            ('UI.Menu.Settings.OtherHint.ThoughtButtonsEnabled', '使用手柄时始终显示'),
+                            ('Notifications.Tutorial.ConcentrationMode.Notification_EnableVision.Description', '按住 <InputActions/Weapon/Tags>')]:
+            require(phrase in base_labels[key], 'Settings hint mismatch: ' + key)
         check_casebook(base_labels)
         check_travel(base_labels)
         check_command_labels(base_labels)
@@ -876,6 +892,14 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         require(len(rows) == 49704, 'Unexpected translated dialogue count')
         print('Dialogue keys covered: 49704 (418 nonempty originals retained)')
     actual = sha('\r\n'.join(lines).encode('utf-8-sig'))
+    if table == 'English_Subtitles':
+        alt_file = file.with_name('video-ru.sha256')
+        alt_hash = russian_video_hash(lines)
+        if args.update:
+            pending.append((alt_file, (alt_hash + '\n').encode('ascii')))
+        else:
+            require(alt_file.read_text('ascii').strip() == alt_hash, 'Russian video output mismatch')
+        print('Russian video timing (2 clips):', alt_hash)
     if args.update:
         pending.append((file, ('\n'.join([source_hash + '\t' + actual] + rows) + '\n').encode('utf-8')))
     else:
@@ -887,5 +911,5 @@ print('Story terms (keys):', story_counts)
 
 # Do not change any headers if a later table fails validation.
 for file, content in pending:
-    if content != file.read_bytes():
+    if not file.exists() or content != file.read_bytes():
         file.write_bytes(content)

@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	cb3eb7370dab4d407f232a31896d915e6e2f2026581501febe785bbef4ba71d6
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	a0b646136cd62a18896cbea0cd958edca7efa7f92372a3529daa49e84bc70e18
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -4091,9 +4091,9 @@ Notifications.Tablet.Tablet_PersonalFile_Died.Description	治疗无效，病人�
 Notifications.Tablet.Tablet_PersonalFile_ResultsEvening.Description	医院的报告预计今晚送达。
 Notifications.Tablet.Tablet_PersonalFile_ResultsObtained.Description	已收到医院的报告。
 Notifications.Tablet.Tablet_PersonalFile_Survived.Description	治疗初见成效，病人正在康复。
-Notifications.Tutorial.ConcentrationMode.Notification_EnableVision.Description	<InputActions/Weapon/Tags> 查看值得留意的事物
-Notifications.Tutorial.ConcentrationMode.Notification_EndMind.Description	这是学士对这件东西的想法。往后，你还会遇见更多这样的东西。
-Notifications.Tutorial.ConcentrationMode.Notification_FindMind.Description	要看清一个人或一件东西的门道，得在专注模式下走近些。
+Notifications.Tutorial.ConcentrationMode.Notification_EnableVision.Description	按住 <InputActions/Weapon/Tags> 进入专注模式，找出值得留意的事物。
+Notifications.Tutorial.ConcentrationMode.Notification_EndMind.Description	这就是学士看到这件物品时的想法。往后还有不少东西会引他深思。
+Notifications.Tutorial.ConcentrationMode.Notification_FindMind.Description	在专注模式下走近人物或物品，就能知道学士对他们的看法。
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_Apathy.Description	淡漠几乎把我吞没了。我得提提神。药物也好，别的什么也好……
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_LowHp.Description	再这样下去，我就要投入死亡的怀抱了。得找药，不然我活不下去。
 Notifications.Tutorial.CriticalValue.Notification_CriticalValue_Psychosis.Description	躁狂快到顶了！稳住，丹科夫斯基……找点镇静剂。
@@ -4284,7 +4284,7 @@ Notifications.Tutorial.Notification_SuicideTimerTutorial.Description	我的手�
 Notifications.Tutorial.Notification_SuicideTimerTutorial.Name	终点
 Notifications.Tutorial.Notification_SuicideTutorial.Description	淡漠已到极限，求生的意志渐渐消退。最后的希望，是抓住一个念头……
 Notifications.Tutorial.Notification_SuicideTutorial.Name	终点
-Notifications.Tutorial.Notification_TagsMetabolismTutorial.Description	有些念头会影响你的精神状态。
+Notifications.Tutorial.Notification_TagsMetabolismTutorial.Description	有些念头会影响你的心境。
 Notifications.Tutorial.Notification_TagsMetabolismTutorial.Name	扰人的思绪
 Notifications.Tutorial.Notification_TakeThings.Description	从时钟机芯下方的柜子里取回物品。
 Notifications.Tutorial.Notification_TakeThings.Name	从时钟机芯下方的柜子里取回物品。
@@ -6562,7 +6562,7 @@ UI.ControlsInfo.ScrollCursorModeOn	启用自由光标
 UI.ControlsInfo.SelectDay	选择日期
 UI.ControlsInfo.SelectDialog	确认回答
 UI.ControlsInfo.SelectSave	选择存档
-UI.ControlsInfo.SettingsSetBindingsToDefault	恢复默认按键
+UI.ControlsInfo.SettingsSetBindingsToDefault	恢复全部默认按键
 UI.ControlsInfo.Shoot	使用装置／开枪
 UI.ControlsInfo.Sprint	冲刺
 UI.ControlsInfo.StaffCarouselFilters	切换筛选条件
@@ -7102,13 +7102,13 @@ UI.Menu.Settings.OtherHint.HeadBobbingIntensity	调节冲刺时镜头的晃动�
 UI.Menu.Settings.OtherHint.InvertCamera	反转镜头纵轴（向上推时向下看）。
 UI.Menu.Settings.OtherHint.InvertGamepad	反转手柄纵轴（向上推右摇杆时向下看）。
 UI.Menu.Settings.OtherHint.InvertMouse	反转鼠标纵轴（向前移动鼠标时向下看）。
-UI.Menu.Settings.OtherHint.Language	设置对话、字幕和物品说明的语言。使用本补丁时请选择 English / 中文。
-UI.Menu.Settings.OtherHint.LargeUI	放大角色对话中的文字。
+UI.Menu.Settings.OtherHint.Language	选择界面、对话和字幕的语言。要显示简体中文，请选 English / 中文。
+UI.Menu.Settings.OtherHint.LargeUI	放大对话框里的文字，不影响其他界面。
 UI.Menu.Settings.OtherHint.MouseSensitivity	调节鼠标灵敏度。
-UI.Menu.Settings.OtherHint.Replicas	选择角色对白、暴民呼喊等配音的语言，不影响文本语言。
-UI.Menu.Settings.OtherHint.ShowSubtitles	显示字幕。
+UI.Menu.Settings.OtherHint.Replicas	选择角色说话时使用的语言，不改变界面和字幕的语言。
+UI.Menu.Settings.OtherHint.ShowSubtitles	为过场动画和游戏中的语音显示字幕。
 UI.Menu.Settings.OtherHint.StreamerMode	隐藏裸露画面。
-UI.Menu.Settings.OtherHint.ThoughtButtonsEnabled	在思绪界面显示操作提示。
+UI.Menu.Settings.OtherHint.ThoughtButtonsEnabled	使用键鼠时，在思绪旁显示按键提示。使用手柄时始终显示。
 UI.Menu.Settings.OtherHint.WeaponSlotsHUD	在游戏界面显示可用武器的图标和剩余弹药。
 UI.Menu.Settings.OtherName.CameraSensitivity	镜头灵敏度
 UI.Menu.Settings.OtherName.Fov	视野范围
@@ -7120,10 +7120,10 @@ UI.Menu.Settings.OtherName.InvertCamera	反转镜头纵轴
 UI.Menu.Settings.OtherName.InvertGamepad	反转手柄纵轴
 UI.Menu.Settings.OtherName.InvertMouse	反转鼠标纵轴
 UI.Menu.Settings.OtherName.Language	文本语言
-UI.Menu.Settings.OtherName.LargeUI	大号文字
+UI.Menu.Settings.OtherName.LargeUI	对话大号文字
 UI.Menu.Settings.OtherName.MouseSensitivity	鼠标灵敏度
 UI.Menu.Settings.OtherName.Replicas	配音语言
-UI.Menu.Settings.OtherName.ShowSubtitles	字幕
+UI.Menu.Settings.OtherName.ShowSubtitles	显示字幕
 UI.Menu.Settings.OtherName.StreamerMode	直播模式
 UI.Menu.Settings.OtherName.ThoughtButtonsEnabled	思绪操作提示
 UI.Menu.Settings.OtherName.WeaponSlotsHUD	显示武器栏

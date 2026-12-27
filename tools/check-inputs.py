@@ -105,6 +105,23 @@ def check_casebook(actions, interactions):
             raise ValueError('Unexpected symptom binding: ' + key)
 
 
+def check_settings(actions):
+    # The four thought prompts are composed dynamically, not in English.txt.
+    expected = {
+        'UI/SetBindingsToDefault': ('x', 'buttonWest'),
+        'UI/Cancel': ('escape', 'buttonEast'),
+        'Weapon/Tags': ('q', 'leftShoulder'),
+        'Interact/Thought1': ('1', 'buttonEast'),
+        'Interact/Thought2': ('2', 'buttonNorth'),
+        'Interact/Thought3': ('3', 'buttonWest'),
+        'Interact/Thought4': ('4', 'buttonSouth'),
+    }
+    for key, (keyboard, pad) in expected.items():
+        if actions.get(key) != {'<Keyboard>/' + keyboard, '<Gamepad>/' + pad}:
+            raise ValueError('Unexpected settings or thought binding: ' + key)
+    return len(expected)
+
+
 def check_travel(actions):
     # The reset hint uses the same gamepad face button as Submit, not the
     # separate action that starts a day or confirms a dialog.
@@ -144,6 +161,7 @@ def main():
     mapping = InputMap(args.game)
     actions = mapping.read()
     check_casebook(actions, mapping.interactions)
+    print('Settings and thought bindings checked:', check_settings(actions))
     print('Travel bindings checked:', check_travel(actions))
     print('Symptom controls: left/right click; controller press/hold')
     unique, total, gamepad, no_default = audit(actions, labels)

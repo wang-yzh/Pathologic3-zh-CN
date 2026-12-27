@@ -28,6 +28,15 @@ try {
             $original,$target = (Get-Content -LiteralPath $tsv -Encoding UTF8 -TotalCount 1).Split("`t")
         }
         $state = Read-State $path $original $target
+        if ($name -eq 'English_Subtitles') {
+            $ru = (Get-Content -LiteralPath (Join-Path $translations 'video-ru.sha256') -Raw).Trim()
+            if ($ru -notmatch '^[0-9a-f]{64}$') { throw 'Invalid subtitle digest' }
+            if ($state -eq '当前补丁') { '过场时码：英配（车站开场、西蒙的信）。' }
+            elseif ($state -eq '不匹配' -and (Read-State $path $original $ru) -eq '当前补丁') {
+                $state = '当前补丁'
+                '过场时码：俄配（车站开场、西蒙的信）。'
+            }
+        }
         $states += $state
         $backup = $path + '.astra-' + $original.Substring(0,12) + '.bak'
         $bak = Read-State $backup $original ''

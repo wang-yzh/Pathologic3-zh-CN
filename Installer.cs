@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.63.0.0")]
+[assembly:AssemblyVersion("0.64.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.63.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.64.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -67,6 +67,33 @@ class Patch {
         }
         Require(map.Count==0,"译文键缺失"); return utf.GetBytes(string.Join("\r\n",lines));
     }
+    // VideoWindow selects text by UI language, not by voice language. Only
+    // these two clips have parallel timelines in this build's English slot.
+    static string VideoRuHash() {
+        using(var r=new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("VideoRuHash"))){
+            string hash=r.ReadToEnd().Trim();
+            Require(Regex.IsMatch(hash,"^[a-f0-9]{64}$"),"俄配字幕校验值无效");
+            return hash;
+        }
+    }
+    static byte[] RussianVideoTiming(byte[] merged) {
+        var utf=new UTF8Encoding(false,true);
+        string text=utf.GetString(merged);
+        Require(text.StartsWith("\uFEFF",StringComparison.Ordinal),"字幕编码不符");
+        var lines=text.Substring(1).Split(new[]{"\r\n"},StringSplitOptions.None);
+        foreach(string clip in new[]{"cutscene_intro_station","cutscene_simon2"}){
+            string en="{Videos.English."+clip+".Name} ",ru="{Videos.Russian."+clip+".Name} ";
+            int dst=Array.FindIndex(lines,l=>l.StartsWith(en,StringComparison.Ordinal));
+            int src=Array.FindIndex(lines,l=>l.StartsWith(ru,StringComparison.Ordinal));
+            Require(dst>=0 && src>=0 && dst==Array.FindLastIndex(lines,l=>l.StartsWith(en,StringComparison.Ordinal))
+                && src==Array.FindLastIndex(lines,l=>l.StartsWith(ru,StringComparison.Ordinal)),"过场字幕键异常："+clip);
+            string value=lines[src].Substring(ru.Length);
+            Require(value.Length>0 && value!=lines[dst].Substring(en.Length),"过场字幕分支异常："+clip);
+            lines[dst]=en+value;
+        }
+        return utf.GetBytes("\uFEFF"+string.Join("\r\n",lines));
+    }
+    static string VideoStatus(bool ru) {return "过场时码："+(ru?"俄配":"英配")+"（车站开场、西蒙的信）。";}
     static void WriteNew(string path,byte[] content){
         using(var fs=new FileStream(path,FileMode.CreateNew,FileAccess.Write,FileShare.None)){fs.Write(content,0,content.Length);fs.Flush(true);}
     }
@@ -121,7 +148,8 @@ class Patch {
             "9725e3f9ddab071b3ccc871d214727c8d438063ca577a518d3e33fa00ba0961d",
             "26ffa055ccf653252cebdd420724e818c17594c4ed8091063968adefa348b3b0",
             "47133fa202794be0550117bf49b1cb6d1ad8f3ae59b314edefe71f637025302e",
-            "77840f46c5322959122b42387a1ff7fde286a8578d126910e4d0382cbbf5c64c"}},
+            "77840f46c5322959122b42387a1ff7fde286a8578d126910e4d0382cbbf5c64c",
+            "cb3eb7370dab4d407f232a31896d915e6e2f2026581501febe785bbef4ba71d6"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -189,7 +217,8 @@ class Patch {
             "3551e13d6c791d59505cb4e5151d1469f083eca9c643edfde1f30c48e281a29c",
             "74e7635dabaff0124cf3fd35725359bee53e4b89781c60f9c86b00bc2fd05f17",
             "be88145d6d7e9f0f672556b29be5a35df1980fba4a0dbdb17dc4d05eb01c48b7",
-            "5b9e9e756bf0f0f4745ece42971fa55bae3af628be6002b7e71750949a841132"}}
+            "5b9e9e756bf0f0f4745ece42971fa55bae3af628be6002b7e71750949a841132",
+            "282e13dd9f5e1880dce5362e43d769011fdac7f9a468e976c4201a9b26b96376"}}
     };
     class Change {public string Path,Backup;public byte[] Before,After,Original;}
 
@@ -247,7 +276,9 @@ class Patch {
                 if(File.Exists(path)){
                     DateTime modified=File.GetLastWriteTimeUtc(path);if(modified>newest)newest=modified;
                     byte[] bytes=File.ReadAllBytes(path);string hash=Hash(bytes);
-                    if(hash==hashes[1]){
+                    bool russian=name=="English_Subtitles" && hash==VideoRuHash();
+                    if(hash==hashes[1] || russian){
+                        if(name=="English_Subtitles")report.AppendLine(VideoStatus(russian));
                         state="当前补丁";installed++;
                         if(name=="English"){
                             string text=Encoding.UTF8.GetString(bytes);
@@ -278,6 +309,9 @@ class Patch {
 
     static string Run(string root,string action) {
         if(action=="diagnose")return Diagnose(root);
+        bool useRussian=action=="install-ru";
+        if(useRussian)action="install";
+        string timing="";
         Require(action=="install"||action=="restore"||action=="check","操作无效");
         Require(!String.IsNullOrWhiteSpace(root)&&File.Exists(Path.Combine(root,"Pathologic3.exe")),"请选中含 Pathologic3.exe 的游戏根目录。");
         Require(!Process.GetProcessesByName("Pathologic3").Any(),"请先完全退出游戏。");
@@ -289,18 +323,29 @@ class Patch {
             string path=font?Path.Combine(root,"Pathologic3_Data",name):Path.Combine(loc,name+".txt");
             string backup=path+".astra-"+hashes[0].Substring(0,12)+".bak";
             byte[] old=File.ReadAllBytes(path);string current=Hash(old);
-            bool patched=current==hashes[1];if(patched)installed++;
+            string alternate=name=="English_Subtitles"?VideoRuHash():null;
+            bool patched=current==hashes[1] || current==alternate;
+            if(patched){
+                installed++;
+                if(alternate!=null)timing=VideoStatus(current==alternate);
+            }
             bool prior=!patched && older.ContainsKey(name) && older[name].Contains(current);
             if(prior)outdated++;
             Require(patched||prior||current==hashes[0],Path.GetFileName(path)+" 与支持的版本不符。请检查游戏更新或其他补丁，未覆盖文件。旧版汉化请先用原安装器还原。");
             byte[] orig=(patched||prior)?File.ReadAllBytes(backup):old;
             Require(Hash(orig)==hashes[0]&&(!File.Exists(backup)||Hash(File.ReadAllBytes(backup))==hashes[0]),"备份损坏："+backup);
             byte[] translated=font?FontFallback(orig):Merge(orig,reader);Require(Hash(translated)==hashes[1],"合并校验失败："+name);
-            if(action=="check"||(action=="install"?patched:current==hashes[0]))continue;
+            string desired=hashes[1];
+            if(alternate!=null){
+                byte[] ru=RussianVideoTiming(translated);
+                Require(Hash(ru)==alternate,"俄配过场字幕校验失败");
+                if(useRussian){translated=ru;desired=alternate;}
+            }
+            if(action=="check"||(action=="install"?current==desired:current==hashes[0]))continue;
             plan.Add(new Change{Path=path,Backup=backup,Before=old,Original=orig,After=action=="install"?translated:orig});
             }
         }
-        if(action=="check")return "校验通过。已安装 "+installed+" / 4 个当前版本文件。"+(outdated>0?"检测到旧版，可直接升级。":"");
+        if(action=="check")return "校验通过。已安装 "+installed+" / 4 个当前版本文件。"+timing+(outdated>0?"检测到旧版，可直接升级。":"");
         if(action=="install")foreach(var item in plan){
             if(!File.Exists(item.Backup))WriteNew(item.Backup,item.Original);
             Require(Hash(File.ReadAllBytes(item.Backup))==Hash(item.Original),"备份校验失败");
@@ -316,7 +361,7 @@ class Patch {
             foreach(var item in done)try{Replace(item.Path,item.Before,Hash(item.After));}catch{failed.Add(item.Path);}
             throw new IOException(e.Message+(failed.Count==0?"\n已撤回本次更改。":"\n请检查备份并手动恢复："+string.Join(", ",failed)));
         }
-        return action=="install"?"安装完成。文本语言请选择 English / 中文，配音任选。\n预览版未翻译的部分仍显示原文。":"已还原英文和字体引用。保留 .bak 备份。";
+        return action=="install"?"安装完成。文本语言请选择 English / 中文。\n"+VideoStatus(useRussian)+"未修改配音设置。":"已还原英文和字体引用。保留 .bak 备份。";
     }
     [STAThread] static int Main(string[] args){
         if(args.Length>0){
@@ -327,26 +372,28 @@ class Patch {
             try{stdout.WriteLine(Run(args[1],args[0]));return 0;}catch(Exception ex){stderr.WriteLine(ex.Message);return 1;}
         }
         Application.EnableVisualStyles();
-        var win=new Form{Text=title,ClientSize=new Size(560,314),Font=new Font("Microsoft YaHei UI",10),StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,AutoScaleMode=AutoScaleMode.Dpi};
+        var win=new Form{Text=title,ClientSize=new Size(560,354),Font=new Font("Microsoft YaHei UI",10),StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,AutoScaleMode=AutoScaleMode.Dpi};
         win.Controls.Add(new Label{Text="Pathologic 3   /   简体中文预览版",Font=new Font(win.Font.FontFamily,16,FontStyle.Bold),Bounds=new Rectangle(20,16,520,36)});
         win.Controls.Add(new Label{Text="由 GPT-6.3 Astra 翻译   ·   非官方   ·   部分汉化\n请退出游戏。将备份英文文本和字体引用，不改存档与配音。",Bounds=new Rectangle(22,59,525,55)});
         var dir=new TextBox{Text=Guess(),Bounds=new Rectangle(24,121,420,32)};win.Controls.Add(dir);
         var browse=new Button{Text="浏览…",Bounds=new Rectangle(454,119,82,31)};win.Controls.Add(browse);
         browse.Click+=delegate{using(var dlg=new OpenFileDialog{Filter="游戏程序|Pathologic3.exe",Title="选择 Pathologic3.exe"})if(dlg.ShowDialog()==DialogResult.OK)dir.Text=Path.GetDirectoryName(dlg.FileName);};
+        var ruTiming=new CheckBox{Text="使用俄语配音时勾选：为车站开场和西蒙的信安装俄配字幕时码",Bounds=new Rectangle(24,161,520,32)};
+        win.Controls.Add(ruTiming);
         int x=24;
         foreach(string act in new[]{"install","check","restore"}){
-            var btn=new Button{Text=act=="install"?"安装 / 升级":act=="restore"?"还原英文":"检查文件",Bounds=new Rectangle(x,172,160,42)};
-            btn.Click+=delegate{try{win.UseWaitCursor=true;MessageBox.Show(win,Run(dir.Text.Trim().Trim('"'),act),title);}catch(Exception ex){MessageBox.Show(win,ex.Message,title,MessageBoxButtons.OK,MessageBoxIcon.Error);}finally{win.UseWaitCursor=false;}};
+            var btn=new Button{Text=act=="install"?"安装 / 升级":act=="restore"?"还原英文":"检查文件",Bounds=new Rectangle(x,212,160,42)};
+            btn.Click+=delegate{try{win.UseWaitCursor=true;MessageBox.Show(win,Run(dir.Text.Trim().Trim('"'),act=="install" && ruTiming.Checked?"install-ru":act),title);}catch(Exception ex){MessageBox.Show(win,ex.Message,title,MessageBoxButtons.OK,MessageBoxIcon.Error);}finally{win.UseWaitCursor=false;}};
             win.Controls.Add(btn);x+=176;
         }
-        var diagnose=new Button{Text="操作与缺字排查（只读文件和最近的游戏日志）",Bounds=new Rectangle(24,224,512,38)};
+        var diagnose=new Button{Text="操作与缺字排查（只读文件和最近的游戏日志）",Bounds=new Rectangle(24,264,512,38)};
         diagnose.Click+=delegate{
             try{win.UseWaitCursor=true;MessageBox.Show(win,Diagnose(dir.Text.Trim().Trim('"')),title);}
             catch(Exception){MessageBox.Show(win,"无法完成只读排查，请检查游戏目录和文件读取权限。",title);}
             finally{win.UseWaitCursor=false;}
         };
         win.Controls.Add(diagnose);
-        win.Controls.Add(new Label{Text="Steam Windows  ·  Build 26404273  ·  保留安装器，以便还原或升级。",Bounds=new Rectangle(22,273,530,28),ForeColor=Color.DimGray});
+        win.Controls.Add(new Label{Text="Steam Windows  ·  Build 26404273  ·  保留安装器，以便还原或升级。",Bounds=new Rectangle(22,313,530,28),ForeColor=Color.DimGray});
         Application.Run(win);return 0;
     }
 }
