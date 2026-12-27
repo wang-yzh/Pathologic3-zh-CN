@@ -309,6 +309,46 @@ for subject in ('HUDApathy', 'HUDBalance', 'HUDMania', 'HUDPolarity', 'PlayerSta
     extra_base.update('Prologue.Notifications.Tutorial.Notification_' + subject + 'Tutorial_Prologue.' + part
                       for part in ('Name', 'Description'))
 
+def add_lookups(lines, labels, path):
+    # Only 13 definitions have been matched here. Never infer another name
+    # from a similar suffix (in particular, don't swap the two letter variants).
+    raw = path.read_text('ascii')
+    require(sha(raw.encode('ascii')) == '45e09b960cfb7e27dd01a1203473c4852ada293d1946af5b3ff9ea72970cb816',
+            'Unexpected lookup map for build 26404273')
+    require(lines[-1] == '', 'Missing base line ending')
+    existing = {row[1:].split('} ', 1)[0] for row in lines if row}
+    added = []
+    for row in raw.splitlines():
+        target, source = row.split('\t')
+        require(target not in existing, 'Conflicting lookup: ' + target)
+        require(source in labels and re.search('[一-龥]', labels[source]), 'Missing lookup donor: ' + source)
+        existing.add(target)
+        added.append('{' + target + '} ' + labels[source])
+    require(len(added) == 25, 'Unexpected lookup count')
+    lines[-1:-1] = added
+    print('Additional lookups: 9 intro, 4 letters, 12 mind map fields')
+
+
+def check_decrees(labels):
+    vlad = labels['StaffCommands.Day3.DeathDecree.Name']
+    for key in ('Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Name',
+                'Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Description',
+                'Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_Order.Description'):
+        require(vlad == '全民接种' and vlad in labels[key] and '撤销' in labels[key], 'Revocation mismatch: ' + key)
+    for day, number in enumerate(('三','四','五','六','七','八','九','十','十一'), 3):
+        prefix = f'StaffCommands.Day{day}.Protocol{day}.'
+        title = '首次试验接种' if day == 3 else f'第{number}天接种方案'
+        require(labels[prefix + 'Name'] == title, 'Protocol day mismatch: ' + prefix + 'Name')
+        office = '军医指挥部' if day == 11 else '应急指挥部'
+        require(office in labels[prefix + 'Description'], 'Protocol authority mismatch: ' + prefix + 'Description')
+    key = 'Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_FirstVaccine.Description'
+    require('首次试验接种' in labels[key] and vlad not in labels[key], 'First vaccine mismatch: ' + key)
+    for key, term in [('UI.Menu.BottomButtons.OpenStaffCommands', '更换法令'),
+                      ('UI.Menu.BottomButtons.RemoveStaffCommand', '撤销法令'),
+                      ('UI.ControlsInfo.StaffCarouselFilters', '切换筛选条件')]:
+        require(labels[key] == term, 'Decree control mismatch: ' + key)
+
+
 def check_command_labels(delta):
     # Six resources share identifiers between decree cards and inventory lists.
     for short, suffix in [('Equipment', 'Equipment'), ('Food', 'Food'), ('Fuel', 'Fuel'),
@@ -910,10 +950,12 @@ for table in ('English', 'English_Dialogs', 'English_Subtitles'):
         check_casebook(base_labels)
         check_travel(base_labels)
         check_command_labels(base_labels)
+        check_decrees(base_labels)
         check_inventory(base_labels)
         check_samples(base_labels)
         check_recipe_effects(base_labels)
         require(len(rows) == 7497 and len(extra_base) == 18, 'Unexpected base count')
+        add_lookups(lines, base_labels, file.with_name('lookups.map'))
         print('Base: 7479 nonempty translations and 18 Russian-backed UI fields')
     if table == 'English_Dialogs':
         check_observer_echoes(dialogue_labels)

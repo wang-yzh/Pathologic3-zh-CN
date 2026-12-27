@@ -138,6 +138,20 @@ def check_conversation(actions):
     return len(expected)
 
 
+def check_headquarters(actions):
+    expected = {
+        'Interact/DefaultInteract': {'<Keyboard>/e', '<Gamepad>/buttonWest'},
+        'UI/OpenStaffCommands': {'<Keyboard>/x', '<Gamepad>/buttonSouth'},
+        'UI/RemoveStaffCommand': {'<Keyboard>/z', '<Gamepad>/buttonWest'},
+        'UI/StaffCarouselFilters': {'<Gamepad>/dpad/up', '<Gamepad>/dpad/down'},
+        'UI/StaffCarousel': {'<Gamepad>/dpad/left', '<Gamepad>/dpad/right'},
+    }
+    for key, paths in expected.items():
+        if actions.get(key) != paths:
+            raise ValueError('Unexpected command desk binding: ' + key)
+    return len(expected)
+
+
 def check_travel(actions):
     # The reset hint uses the same gamepad face button as Submit, not the
     # separate action that starts a day or confirms a dialog.
@@ -179,6 +193,7 @@ def main():
     check_casebook(actions, mapping.interactions)
     print('Settings and thought bindings checked:', check_settings(actions))
     print('Dialog and tutorial bindings checked:', check_conversation(actions))
+    print('Command desk bindings checked:', check_headquarters(actions))
     print('Travel bindings checked:', check_travel(actions))
     print('Symptom controls: left/right click; controller press/hold')
     unique, total, gamepad, no_default = audit(actions, labels)

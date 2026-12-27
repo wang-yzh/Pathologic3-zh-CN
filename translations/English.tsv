@@ -1,4 +1,4 @@
-7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	ecc097a606a0db40771c126a20ca59591060f39415931c087e902fa274627457
+7ac8f6558347155ef06fc1bb1d26247ad1a805db34851ebb278365656db33bfd	06e53d498f45a4e4197727749e5b8d5dc6a1502ce54f23edce611a8d9e7b3fd3
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。咱们镇上一切都好！特维尔草开花了，我们的日子过得平静安稳……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Healthy.Name	给儿子的信
 ArchiveDialogs.ArchiveOther.Visitors.Day3_V2_Note_Plague.Description	亲爱的儿子，你好！\n给你写信的是你父亲，海鹦。镇上正闹瘟疫，谁也逃不过，孩子也好，老人也好……\n[以下几行被泥污糊住，无法辨认]\n……你的父亲。
@@ -129,9 +129,9 @@ ArchiveMinds.Old_New.Day4_Q2_Escape.Day4_Q2_MM_Capital.Description	这座镇子�
 ArchiveMinds.Old_New.Day4_Q2_Escape.Day4_Q2_MM_Capital.Name	外面的世界
 ArchiveMinds.Old_New.Day4_Q2_Escape.Day4_Q2_MM_Carriage.Description	恶棍格里夫为想逃出镇子的人弄来了一节火车车厢。
 ArchiveMinds.Old_New.Day4_Q2_Escape.Day4_Q2_MM_Carriage.Name	格里夫的礼物
-ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_CompletedTutorial.Description	现在我能从病人身上采样，放到显微镜下检查，判断某个器官系统是否受到感染。
+ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_CompletedTutorial.Description	现在我能给病人采样，用显微镜检查样本，判断哪个器官系统受了感染。
 ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_CompletedTutorial.Name	新工具
-ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_Microscope.Description	他们从哪儿给医院弄来的显微镜？还能用吗？我得检查一下。
+ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_Microscope.Description	医院从哪儿弄来了显微镜？也不知道还能不能用。得亲自看看。
 ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_Microscope.Name	微观世界的大门
 ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_SkipTutorial.Description	我教过助手怎么用显微镜吗？那外行准会把它弄坏的。
 ArchiveMinds.Old_New.Day4_Q7_MicroscopeTutorial.Day4_Q7_MM_SkipTutorial.Name	想把事办好，还得自己来
@@ -177,7 +177,7 @@ ArchiveMinds.Old_New.Day6_Q9_MM_WrongGrave_1.Description	西蒙的遗体还是�
 ArchiveMinds.Old_New.Day6_Q9_MM_WrongGrave_1.Name	假墓
 ArchiveMinds.Old_New.Day6_Q9_MM_WrongGrave_2.Description	西蒙的遗体还是没找到，格蕾丝也不肯再让人亵渎坟墓了
 ArchiveMinds.Old_New.Day6_Q9_MM_WrongGrave_2.Name	假墓
-ArchiveMinds.Old_New.Day7_Q10_MM_LaskaRefused.Description	我没办成格蕾丝交代的事，她不愿帮忙
+ArchiveMinds.Old_New.Day7_Q10_MM_LaskaRefused.Description	我没能办成格蕾丝托付的事。她不肯帮我了。
 ArchiveMinds.Old_New.Day7_Q10_MM_LaskaRefused.Name	死路
 ArchiveMinds.Old_New.Hospital_GodsFool_MM__ToTheHospital.Description	他全都解释清楚了。现在就下诊断，还是再跟博博克谈一次？
 ArchiveMinds.Old_New.Hospital_GodsFool_MM__ToTheHospital.Name	多亏了好心的流浪汉
@@ -1185,7 +1185,7 @@ Minds2.Days.Day10.Day10_Q18_CowardAndMurderer.Day10_Q18_MM_Madness.Description	�
 Minds2.Days.Day10.Day10_Q18_CowardAndMurderer.Day10_Q18_MM_Madness.Name	孩子不杀孩子
 Minds2.Days.Day10.Day10_Q18_CowardAndMurderer.Day10_Q18_MM_Preventing.Description	孩子们的战争第二天就动了真格，为的是件鸡毛蒜皮的小事。那时还来得及阻止。
 Minds2.Days.Day10.Day10_Q18_CowardAndMurderer.Day10_Q18_MM_Preventing.Name	如何创造历史
-Minds2.Days.Day10.Day10_Q19_PlagueUnderstanding.Day10_Q19.1_MM_Limits.Description	直到最后，利特尔都在试图弄懂瘟疫。只要再多做一点研究，再清除几个疫源，他就能迈出最后一步。
+Minds2.Days.Day10.Day10_Q19_PlagueUnderstanding.Day10_Q19.1_MM_Limits.Description	直到最后，利特尔还在试图弄懂瘟疫。只要再研究一阵，再摧毁几处疫源，他就能迈出最后一步了。
 Minds2.Days.Day10.Day10_Q19_PlagueUnderstanding.Day10_Q19.1_MM_Limits.Name	极限
 Minds2.Days.Day10.Day10_Q19_PlagueUnderstanding.Day10_Q19.1_MM_Plague.Description	如此绝望的呼唤，瘟疫不能不回应。
 Minds2.Days.Day10.Day10_Q19_PlagueUnderstanding.Day10_Q19.1_MM_Plague.Name	它有理智
@@ -2047,33 +2047,33 @@ Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q2_MM_SimonIsCrucial.Description	对付
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q2_MM_SimonIsCrucial.Name	一切都系于西蒙
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_Meeting.Description	镇上的掌权者准备不惜一切代价抗击沙疫。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_Meeting.Name	不计代价
-Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_NoDangerAnymore.Description	我接掌了大权。今后镇子如何防疫，由我决定。应急指挥部将设在静水居。
+Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_NoDangerAnymore.Description	大权到手了。今后小镇如何防疫，由我说了算。应急指挥部就设在静水居。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_NoDangerAnymore.Name	我就是法律
-Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_Order.Description	弗拉德已被撤职，法令却还在生效。我得赶在他们再给人“接种”之前撤销它。
+Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_Order.Description	小弗拉德被撤了职，可他那道“全民接种”还在生效。得赶在他们再给人“接种”之前撤销这道法令。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_Order.Name	小弗拉德的法令
-Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_OrderCancelled.Description	这下小弗拉德的法令也撤销了。
+Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_OrderCancelled.Description	这下，小弗拉德的“全民接种”也撤销了。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_OrderCancelled.Name	法令已撤销
-Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_RuleTheTown.Description	小奥尔吉姆斯基已经无权参与决策。要叫停这场要命的全民接种，我得先正式接掌大权。
-Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_RuleTheTown.Name	弗拉德去职
+Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_RuleTheTown.Description	小奥尔吉姆斯基已经无权过问镇上的事务。要撤销那道要命的“全民接种”，我还得正式接掌大权。
+Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_RuleTheTown.Name	小弗拉德去职
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_ShadyCure.Description	镇上有人在分发一种来历可疑的沙疫“解药”。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_ShadyCure.Name	可疑的药物
-Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_StopVlad.Description	小弗拉德打算用草原部族的一种可疑偏方救全镇。趁事情还没闹到不可收拾，我得马上找他谈谈。
+Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_StopVlad.Description	小弗拉德打算靠草原部族的一剂偏方救全镇。这药来路可疑，我得趁事情还没闹大，马上找他谈谈。
 Minds2.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_MM_StopVlad.Name	好心铺就的路
-Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Bargain.Description	我不能收走弗拉德的“疫苗”，却什么都不给镇民。先在实验室里看看它的成分。
+Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Bargain.Description	我不能收走小弗拉德的“疫苗”，却让镇民两手空空。先回实验室，看看这药里究竟有什么。
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Bargain.Name	有来有往
-Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_FirstVaccine.Description	虽然粗糙，第一份疫苗样本总算制成了。几十名医护员正等着把它分发下去，只差我颁一道法令。
+Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_FirstVaccine.Description	第一份疫苗样本总算做出来了，虽说还很粗糙。几十名医护员都等着把它分发下去。现在只差我签署“首次试验接种”这道法令。
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_FirstVaccine.Name	权力用得其所
-Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_IssuedDecree.Description	听说新的抗疫药物已经救下了人命！方向对了。
+Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_IssuedDecree.Description	听说新药已经救了人命！路子走对了。
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_IssuedDecree.Name	试制品
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Mistake.Description	小弗拉德错就错在，给人用的要么是安慰剂，要么是未经减毒的细菌。全看谁运气好。
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Mistake.Name	杀人的医生
-Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Sample.Description	我拿到了患病的草药新娘的样本。镇子需要的正是她的抗体。该制出真正的疫苗了。
+Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Sample.Description	我拿到了那位染病的草药新娘的样本。镇上需要的正是她的抗体。该动手做一份真正的疫苗了。
 Minds2.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_MM_Sample.Name	奋起抵抗的身体
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_AndreyDoomed.Description	拿全镇做实验，到底没救成谁。如今安德烈也死了。
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_AndreyDoomed.Name	试验对象
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_AndreyHealthy.Description	起初，安德烈的健康似乎并未受到威胁。
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_AndreyHealthy.Name	壮得像头牛
-Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_AndreySaved.Description	安德烈手上已经没有“疫苗”了，舞女也在接受隔离。看来斯塔马京暂时脱离了危险。
+Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_AndreySaved.Description	安德烈手里已经没了那种“疫苗”，舞女也隔离了。看来斯塔马京眼下没有性命之忧了。
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_AndreySaved.Name	试验对象
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_Diagnose.Description	我给舞女下了诊断。不是沙疫。
 Minds2.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_MM_Diagnose.Name	诊断结果
@@ -4037,7 +4037,7 @@ Notifications.GameHint.Hint_FirstMM_Notification.Description	按 <InputActions/U
 Notifications.GameHint.Hint_Late_Notification.Description	回到最初出发的静水居，使用二楼的时钟。
 Notifications.GameHint.Hint_Osmotr_Notification.Description	按 <InputActions/UI/Tablet> 打开病历簿，勾选查出的症状。
 Notifications.GameHint.Hint_Patients_Notification.Description	这些是你的病人。交谈时选择为他们查体，留意身体上任何异常的迹象。
-Notifications.GameHint.Hint_Staff_Notification.Description	在办公桌旁按 <InputActions/Interact/DefaultInteract> 打开应急指挥部菜单，在那里颁布法令。
+Notifications.GameHint.Hint_Staff_Notification.Description	走到办公桌前，按 <InputActions/Interact/DefaultInteract> 打开应急指挥部菜单，颁布法令。
 Notifications.GameHint.Hint_Vizir_Notification.Description	戴上观疫镜 <InputActions/Weapon/Visor>，就能看见疫区和疫雾。
 Notifications.HintHomeDone.Description	这里已经没有要做的事了。
 Notifications.HintNeedAProbe.Description	需要一份样本。
@@ -4058,9 +4058,9 @@ Notifications.Notification_EndDay.Name	这一天结束了。
 Notifications.Notification_FatefulDecision.Description	我的决定在未来激起了回响。
 Notifications.Notification_Hospital_AllDiagnosisComplete.Description	今天的病历都盖好章了。傍晚六点后，诊断结果会直接送到静水居。
 Notifications.Notification_Hospital_AllDiagnosisComplete.Name	诊断已全部提交
-Notifications.Notification_Hospital_AllDiagnosisRight.Description	今天的病人都诊断对了。至少今天，镇上能用上有效的疫苗了。只差签署疫苗接种令。
+Notifications.Notification_Hospital_AllDiagnosisRight.Description	今天的诊断全对了。至少今天，镇上能用上有效的疫苗。还得去应急指挥部签署接种令。
 Notifications.Notification_Hospital_AllDiagnosisRight.Name	诊断全部正确
-Notifications.Notification_Hospital_AllDiagnosisWrong.Description	可惜有人被误诊了，今天拿不到疫苗。打开病历簿，查查哪位病人接受治疗后没有好转。
+Notifications.Notification_Hospital_AllDiagnosisWrong.Description	有人被误诊了，今天拿不到疫苗。翻翻病历簿，看看哪位病人接受治疗后仍不见好转。
 Notifications.Notification_Hospital_AllDiagnosisWrong.Name	诊断有误
 Notifications.Notification_Hospital_NotAllDiagnosis.Description	今天还有病人没下诊断，暂时拿不到疫苗。打开病历簿，查查谁的病历还没盖章。
 Notifications.Notification_Hospital_NotAllDiagnosis.Name	诊断尚未完成
@@ -4077,12 +4077,12 @@ Notifications.Old.HintTimeSpent.Description	耗时：<damage>
 Notifications.Old.Hint_MeetingAtTenAm.Description	再过 30 分钟就要和玛丽亚见面了。
 Notifications.Old.Intro.Notification_Intro_DayCutscene.Description	证人还在接受讯问。我已经等了四个小时。等着我的会是牢狱，还是死刑？
 Notifications.Old.Intro.Notification_Intro_DayCutscene.Name	首都
-Notifications.Old.Intro.Notification_Intro_FirstState.Description	证人还在接受讯问。我已等了四个小时。牢狱，还是死刑？问题就在这里。
-Notifications.Old.Intro.Notification_Intro_Nevod.Description	沙疫暴发后
+Notifications.Old.Intro.Notification_Intro_FirstState.Description	证人还在接受讯问。我在这里等了整整四个小时。坐牢，还是判死刑？这才是问题。
+Notifications.Old.Intro.Notification_Intro_Nevod.Description	沙疫暴发以来
 Notifications.Old.Intro.Notification_Intro_Nevod.Name	第 3 天
 Notifications.Old.Intro.Notification_Intro_Steppe.Description	疫情中的倒数第二天
 Notifications.Old.Intro.Notification_Intro_Steppe.Name	第 11 天
-Notifications.Old.Intro.Notification_Intro_Tanatika.Description	动身前往戈尔洪的日子
+Notifications.Old.Intro.Notification_Intro_Tanatika.Description	动身前往戈尔洪的那天
 Notifications.Old.Intro.Notification_Intro_Tanatika.Name	9 月 23 日，
 Notifications.Old.Notification_OpenInventory.Description	<InputActions/UI/Inventory> 打开旅行包
 Notifications.Old.Notification_OpenInventory.Name	<InputActions/UI/Inventory> 打开旅行包
@@ -4262,21 +4262,21 @@ Notifications.Tutorial.Notification_SprayWeaponChargeSocketsTutorial.Description
 Notifications.Tutorial.Notification_SprayWeaponChargeSocketsTutorial.Name	装填原型机
 Notifications.Tutorial.Notification_SprayWeaponChargeTutorial.Description	原型机得先装填才能用。原料在柜子里，装填台就在桌上。
 Notifications.Tutorial.Notification_SprayWeaponChargeTutorial.Name	装填原型机
-Notifications.Tutorial.Notification_StaffCostTutorial.Description	法令对小镇的影响各不相同，都得动用应急指挥部的资源。人手可以替换，用掉的物资却收不回来。
-Notifications.Tutorial.Notification_StaffCostTutorial.Name	资源
-Notifications.Tutorial.Notification_StaffGraphTutorial.Description	小镇活着，我才能活着。我得靠法令控制传染程度和动乱程度，别让它们越过红线。最好还能另想些办法。
-Notifications.Tutorial.Notification_StaffGraphTutorial.Name	预测
-Notifications.Tutorial.Notification_StaffMapTutorial.Description	颁行的法令已在镇上生效。威胁越多，危险的街区也越多。
+Notifications.Tutorial.Notification_StaffCostTutorial.Description	每道法令都会影响小镇，也要动用指挥部的资源。人手能补充，用掉的物资却收不回来。
+Notifications.Tutorial.Notification_StaffCostTutorial.Name	人手与物资
+Notifications.Tutorial.Notification_StaffGraphTutorial.Description	小镇活得下去，我才活得下去。得用法令把传染程度和动乱程度都压在红线以下。光靠法令还不够，最好再想想别的办法。
+Notifications.Tutorial.Notification_StaffGraphTutorial.Name	看懂趋势图
+Notifications.Tutorial.Notification_StaffMapTutorial.Description	法令已经生效，镇上也跟着起了变化。威胁越多，陷入危险的街区就越多。
 Notifications.Tutorial.Notification_StaffMapTutorial.Name	后果
-Notifications.Tutorial.Notification_StaffNewDecreesTutorial.Description	替镇民办事，能让我想出新的法令。
+Notifications.Tutorial.Notification_StaffNewDecreesTutorial.Description	替镇民解决难题，也许就能想出新的法令。
 Notifications.Tutorial.Notification_StaffNewDecreesTutorial.Name	寻求对策
-Notifications.Tutorial.Notification_StaffParadoxTutorial.Description	按现在的顺序，早些日子颁布的法令会耗尽资源，后面的法令就没法执行了。我得重新安排。
-Notifications.Tutorial.Notification_StaffParadoxTutorial.Name	悖论
-Notifications.Tutorial.Notification_StaffShabnakDeathTutorial.Description	我摧毁了一处疫源，瘟疫便退了。除了颁布法令，直接对付沙布纳克也是个好办法。
+Notifications.Tutorial.Notification_StaffParadoxTutorial.Description	照这样安排，前几天就会把资源用光，往后的法令根本没法执行。我得回头调整。
+Notifications.Tutorial.Notification_StaffParadoxTutorial.Name	法令悖论
+Notifications.Tutorial.Notification_StaffShabnakDeathTutorial.Description	我摧毁了一处疫源，瘟疫就退了。看来除了颁布法令，我还可以直接对付沙布纳克。
 Notifications.Tutorial.Notification_StaffShabnakDeathTutorial.Name	后果
-Notifications.Tutorial.Notification_StaffSlotsTutorial.Description	我获准每天颁布至多三道法令。对小镇了解得越多，能左右它命运的办法也就越多。
+Notifications.Tutorial.Notification_StaffSlotsTutorial.Description	我每天最多可以颁布三道法令。对这座镇子了解得越深，我就越有办法左右它的命运。
 Notifications.Tutorial.Notification_StaffSlotsTutorial.Name	法令
-Notifications.Tutorial.Notification_StaffTableTutorial.Description	坐到应急指挥部的办公桌前，就能处理镇上的事务。
+Notifications.Tutorial.Notification_StaffTableTutorial.Description	要处理镇上的事务，就到应急指挥部的办公桌前。
 Notifications.Tutorial.Notification_StaffTableTutorial.Name	应急指挥部办公桌
 Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Description	沙布纳克变幻莫测，我却只有一次机会。开火前，最好先用篝火或原型机让她暂时动弹不得。
 Notifications.Tutorial.Notification_StunShabnakFirstTutorial.Name	只有一次机会
@@ -4288,16 +4288,16 @@ Notifications.Tutorial.Notification_TagsMetabolismTutorial.Description	有些念
 Notifications.Tutorial.Notification_TagsMetabolismTutorial.Name	扰人的思绪
 Notifications.Tutorial.Notification_TakeThings.Description	从时钟机芯下方的柜子里取回物品。
 Notifications.Tutorial.Notification_TakeThings.Name	从时钟机芯下方的柜子里取回物品。
-Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	应急指挥部的趋势图上，传染程度或动乱程度一旦越过红线，小镇就没有未来了。想继续往前走，我就得每天设法挽救小镇：颁布有效的法令，或清除疫源。
+Notifications.Tutorial.Notification_TimeTravelBlockedDays.Description	看应急指挥部的趋势图。传染程度或动乱程度只要有一项越过红线，小镇就没有未来了。要想继续往后走，我就得设法保住每一天：颁布有效的法令，或是清除疫源。
 Notifications.Tutorial.Notification_TimeTravelBlockedDays.Name	小镇必须活下去
 Notifications.Tutorial.Notification_UseProbe.Description	这是战胜沙布纳克的关键。按 <InputActions/Interact/DefaultInteract> 把地上的孢子收进原型机。沙布纳克准会来捣乱，可我不能移开视线太久，更不能逃走。
 Notifications.Tutorial.Notification_UseProbe.Name	采集样本
-Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Description	当天所有病人的诊断都正确，才能拿到疫苗接种令。哪怕只误诊一人，也得重过这一天，纠正误诊。
+Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Description	当天的病人全部诊断正确，才能解锁相应的疫苗接种令。哪怕只误诊一人，也得重过这一天，纠正误诊。
 Notifications.Tutorial.Notification_VaccineProtocolsTutorial.Name	疫苗接种令
 Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_1.Description	原型机能拖慢她。
 Notifications.Tutorial.ShabnakTutorial.Notification_ShabnakTutorial_2.Description	篝火能拖慢她。
-Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Description	在办公桌前撤销疫苗接种令。
-Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Name	在办公桌前撤销疫苗接种令。
+Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Description	到办公桌前，选中第三天的“全民接种”，再选“撤销法令”。
+Notifications.Tutorial.Staff.Notification_RemoveVladDecree.Name	撤销“全民接种”
 Notifications.Tutorial.Traps.Notification_EnableVision.Description	戴上观疫镜 <InputActions/Weapon/Visor>，环顾四周。小心那些疫雾，它们能要你的命。
 Notifications.Tutorial.Traps.Notification_EnableVision.Name	戴上观疫镜 <InputActions/Weapon/Visor>，环顾四周。小心那些疫雾，它们能要你的命。
 Notifications.Tutorial.Traps.Notification_Run.Description	快逃，甩掉沙布纳克。寻找拱门，那是离开街区的出口。
@@ -4996,7 +4996,7 @@ Prologue.Notifications.Hints.Notification_Hint_Psyho.Name	躁狂
 Prologue.Notifications.Hints.Notification_Hint_RevolverEquip.Description	没人威胁我，我何必拔枪？
 Prologue.Notifications.Hints.Notification_Hint_RevolverEquipAgain.Description	只有到了危险的街区，我才会拔枪。
 Prologue.Notifications.Hints.Notification_Hint_RiotQuarter.Description	这里正在闹暴乱。左轮手枪能吓住暴民，万不得已才开枪。最好尽快离开。
-Prologue.Notifications.Hints.Notification_Hint_TableStaff.Description	应急指挥部的办公桌在二楼。
+Prologue.Notifications.Hints.Notification_Hint_TableStaff.Description	应急指挥部的办公桌就在楼上，去二楼找。
 Prologue.Notifications.Hints.Notification_Hint_TableStaff.Name	应急指挥部办公桌
 Prologue.Notifications.Hints.Notification_Prologue_Craft.Description	试玩版中\n无法使用
 Prologue.Notifications.Hints.Notification_Prologue_EndScreen.Description	感谢你陪学士走过这段路。\n这只是开始。
@@ -5093,13 +5093,13 @@ Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Gamepad_Prologue
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Gamepad_Prologue.Name	四个衣袋
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Prologue.Description	衣袋就是快捷栏。按 <InputActions/Inventory/FastSlot1>／<InputActions/Inventory/FastSlot2>／<InputActions/Inventory/FastSlot3>／<InputActions/Inventory/FastSlot4> 快速使用其中的消耗品。
 Prologue.Notifications.Tutorial.Notification_QuickslotsTutorial_Prologue.Name	四个衣袋
-Prologue.Notifications.Tutorial.Notification_StaffCarouselTutorial_Prologue.Description	不同的法令会给小镇带来不同影响，图表上看得一清二楚。要把资源分配得当，就得仔细斟酌。
+Prologue.Notifications.Tutorial.Notification_StaffCarouselTutorial_Prologue.Description	选中一道法令，先看它会怎样改变趋势图。每道法令的影响都不同，得想清楚人手和物资该用在哪儿。
 Prologue.Notifications.Tutorial.Notification_StaffCarouselTutorial_Prologue.Name	法令
-Prologue.Notifications.Tutorial.Notification_StaffDaysTutorial_Prologue.Description	有一道已颁布的法令惹出了麻烦。选中这道法令，按 <InputActions/UI/RemoveStaffCommand> 撤销。
+Prologue.Notifications.Tutorial.Notification_StaffDaysTutorial_Prologue.Description	有一道已经颁布的法令惹出了麻烦。先选中它，再按 <InputActions/UI/RemoveStaffCommand> 撤销法令。
 Prologue.Notifications.Tutorial.Notification_StaffDaysTutorial_Prologue.Name	不当的法令
-Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Description	颁布法令要消耗资源，却能为小镇续命。留意趋势图上的传染程度和动乱程度，数值过高，小镇就会覆灭。
+Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Description	颁布法令要消耗资源，却能为小镇续命。留意趋势图上的两条线：传染程度和动乱程度。哪一项过高，小镇都难逃覆灭。
 Prologue.Notifications.Tutorial.Notification_StaffStatsTutorial_Prologue.Name	传染与动乱
-Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Description	每天至多颁布三道法令。法令可在任意已解锁的日子施行，不限于当天。
+Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Description	每天最多颁布三道法令。先选日期，再选法令。只要那一天已经解锁，就不必局限于今天。
 Prologue.Notifications.Tutorial.Notification_StaffTableTutorial_Prologue.Name	法令
 Prologue.Notifications.Tutorial.Notification_TabletDiagnosisTutorial_Prologue.Description	按住 <InputActions/UI/TabletDiagnosis> 盖章，确认诊断。随后即可合上病历簿。
 Prologue.Notifications.Tutorial.Notification_TabletDiagnosisTutorial_Prologue.Name	最终诊断
@@ -5439,11 +5439,11 @@ QuestMarkers.Days.Day3.Day3_Q1_StopKains.Day3_Q1_AutopsyRoom.Description	我得�
 QuestMarkers.Days.Day3.Day3_Q1_StopKains.Day3_Q1_AutopsyRoom.Name	鲁宾的藏身处
 QuestMarkers.Days.Day3.Day3_Q2_MeetingInAdministration.Day3_Q2_Administration.Description	市政厅正举行一场决定小镇命运的会议。
 QuestMarkers.Days.Day3.Day3_Q2_MeetingInAdministration.Day3_Q2_Administration.Name	市政厅
-QuestMarkers.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_Slough.Description	指挥防疫工作所需的一切，都会送到这里。
+QuestMarkers.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_Slough.Description	指挥全镇防疫所需的一切，都会送到静水居。
 QuestMarkers.Days.Day3.Day3_Q3_LayOffVlad.Day3_Q3_Slough.Name	静水居
-QuestMarkers.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_Stillwater_Analyser.Description	我在静水居里搭起了一间小实验室。可以在这里研究那种要命的药。
+QuestMarkers.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_Stillwater_Analyser.Description	我在静水居搭了间小实验室，正好用来检验那种要命的药。
 QuestMarkers.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_Stillwater_Analyser.Name	静水居
-QuestMarkers.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_Stillwater_Vaccine.Description	哪怕只可能做出第一份粗糙的疫苗，我也得试试。
+QuestMarkers.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_Stillwater_Vaccine.Description	只要有一线希望做出第一份疫苗，哪怕粗糙些，我也得试试。
 QuestMarkers.Days.Day3.Day3_Q4.1_FirstVaccine.Day3_Q4.1_Stillwater_Vaccine.Name	静水居
 QuestMarkers.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Pub.Description	小弗拉德在安德烈的酒馆里试过他的沙疫解药。我得去看看结果。
 QuestMarkers.Days.Day3.Day3_Q4_CureAndrey.Day3_Q4_Pub.Name	碎心酒馆
@@ -5875,13 +5875,13 @@ QuestMarkers.QuestMarkersEnum.WherePowder	那包粉末会在哪儿呢？
 StaffCommands.Archive.PoetryDay.Description	举办公共诗歌朗诵会。
 StaffCommands.Archive.PoetryDay.Name	诗歌朗诵会
 StaffCommands.Critical.Day10_Critical_EventPoint.Description	司令官遇害。军队哗变将使小镇万劫不复。
-StaffCommands.Critical.Day10_Critical_EventPoint.Summary	导致动乱程度上升
+StaffCommands.Critical.Day10_Critical_EventPoint.Summary	动乱程度因此上升
 StaffCommands.Critical.Day10_Critical_EventPoint.Title	布洛克已死
-StaffCommands.Critical.Day5_Critical_EventPoint.Description	当局在镇民身上试行了一种新疗法。试验失败了。
-StaffCommands.Critical.Day5_Critical_EventPoint.Summary	导致传染程度上升
+StaffCommands.Critical.Day5_Critical_EventPoint.Description	当局在镇民身上试用了一种新疗法。试验失败了。
+StaffCommands.Critical.Day5_Critical_EventPoint.Summary	传染程度因此上升
 StaffCommands.Critical.Day5_Critical_EventPoint.Title	发病人数激增
 StaffCommands.Critical.Day7_Critical_EventPoint.Description	丹科夫斯基学士遇害，瘟疫吞没了小镇。
-StaffCommands.Critical.Day7_Critical_EventPoint.Summary	导致传染程度上升
+StaffCommands.Critical.Day7_Critical_EventPoint.Summary	传染程度因此上升
 StaffCommands.Critical.Day7_Critical_EventPoint.Title	学士已死
 StaffCommands.Day1.RedLights.Description	在镇上张灯结彩。
 StaffCommands.Day1.RedLights.Name	鼓舞人心
@@ -5891,54 +5891,54 @@ StaffCommands.Day10.Fireworks.Description	燃放烟花，鼓舞镇民的士气�
 StaffCommands.Day10.Fireworks.Name	烟花表演
 StaffCommands.Day10.MedicalCheckUp.Description	为镇民查体，检查其住所的卫生状况。
 StaffCommands.Day10.MedicalCheckUp.Name	医疗巡查
-StaffCommands.Day10.Protocol10.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day10.Protocol10.Name	第十天方案
-StaffCommands.Day11.Deratisation.Description	有计划地清剿镇上的小型啮齿动物、害虫以及诸如此类的祸害。
+StaffCommands.Day10.Protocol10.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day10.Protocol10.Name	第十天接种方案
+StaffCommands.Day11.Deratisation.Description	有计划地清剿镇上的鼠类、害虫等。
 StaffCommands.Day11.Deratisation.Name	灭鼠除虫
-StaffCommands.Day11.Protocol11.Description	为镇民接种军医指挥部的试验疫苗。
-StaffCommands.Day11.Protocol11.Name	第十一天方案
+StaffCommands.Day11.Protocol11.Description	用军医指挥部的试验疫苗为镇民接种。
+StaffCommands.Day11.Protocol11.Name	第十一天接种方案
 StaffCommands.Day2.FuelForMedicines.Description	拿指挥部多余的燃料换取无人认领的药品。
 StaffCommands.Day2.FuelForMedicines.Name	用燃料换药品
 StaffCommands.Day3.Curfew.Description	限制镇民外出，减少疾病传播。
 StaffCommands.Day3.Curfew.Name	宵禁
-StaffCommands.Day3.DeathDecree.Description	用小奥尔吉姆斯基的新药为镇民接种，抵御沙疫。
+StaffCommands.Day3.DeathDecree.Description	按小弗拉德·奥尔吉姆斯基的办法，用他的新药为全镇居民接种，抵御沙疫。
 StaffCommands.Day3.DeathDecree.Name	全民接种
 StaffCommands.Day3.EquipmentForFood.Description	用指挥部的防疫装备向本地店主换取口粮。
 StaffCommands.Day3.EquipmentForFood.Name	用装备换口粮
-StaffCommands.Day3.Protocol3.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day3.Protocol3.Name	初次尝试
+StaffCommands.Day3.Protocol3.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day3.Protocol3.Name	首次试验接种
 StaffCommands.Day4.Disinfection.Description	用石英灯为公共场所消毒。
 StaffCommands.Day4.Disinfection.Name	消毒
-StaffCommands.Day4.Protocol4.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day4.Protocol4.Name	试验疫苗（第四天）
-StaffCommands.Day4.Quarantine.Description	找到感染者的亲属，将其隔离。
+StaffCommands.Day4.Protocol4.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day4.Protocol4.Name	第四天接种方案
+StaffCommands.Day4.Quarantine.Description	将感染者的亲属找出来，逐一隔离。
 StaffCommands.Day4.Quarantine.Name	隔离
-StaffCommands.Day4.WaterFiltration.Description	安排过滤镇上储备的饮用水。
+StaffCommands.Day4.WaterFiltration.Description	过滤镇上储存的饮用水。
 StaffCommands.Day4.WaterFiltration.Name	过滤饮用水
 StaffCommands.Day5.PopulationScreening.Description	挨家挨户走访，排查沙疫患者。
 StaffCommands.Day5.PopulationScreening.Name	入户排查
-StaffCommands.Day5.Protocol5.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day5.Protocol5.Name	第五天方案
+StaffCommands.Day5.Protocol5.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day5.Protocol5.Name	第五天接种方案
 StaffCommands.Day5.SocialDistancing.Description	命令镇民彼此保持距离。
 StaffCommands.Day5.SocialDistancing.Name	保持间距
-StaffCommands.Day6.FloatingBodies.Description	将不带疫病的遗体装船，顺流放走。
+StaffCommands.Day6.FloatingBodies.Description	将不会传播疫病的遗体装上船，顺流送走。
 StaffCommands.Day6.FloatingBodies.Name	船葬
 StaffCommands.Day6.FoodDistribution.Description	调拨口粮，分发给受火灾波及的镇民。
 StaffCommands.Day6.FoodDistribution.Name	分发口粮
-StaffCommands.Day6.MedicalRequisition.Description	要求镇民无偿上缴多余的药品。
+StaffCommands.Day6.MedicalRequisition.Description	命镇民将家中多余的药品无偿上缴。
 StaffCommands.Day6.MedicalRequisition.Name	征用药品
-StaffCommands.Day6.Protocol6.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day6.Protocol6.Name	第六天方案
+StaffCommands.Day6.Protocol6.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day6.Protocol6.Name	第六天接种方案
 StaffCommands.Day6.ScarecrowsForShabnak.Description	在尚未染疫的街区竖起吓人的稻草人。
 StaffCommands.Day6.ScarecrowsForShabnak.Name	抵御沙布纳克
 StaffCommands.Day7.HygieneCampaign.Description	派出专人向镇民讲解卫生常识。
 StaffCommands.Day7.HygieneCampaign.Name	卫生宣讲
-StaffCommands.Day7.ParamedicsRecall.Description	为指挥部增募志愿医护员。
+StaffCommands.Day7.ParamedicsRecall.Description	为指挥部招募志愿者，充实医护员队伍。
 StaffCommands.Day7.ParamedicsRecall.Name	培训医护员
-StaffCommands.Day7.Protocol7.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day7.Protocol7.Name	第七天方案
-StaffCommands.Day8.Protocol8.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day8.Protocol8.Name	第八天方案
+StaffCommands.Day7.Protocol7.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day7.Protocol7.Name	第七天接种方案
+StaffCommands.Day8.Protocol8.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day8.Protocol8.Name	第八天接种方案
 StaffCommands.Day8.PublicMusicPerformance.Description	当众演奏流行曲目，振奋人心。
 StaffCommands.Day8.PublicMusicPerformance.Name	音乐小憩
 StaffCommands.Day8.SteppeAmulets.Description	在各街区布置民间传统的避疫护符。
@@ -5947,13 +5947,13 @@ StaffCommands.Day8.SteppeBridesDancing.Description	在全镇各处种植草原�
 StaffCommands.Day8.SteppeBridesDancing.Name	民间偏方
 StaffCommands.Day9.Executions.Description	公开处决在镇上街头横行的杀人犯、强盗和趁火打劫之徒。
 StaffCommands.Day9.Executions.Name	公开处决
-StaffCommands.Day9.FuelCollection.Description	派巡逻员征收镇民家中多余的木制品。
+StaffCommands.Day9.FuelCollection.Description	派巡逻员征收镇民家中多余的木制品，充作燃料。
 StaffCommands.Day9.FuelCollection.Name	为篝火征集燃料
-StaffCommands.Day9.MobilisingVigilantes.Description	为巡逻队增募一批巡逻员。
+StaffCommands.Day9.MobilisingVigilantes.Description	为巡逻队增募人手。
 StaffCommands.Day9.MobilisingVigilantes.Name	增募巡逻员
-StaffCommands.Day9.Protocol9.Description	为镇民接种应急指挥部的试验疫苗。
-StaffCommands.Day9.Protocol9.Name	第九天方案
-StaffCommands.Day9.StreetPatrols.Description	派巡逻员分组巡查街道。
+StaffCommands.Day9.Protocol9.Description	用应急指挥部的试验疫苗为镇民接种。
+StaffCommands.Day9.Protocol9.Name	第九天接种方案
+StaffCommands.Day9.StreetPatrols.Description	将巡逻员编成小队，上街巡逻。
 StaffCommands.Day9.StreetPatrols.Name	巡逻
 StaffCommands.VladTheYounger.VladDecreeDay3_1.Description	用草原药方“死人粥”的提取物为所有健康镇民接种。
 StaffCommands.VladTheYounger.VladDecreeDay3_1.Name	全民接种
@@ -7363,10 +7363,10 @@ UI.Staffs.Cards.Button.Accept	批准
 UI.Staffs.Cards.Button.Approved	已批准
 UI.Staffs.Cards.Button.Cancel	撤销
 UI.Staffs.Cards.Common.AddResources	获得物资：
-UI.Staffs.Cards.Common.AddWorkers	训练行动队：
+UI.Staffs.Cards.Common.AddWorkers	培训行动队：
 UI.Staffs.Cards.Common.Header	应急指挥部法令
-UI.Staffs.Cards.Common.RemoveResources	调拨物资：
-UI.Staffs.Cards.Common.RemoveWorkers	调派行动队：
+UI.Staffs.Cards.Common.RemoveResources	拨出物资：
+UI.Staffs.Cards.Common.RemoveWorkers	派出行动队：
 UI.Staffs.Cards.Resources.Staff_Equipment	装备：\t
 UI.Staffs.Cards.Resources.Staff_Food	口粮：\t
 UI.Staffs.Cards.Resources.Staff_Fuel	燃料：\t
@@ -7402,13 +7402,13 @@ UI.Staffs.Resources.Resources.Staff_Fuel	燃料
 UI.Staffs.Resources.Resources.Staff_Medical_Free	医护员
 UI.Staffs.Resources.Resources.Staff_Medicines	药品
 UI.Staffs.Resources.Resources.Staff_Vigilantes_Free	巡逻员
-UI.Staffs.Tooltips.CommandTooltip.Executed	已颁行
+UI.Staffs.Tooltips.CommandTooltip.Executed	已生效
 UI.Staffs.Tooltips.CommandTooltip.NotExecuted	资源不足
 UI.Staffs.Tooltips.CommandTooltip.Status	状态：<status>
 UI.Staffs.Tooltips.ConfirmDialog.Button	<InputActions/UI/Cancel> 返回调整
-UI.Staffs.Tooltips.ConfirmDialog.Description	如果按这套安排颁布法令，根本就不会有今天。我得重新安排。
-UI.Staffs.Tooltips.ConfirmDialog.Title	不可能的局面
-UI.Staffs.Tooltips.ShabnakEventPoint.Description	严格的隔离和防疫措施已见成效。当地疫情得到了控制。
+UI.Staffs.Tooltips.ConfirmDialog.Description	照这样安排法令，小镇根本撑不到今天。我得回去调整。
+UI.Staffs.Tooltips.ConfirmDialog.Title	法令冲突
+UI.Staffs.Tooltips.ShabnakEventPoint.Description	严格的隔离与防疫措施奏效了。当地疫情已得到控制。
 UI.Staffs.Tooltips.ShabnakEventPoint.Plague	传染程度 <plague>
 UI.Staffs.Tooltips.ShabnakEventPoint.Title	疫源已清除
 UI.SymptomGroupTooltips.Jivot.Description	借助内镜器械取得。检验结果有助于诊断胃肠道疾病、发现赘生物并判断息肉性质。
@@ -7479,8 +7479,8 @@ UI.Tablet.Titles.SymptomsHint	勾选症状后，可向病人追问
 UI.Tablet.Titles.SymptomsView	疑似症状
 UI.Tablet.Titles.Symptoms	临床表现
 UI.Tablet.Titles.Work	职业
-UI.Tablet.VaccineTooltip.DescriptionAvailable	明天就用它给镇民接种，看看这次能保护他们多久。
-UI.Tablet.VaccineTooltip.DescriptionNotAvailable	要研制疫苗，还得为更多病人正确诊断出与沙疫并发的疾病。
+UI.Tablet.VaccineTooltip.DescriptionAvailable	明天试着给镇民接种，看看这回能保他们多久。
+UI.Tablet.VaccineTooltip.DescriptionNotAvailable	要研制疫苗，还得再多看几位病人，正确诊断出他们患沙疫期间得的其他病。
 UI.Tablet.VaccineTooltip.StatusAvailable	已研制
 UI.Tablet.VaccineTooltip.StatusNotAvailable	未研制
 UI.Tablet.VaccineTooltip.StatusTitle	状态

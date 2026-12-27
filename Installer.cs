@@ -11,9 +11,9 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyTitle("Pathologic 3 简体中文 • GPT-6.3 Astra")]
-[assembly:AssemblyVersion("0.65.0.0")]
+[assembly:AssemblyVersion("0.66.0.0")]
 class Patch {
-    const string title = "Pathologic 3 · 简体中文  v0.65.0  预览版";
+    const string title = "Pathologic 3 · 简体中文  v0.66.0  预览版";
     static string[] tables={"English","English_Dialogs","English_Subtitles"};
     static string Hash(byte[] b) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(b)).Replace("-","").ToLowerInvariant();
@@ -66,6 +66,33 @@ class Patch {
             lines[i]=s.Substring(0,b+2)+zh;map.Remove(k);
         }
         Require(map.Count==0,"译文键缺失"); return utf.GetBytes(string.Join("\r\n",lines));
+    }
+    // Some build 26404273 definitions still request a key from a different
+    // export group. Copy only the listed, already-validated Chinese values.
+    static byte[] AddLookups(byte[] merged) {
+        var utf=new UTF8Encoding(false,true);
+        string text=utf.GetString(merged);
+        Require(text.StartsWith("\uFEFF",StringComparison.Ordinal) && text.EndsWith("\r\n",StringComparison.Ordinal),"基础文本编码或行尾不符");
+        var values=new Dictionary<string,string>(StringComparer.Ordinal);
+        foreach(string line in text.Substring(1).Split(new[]{"\r\n"},StringSplitOptions.RemoveEmptyEntries)){
+            int end=line.IndexOf("} ",StringComparison.Ordinal);
+            Require(end>1 && line[0]=='{',"基础文本格式错误");
+            values.Add(line.Substring(1,end-1),line.Substring(end+2));
+        }
+        var extra=new StringBuilder();
+        var added=new HashSet<string>(StringComparer.Ordinal);
+        using(var reader=new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("Lookups"),utf)){
+            string line;
+            while((line=reader.ReadLine())!=null){
+                var pair=line.Split('\t');
+                Require(pair.Length==2 && !values.ContainsKey(pair[0]) && added.Add(pair[0]),"补充键重复或格式有误");
+                string value;
+                Require(values.TryGetValue(pair[1],out value) && Regex.IsMatch(value,"[一-龥]"),"补充键缺少中文来源："+pair[1]);
+                extra.Append("{").Append(pair[0]).Append("} ").Append(value).Append("\r\n");
+            }
+        }
+        Require(added.Count==25,"补充键数量不符");
+        return utf.GetBytes(text+extra.ToString());
     }
     // VideoWindow selects text by UI language, not by voice language. Only
     // these two clips have parallel timelines in this build's English slot.
@@ -150,7 +177,8 @@ class Patch {
             "47133fa202794be0550117bf49b1cb6d1ad8f3ae59b314edefe71f637025302e",
             "77840f46c5322959122b42387a1ff7fde286a8578d126910e4d0382cbbf5c64c",
             "cb3eb7370dab4d407f232a31896d915e6e2f2026581501febe785bbef4ba71d6",
-            "a0b646136cd62a18896cbea0cd958edca7efa7f92372a3529daa49e84bc70e18"}},
+            "a0b646136cd62a18896cbea0cd958edca7efa7f92372a3529daa49e84bc70e18",
+            "ecc097a606a0db40771c126a20ca59591060f39415931c087e902fa274627457"}},
         {"English_Dialogs",new[]{"c5d88d9326c7e8b90b351441a7029fd144dbc31183cc27fe01654d8edf58e980",
             "2d91aa9d385c5e75084eb0fa98a46c5e818b3fd4ee9c88f510ace702b7f02bda",
             "71a28925c891d44a8f6ffecb68821319646b7b007e6e4ac9ec0a9dc8ab90ae26",
@@ -205,7 +233,8 @@ class Patch {
             "b0aab38361879adebae57d263b60501b197dd88074a66bbdd32094b14f7a332f",
             "7eb4e23cff4973a705050494bcccf2197b586c7fd6214797cfc500ccdef229be",
             "cb53550ef722d9570e9cb74685c83535e864835949aaa6329837ade894f0a310",
-            "f138ef72b568d9a28f3a9e5ab941f7f437de5d2ace61155c02f0f4672ae2306a"}},
+            "f138ef72b568d9a28f3a9e5ab941f7f437de5d2ace61155c02f0f4672ae2306a",
+            "92e4672080a273064d89edaef70bdae23edb11dccd0378ead75771fa71ac3f72"}},
         {"English_Subtitles",new[]{"9ccf47d84ea7c95258618bbfcf531d69c23e7b914f9276ae824cf560aa7d93f4",
             "18eb40dd2e8b2d17525cbec2ee0d2c9204d41e6661eeb3f9307a152564fe31d6",
             "d29e526140f8c0adb6b75bdc9b331856d00aee660efd9db14ba4e45db2171f86",
@@ -287,6 +316,11 @@ class Patch {
                             int actions=Regex.Matches(text,@"(?m)^\{UI\.ControlsInfo\.[^}\r\n]+\} [^\r\n]*[一-龥]").Count;
                             int hints=Regex.Matches(text,@"(?m)^[^\r\n]*<InputActions/[^>\r\n]+>").Count;
                             int keys=Regex.Matches(text,@"(?m)^[^\r\n]*<Key>").Count;
+                            using(var map=new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("Lookups"))){
+                                string[] rows=map.ReadToEnd().Split(new[]{'\r','\n'},StringSplitOptions.RemoveEmptyEntries);
+                                int found=rows.Count(row=>text.Contains("\r\n{"+row.Split('\t')[0]+"} "));
+                                report.AppendLine("补充文本引用："+found+"/"+rows.Length+"（开场、信件和思维导图）。");
+                            }
                             report.AppendLine("操作说明："+actions+"/63；动态提示："+hints+"/102；通用键位提示："+keys+"/7");
                         }
                     }else if(hash==hashes[0])state="原版";
@@ -336,7 +370,9 @@ class Patch {
             Require(patched||prior||current==hashes[0],Path.GetFileName(path)+" 与支持的版本不符。请检查游戏更新或其他补丁，未覆盖文件。旧版汉化请先用原安装器还原。");
             byte[] orig=(patched||prior)?File.ReadAllBytes(backup):old;
             Require(Hash(orig)==hashes[0]&&(!File.Exists(backup)||Hash(File.ReadAllBytes(backup))==hashes[0]),"备份损坏："+backup);
-            byte[] translated=font?FontFallback(orig):Merge(orig,reader);Require(Hash(translated)==hashes[1],"合并校验失败："+name);
+            byte[] translated=font?FontFallback(orig):Merge(orig,reader);
+            if(name=="English")translated=AddLookups(translated);
+            Require(Hash(translated)==hashes[1],"合并校验失败："+name);
             string desired=hashes[1];
             if(alternate!=null){
                 byte[] ru=RussianVideoTiming(translated);
