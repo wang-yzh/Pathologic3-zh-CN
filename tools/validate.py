@@ -76,6 +76,13 @@ def check_coverage(table, key, value, delta):
         require(key in delta, 'Missing prologue text: ' + key)
     if table != 'English_Dialogs':
         return
+    if key.startswith(('ArchiveDialogs.Day2.', 'ArchiveDialogs.NewArchive.Day2_Visitors.')):
+        # These two values name other dialogue nodes, not lines of speech.
+        if key in ('ArchiveDialogs.Day2.D2_Saburov.24171', 'ArchiveDialogs.Day2.D2_Saburov.31503'):
+            require(key not in delta, 'Modified dialogue identifier: ' + key)
+        else:
+            require(key in delta, 'Missing archived dialogue: ' + key)
+        return
     if key.startswith(('Clouds.Flavor.', 'Clouds.Metabolism.', 'Clouds.Old.')):
         if value == 'Не будет в демке':
             require(key not in delta, 'Modified demo note: ' + key)
